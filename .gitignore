@@ -1,7 +1,8 @@
 #personal gitignore 
 
 dataset/
-
+papers/
+images/
 
 
 # Byte-compiled / optimized / DLL files
