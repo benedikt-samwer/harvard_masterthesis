@@ -1,0 +1,2241 @@
+Model,Subgroup_var,Subgroup_level,Fold,AUC
+Logistic,Sex,Male,1,0.7406103286384976
+Logistic,Sex,Male,2,0.6866129650939778
+Logistic,Sex,Male,3,0.6831699346405229
+Logistic,Sex,Male,4,0.7679144385026737
+Logistic,Sex,Male,5,0.7295833333333333
+Logistic,Sex,Male,6,0.7038272471910113
+Logistic,Sex,Male,7,0.6850840336134454
+Logistic,Sex,Male,8,0.7654794520547945
+Logistic,Sex,Male,9,0.7543205027494108
+Logistic,Sex,Male,10,0.7325949367088607
+Logistic,Sex,Male,11,0.7489711934156379
+Logistic,Sex,Male,12,0.7656193571686529
+Logistic,Sex,Male,13,0.7256480754124117
+Logistic,Sex,Male,14,0.6508444444444444
+Logistic,Sex,Male,15,0.6996539792387544
+Logistic,Sex,Male,16,0.7147058823529412
+Logistic,Sex,Male,17,0.6993682645856559
+Logistic,Sex,Male,18,0.7465277777777778
+Logistic,Sex,Male,19,0.7861014324428959
+Logistic,Sex,Male,20,0.6453416149068323
+Logistic,Sex,Male,21,0.717037037037037
+Logistic,Sex,Male,22,0.7808326787117046
+Logistic,Sex,Male,23,0.664040404040404
+Logistic,Sex,Male,24,0.6813765182186234
+Logistic,Sex,Male,25,0.751131221719457
+Logistic,Sex,Male,26,0.8133333333333334
+Logistic,Sex,Male,27,0.6221727845754542
+Logistic,Sex,Male,28,0.7041666666666666
+Logistic,Sex,Male,29,0.6972459639126305
+Logistic,Sex,Male,30,0.7335265700483092
+Logistic,Sex,Male,31,0.6963864886095836
+Logistic,Sex,Male,32,0.7945965288960458
+Logistic,Sex,Male,33,0.6851953769950467
+Logistic,Sex,Male,34,0.671957671957672
+Logistic,Sex,Male,35,0.708113804004215
+Logistic,Sex,Male,36,0.7594295364984048
+Logistic,Sex,Male,37,0.6753246753246753
+Logistic,Sex,Male,38,0.6382663150955834
+Logistic,Sex,Male,39,0.693168880455408
+Logistic,Sex,Male,40,0.8340987370838117
+Logistic,Sex,Male,41,0.7380281690140845
+Logistic,Sex,Male,42,0.7149184149184149
+Logistic,Sex,Male,43,0.7305627705627705
+Logistic,Sex,Male,44,0.6114911080711354
+Logistic,Sex,Male,45,0.7522141706924316
+Logistic,Sex,Male,46,0.6472663139329806
+Logistic,Sex,Male,47,0.7055203938115331
+Logistic,Sex,Male,48,0.6731337767923133
+Logistic,Sex,Male,49,0.7281800391389432
+Logistic,Sex,Male,50,0.8010714285714284
+Logistic,Sex,Female,1,0.7726545842217484
+Logistic,Sex,Female,2,0.7730392156862745
+Logistic,Sex,Female,3,0.7399449035812673
+Logistic,Sex,Female,4,0.7815656565656567
+Logistic,Sex,Female,5,0.8139583333333333
+Logistic,Sex,Female,6,0.7155657962109575
+Logistic,Sex,Female,7,0.7635510029876227
+Logistic,Sex,Female,8,0.7347140039447732
+Logistic,Sex,Female,9,0.8380000000000001
+Logistic,Sex,Female,10,0.8322867608581894
+Logistic,Sex,Female,11,0.8138592750533049
+Logistic,Sex,Female,12,0.8065068493150686
+Logistic,Sex,Female,13,0.7133333333333334
+Logistic,Sex,Female,14,0.7940283400809718
+Logistic,Sex,Female,15,0.7092307692307692
+Logistic,Sex,Female,16,0.7655367231638419
+Logistic,Sex,Female,17,0.8386868209730751
+Logistic,Sex,Female,18,0.7687580025608194
+Logistic,Sex,Female,19,0.7182971014492755
+Logistic,Sex,Female,20,0.7921610169491525
+Logistic,Sex,Female,21,0.6989281210592685
+Logistic,Sex,Female,22,0.786888888888889
+Logistic,Sex,Female,23,0.7868852459016393
+Logistic,Sex,Female,24,0.7643010752688172
+Logistic,Sex,Female,25,0.8287037037037037
+Logistic,Sex,Female,26,0.7256229685807152
+Logistic,Sex,Female,27,0.7536057692307693
+Logistic,Sex,Female,28,0.7550521874306018
+Logistic,Sex,Female,29,0.8057603686635944
+Logistic,Sex,Female,30,0.79954802259887
+Logistic,Sex,Female,31,0.7948888888888889
+Logistic,Sex,Female,32,0.7761083743842364
+Logistic,Sex,Female,33,0.8120210727969349
+Logistic,Sex,Female,34,0.7339285714285714
+Logistic,Sex,Female,35,0.7181818181818181
+Logistic,Sex,Female,36,0.7777777777777778
+Logistic,Sex,Female,37,0.7693984306887532
+Logistic,Sex,Female,38,0.7768662838392124
+Logistic,Sex,Female,39,0.7759906759906761
+Logistic,Sex,Female,40,0.7679872495446265
+Logistic,Sex,Female,41,0.7389069264069265
+Logistic,Sex,Female,42,0.7368721461187214
+Logistic,Sex,Female,43,0.8061330561330561
+Logistic,Sex,Female,44,0.7634941329856584
+Logistic,Sex,Female,45,0.7916666666666666
+Logistic,Sex,Female,46,0.772544642857143
+Logistic,Sex,Female,47,0.8401515151515151
+Logistic,Sex,Female,48,0.770016631028748
+Logistic,Sex,Female,49,0.7465137201979307
+Logistic,Sex,Female,50,0.7472906403940888
+Logistic,Race,White,1,0.7521581732108047
+Logistic,Race,White,2,0.7159090909090909
+Logistic,Race,White,3,0.7080223880597015
+Logistic,Race,White,4,0.7602993937894347
+Logistic,Race,White,5,0.7763636363636364
+Logistic,Race,White,6,0.7045367656429209
+Logistic,Race,White,7,0.7190729047072332
+Logistic,Race,White,8,0.7448993110757818
+Logistic,Race,White,9,0.7870345385860765
+Logistic,Race,White,10,0.7524817136886103
+Logistic,Race,White,11,0.7723359209597742
+Logistic,Race,White,12,0.7887362637362637
+Logistic,Race,White,13,0.7131074168797953
+Logistic,Race,White,14,0.713497899159664
+Logistic,Race,White,15,0.6960758665794637
+Logistic,Race,White,16,0.7295028630921395
+Logistic,Race,White,17,0.754065715233986
+Logistic,Race,White,18,0.7564814814814815
+Logistic,Race,White,19,0.7503507295173962
+Logistic,Race,White,20,0.7220228601807549
+Logistic,Race,White,21,0.7191358024691358
+Logistic,Race,White,22,0.767816091954023
+Logistic,Race,White,23,0.7333015267175571
+Logistic,Race,White,24,0.7071846282372598
+Logistic,Race,White,25,0.7799334101677551
+Logistic,Race,White,26,0.763778457356439
+Logistic,Race,White,27,0.694327731092437
+Logistic,Race,White,28,0.7297843665768194
+Logistic,Race,White,29,0.7299946294307197
+Logistic,Race,White,30,0.7656746031746032
+Logistic,Race,White,31,0.7390117390117391
+Logistic,Race,White,32,0.7845084409136047
+Logistic,Race,White,33,0.7462204419175604
+Logistic,Race,White,34,0.701994301994302
+Logistic,Race,White,35,0.7142568250758342
+Logistic,Race,White,36,0.7624006058311246
+Logistic,Race,White,37,0.7079620372382815
+Logistic,Race,White,38,0.6932933478735006
+Logistic,Race,White,39,0.7225490196078431
+Logistic,Race,White,40,0.7989583333333333
+Logistic,Race,White,41,0.7326360954679538
+Logistic,Race,White,42,0.7374410774410775
+Logistic,Race,White,43,0.7624234172906739
+Logistic,Race,White,44,0.6725768321513003
+Logistic,Race,White,45,0.771731961482654
+Logistic,Race,White,46,0.7078705939159826
+Logistic,Race,White,47,0.761708697889861
+Logistic,Race,White,48,0.6969616204690832
+Logistic,Race,White,49,0.7402721870806978
+Logistic,Race,White,50,0.7699083861874559
+Logistic,Race,Other,1,0.7000000000000001
+Logistic,Race,Other,2,0.8200000000000001
+Logistic,Race,Other,3,0.5357142857142857
+Logistic,Race,Other,4,1.0
+Logistic,Race,Other,5,0.8
+Logistic,Race,Other,6,0.9047619047619048
+Logistic,Race,Other,7,0.9629629629629629
+Logistic,Race,Other,8,0.38095238095238093
+Logistic,Race,Other,9,0.8666666666666667
+Logistic,Race,Other,10,0.75
+Logistic,Race,Other,11,0.8095238095238095
+Logistic,Race,Other,12,1.0
+Logistic,Race,Other,13,0.6944444444444444
+Logistic,Race,Other,14,0.75
+Logistic,Race,Other,15,0.5333333333333334
+Logistic,Race,Other,16,0.8333333333333334
+Logistic,Race,Other,17,1.0
+Logistic,Race,Other,18,0.7222222222222222
+Logistic,Race,Other,19,0.9428571428571428
+Logistic,Race,Other,20,0.5333333333333334
+Logistic,Race,Other,21,0.7333333333333334
+Logistic,Race,Other,22,0.9166666666666666
+Logistic,Race,Other,23,0.7755102040816325
+Logistic,Race,Other,24,0.8928571428571428
+Logistic,Race,Other,25,1.0
+Logistic,Race,Other,26,0.9387755102040816
+Logistic,Race,Other,27,0.41666666666666663
+Logistic,Race,Other,28,0.7142857142857142
+Logistic,Race,Other,29,0.9
+Logistic,Race,Other,30,0.8
+Logistic,Race,Other,31,0.9333333333333333
+Logistic,Race,Other,32,0.6666666666666667
+Logistic,Race,Other,33,0.8928571428571428
+Logistic,Race,Other,34,0.611111111111111
+Logistic,Race,Other,35,0.8666666666666667
+Logistic,Race,Other,36,0.6
+Logistic,Race,Other,37,0.8863636363636364
+Logistic,Race,Other,38,0.375
+Logistic,Race,Other,39,0.8571428571428571
+Logistic,Race,Other,40,1.0
+Logistic,Race,Other,41,0.7428571428571429
+Logistic,Race,Other,42,0.6785714285714286
+Logistic,Race,Other,43,1.0
+Logistic,Race,Other,44,0.4
+Logistic,Race,Other,45,0.75
+Logistic,Race,Other,46,0.6071428571428572
+Logistic,Race,Other,47,0.75
+Logistic,Race,Other,48,0.7333333333333334
+Logistic,Race,Other,49,0.8333333333333334
+Logistic,Race,Other,50,0.92
+Logistic,Race,Asian,1,0.8333333333333333
+Logistic,Race,Asian,2,1.0
+Logistic,Race,Asian,3,1.0
+Logistic,Race,Asian,4,1.0
+Logistic,Race,Asian,5,0.5
+Logistic,Race,Asian,6,0.0
+Logistic,Race,Asian,7,1.0
+Logistic,Race,Asian,8,1.0
+Logistic,Race,Asian,9,0.5
+Logistic,Race,Asian,10,1.0
+Logistic,Race,Asian,11,0.33333333333333337
+Logistic,Race,Asian,12,1.0
+Logistic,Race,Asian,13,1.0
+Logistic,Race,Asian,14,1.0
+Logistic,Race,Asian,15,1.0
+Logistic,Race,Asian,16,0.0
+Logistic,Race,Asian,17,0.8
+Logistic,Race,Asian,18,0.3333333333333333
+Logistic,Race,Asian,19,1.0
+Logistic,Race,Asian,20,1.0
+Logistic,Race,Asian,21,0.888888888888889
+Logistic,Race,Asian,22,0.6666666666666666
+Logistic,Race,Asian,23,0.5
+Logistic,Race,Asian,24,0.33333333333333337
+Logistic,Race,Asian,25,1.0
+Logistic,Race,Asian,26,0.8
+Logistic,Race,Asian,27,0.8333333333333334
+Logistic,Race,Asian,28,1.0
+Logistic,Race,Asian,29,0.7777777777777778
+Logistic,Race,Asian,30,1.0
+Logistic,Race,Asian,31,1.0
+Logistic,Race,Asian,32,0.7777777777777779
+Logistic,Race,Asian,33,1.0
+Logistic,Race,Asian,34,0.6666666666666667
+Logistic,Race,Asian,35,0.0
+Logistic,Race,Asian,36,0.9333333333333333
+Logistic,Race,Black or African American,1,0.8958333333333334
+Logistic,Race,Black or African American,2,0.8205128205128205
+Logistic,Race,Black or African American,3,0.8
+Logistic,Race,Black or African American,4,0.9444444444444445
+Logistic,Race,Black or African American,5,0.7916666666666666
+Logistic,Race,Black or African American,6,0.85
+Logistic,Race,Black or African American,7,0.48333333333333334
+Logistic,Race,Black or African American,8,0.7555555555555556
+Logistic,Race,Black or African American,9,0.8409090909090909
+Logistic,Race,Black or African American,10,0.9714285714285715
+Logistic,Race,Black or African American,11,0.7582417582417582
+Logistic,Race,Black or African American,12,0.925
+Logistic,Race,Black or African American,13,0.875
+Logistic,Race,Black or African American,14,0.8395061728395061
+Logistic,Race,Black or African American,15,0.8888888888888888
+Logistic,Race,Black or African American,16,0.7321428571428571
+Logistic,Race,Black or African American,17,0.9166666666666667
+Logistic,Race,Black or African American,18,0.9444444444444445
+Logistic,Race,Black or African American,19,0.7222222222222222
+Logistic,Race,Black or African American,20,0.8703703703703703
+Logistic,Race,Black or African American,21,0.6909090909090909
+Logistic,Race,Black or African American,22,1.0
+Logistic,Race,Black or African American,23,0.7954545454545454
+Logistic,Race,Black or African American,24,0.8271604938271605
+Logistic,Race,Black or African American,25,0.9761904761904763
+Logistic,Race,Black or African American,26,1.0
+Logistic,Race,Black or African American,27,0.35555555555555557
+Logistic,Race,Black or African American,28,0.7777777777777778
+Logistic,Race,Black or African American,29,0.9841269841269841
+Logistic,Race,Black or African American,30,0.8148148148148149
+Logistic,Race,Black or African American,31,0.8
+Logistic,Race,Black or African American,32,0.865079365079365
+Logistic,Race,Black or African American,33,0.7428571428571429
+Logistic,Race,Black or African American,34,0.888888888888889
+Logistic,Race,Black or African American,35,0.6296296296296297
+Logistic,Race,Black or African American,36,0.8148148148148148
+Logistic,Race,Black or African American,37,0.6799999999999999
+Logistic,Race,Black or African American,38,0.6944444444444444
+Logistic,Race,Black or African American,39,0.9857142857142858
+Logistic,Race,Black or African American,40,0.8666666666666667
+Logistic,Race,Black or African American,41,0.5454545454545454
+Logistic,Race,Black or African American,42,0.875
+Logistic,Race,Black or African American,43,0.8333333333333334
+Logistic,Race,Black or African American,44,0.836734693877551
+Logistic,Race,Black or African American,45,0.875
+Logistic,Race,Black or African American,46,0.75
+Logistic,Race,Black or African American,47,0.775
+Logistic,Race,Black or African American,48,0.9624999999999999
+Logistic,Race,Black or African American,49,0.6607142857142856
+Logistic,Race,Black or African American,50,0.8571428571428572
+Logistic,Race,American Indian/Alaska Native,1,1.0
+Logistic,Race,Unknown or not reported,1,1.0
+Logistic,Race,Unknown or not reported,2,0.6666666666666666
+Logistic,Race,Unknown or not reported,3,0.0
+Logistic,Race,Unknown or not reported,4,0.5
+Logistic,Race,Unknown or not reported,5,1.0
+Logistic,Race,Unknown or not reported,6,1.0
+Logistic,Race,Unknown or not reported,7,1.0
+Logistic,Race,Unknown or not reported,8,0.0
+Logistic,Race,Unknown or not reported,9,1.0
+Logistic,Race,Unknown or not reported,10,0.0
+Logistic,Race,Unknown or not reported,11,0.75
+Logistic,Race,Unknown or not reported,12,0.0
+Logistic,Race,Unknown or not reported,13,0.0
+Logistic,Race,Unknown or not reported,14,1.0
+Logistic,Race,Unknown or not reported,15,0.0
+Logistic,Race,Unknown or not reported,16,1.0
+Logistic,Race,Unknown or not reported,17,1.0
+Logistic,Race,Unknown or not reported,18,1.0
+Logistic,Race,Unknown or not reported,19,0.5
+Logistic,Race,Unknown or not reported,20,1.0
+Logistic,Race,Unknown or not reported,21,1.0
+Logistic,Race,Unknown or not reported,22,1.0
+Logistic,Race,Unknown or not reported,23,0.5
+Logistic,Age_group,50-59,1,0.7632432432432432
+Logistic,Age_group,50-59,2,0.6896551724137931
+Logistic,Age_group,50-59,3,0.7926739926739927
+Logistic,Age_group,50-59,4,0.7957142857142857
+Logistic,Age_group,50-59,5,0.7842261904761905
+Logistic,Age_group,50-59,6,0.725925925925926
+Logistic,Age_group,50-59,7,0.7325174825174826
+Logistic,Age_group,50-59,8,0.761485826001955
+Logistic,Age_group,50-59,9,0.8118279569892474
+Logistic,Age_group,50-59,10,0.764367816091954
+Logistic,Age_group,50-59,11,0.8617511520737327
+Logistic,Age_group,50-59,12,0.8771929824561404
+Logistic,Age_group,50-59,13,0.7105590062111801
+Logistic,Age_group,50-59,14,0.6542857142857144
+Logistic,Age_group,50-59,15,0.7326530612244897
+Logistic,Age_group,50-59,16,0.7767379679144385
+Logistic,Age_group,50-59,17,0.7748538011695907
+Logistic,Age_group,50-59,18,0.7814776274713839
+Logistic,Age_group,50-59,19,0.8223981900452488
+Logistic,Age_group,50-59,20,0.6741666666666666
+Logistic,Age_group,50-59,21,0.6415882967607105
+Logistic,Age_group,50-59,22,0.8048780487804877
+Logistic,Age_group,50-59,23,0.7123161764705882
+Logistic,Age_group,50-59,24,0.7972350230414746
+Logistic,Age_group,50-59,25,0.8668261562998404
+Logistic,Age_group,50-59,26,0.7893518518518519
+Logistic,Age_group,50-59,27,0.6527777777777777
+Logistic,Age_group,50-59,28,0.7786811201445348
+Logistic,Age_group,50-59,29,0.7864293659621803
+Logistic,Age_group,50-59,30,0.7949579831932774
+Logistic,Age_group,50-59,31,0.6932938856015779
+Logistic,Age_group,50-59,32,0.8058968058968059
+Logistic,Age_group,50-59,33,0.8347996089931574
+Logistic,Age_group,50-59,34,0.7382920110192838
+Logistic,Age_group,50-59,35,0.727027027027027
+Logistic,Age_group,50-59,36,0.8210227272727273
+Logistic,Age_group,50-59,37,0.767948717948718
+Logistic,Age_group,50-59,38,0.6854345165238679
+Logistic,Age_group,50-59,39,0.7799188640973631
+Logistic,Age_group,50-59,40,0.7890625
+Logistic,Age_group,50-59,41,0.6272865853658536
+Logistic,Age_group,50-59,42,0.7626262626262627
+Logistic,Age_group,50-59,43,0.8376623376623378
+Logistic,Age_group,50-59,44,0.7822660098522167
+Logistic,Age_group,50-59,45,0.828173374613003
+Logistic,Age_group,50-59,46,0.7201646090534979
+Logistic,Age_group,50-59,47,0.8421052631578948
+Logistic,Age_group,50-59,48,0.7391975308641976
+Logistic,Age_group,50-59,49,0.6854354354354355
+Logistic,Age_group,50-59,50,0.8359073359073358
+Logistic,Age_group,60-69,1,0.7522711390635919
+Logistic,Age_group,60-69,2,0.7763280521901212
+Logistic,Age_group,60-69,3,0.676836611802489
+Logistic,Age_group,60-69,4,0.7529644268774704
+Logistic,Age_group,60-69,5,0.7865384615384615
+Logistic,Age_group,60-69,6,0.7372234935163997
+Logistic,Age_group,60-69,7,0.6736111111111112
+Logistic,Age_group,60-69,8,0.7679841897233202
+Logistic,Age_group,60-69,9,0.8081896551724138
+Logistic,Age_group,60-69,10,0.7800925925925926
+Logistic,Age_group,60-69,11,0.7246376811594203
+Logistic,Age_group,60-69,12,0.7941299790356393
+Logistic,Age_group,60-69,13,0.7280890804597702
+Logistic,Age_group,60-69,14,0.7860465116279068
+Logistic,Age_group,60-69,15,0.7070828331332533
+Logistic,Age_group,60-69,16,0.7772215269086358
+Logistic,Age_group,60-69,17,0.7691622103386809
+Logistic,Age_group,60-69,18,0.7051393728222997
+Logistic,Age_group,60-69,19,0.739010989010989
+Logistic,Age_group,60-69,20,0.7916959887403238
+Logistic,Age_group,60-69,21,0.7301948051948053
+Logistic,Age_group,60-69,22,0.8155844155844155
+Logistic,Age_group,60-69,23,0.7055555555555555
+Logistic,Age_group,60-69,24,0.7639502207948615
+Logistic,Age_group,60-69,25,0.7733333333333333
+Logistic,Age_group,60-69,26,0.7686363636363637
+Logistic,Age_group,60-69,27,0.6862659060991663
+Logistic,Age_group,60-69,28,0.6827118644067797
+Logistic,Age_group,60-69,29,0.8156028368794327
+Logistic,Age_group,60-69,30,0.7835276967930029
+Logistic,Age_group,60-69,31,0.7735849056603774
+Logistic,Age_group,60-69,32,0.8029168309026409
+Logistic,Age_group,60-69,33,0.7025925925925925
+Logistic,Age_group,60-69,34,0.7019400352733687
+Logistic,Age_group,60-69,35,0.736231884057971
+Logistic,Age_group,60-69,36,0.8091954022988507
+Logistic,Age_group,60-69,37,0.7026112185686654
+Logistic,Age_group,60-69,38,0.640625
+Logistic,Age_group,60-69,39,0.7045118343195267
+Logistic,Age_group,60-69,40,0.8380566801619433
+Logistic,Age_group,60-69,41,0.797119341563786
+Logistic,Age_group,60-69,42,0.7692307692307693
+Logistic,Age_group,60-69,43,0.73224043715847
+Logistic,Age_group,60-69,44,0.6672802577082375
+Logistic,Age_group,60-69,45,0.7676767676767676
+Logistic,Age_group,60-69,46,0.7477077787636794
+Logistic,Age_group,60-69,47,0.7388888888888889
+Logistic,Age_group,60-69,48,0.7533364012885412
+Logistic,Age_group,60-69,49,0.7480851063829786
+Logistic,Age_group,60-69,50,0.7924242424242425
+Logistic,Age_group,70-79,1,0.7034659820282413
+Logistic,Age_group,70-79,2,0.6796747967479675
+Logistic,Age_group,70-79,3,0.6973180076628352
+Logistic,Age_group,70-79,4,0.7436293436293436
+Logistic,Age_group,70-79,5,0.853030303030303
+Logistic,Age_group,70-79,6,0.6470588235294117
+Logistic,Age_group,70-79,7,0.8114973262032086
+Logistic,Age_group,70-79,8,0.6904388714733543
+Logistic,Age_group,70-79,9,0.8089330024813896
+Logistic,Age_group,70-79,10,0.7639751552795032
+Logistic,Age_group,70-79,11,0.8661616161616162
+Logistic,Age_group,70-79,12,0.7177142857142857
+Logistic,Age_group,70-79,13,0.7007211538461539
+Logistic,Age_group,70-79,14,0.7158067158067158
+Logistic,Age_group,70-79,15,0.7690058479532164
+Logistic,Age_group,70-79,16,0.6824372759856631
+Logistic,Age_group,70-79,17,0.7655502392344498
+Logistic,Age_group,70-79,18,0.8058076225045372
+Logistic,Age_group,70-79,19,0.769345238095238
+Logistic,Age_group,70-79,20,0.6573333333333333
+Logistic,Age_group,70-79,21,0.7708333333333334
+Logistic,Age_group,70-79,22,0.7311827956989247
+Logistic,Age_group,70-79,23,0.7699335548172758
+Logistic,Age_group,70-79,24,0.6642411642411642
+Logistic,Age_group,70-79,25,0.7405913978494624
+Logistic,Age_group,70-79,26,0.8650793650793651
+Logistic,Age_group,70-79,27,0.681
+Logistic,Age_group,70-79,28,0.7261904761904763
+Logistic,Age_group,70-79,29,0.6794871794871795
+Logistic,Age_group,70-79,30,0.7681318681318681
+Logistic,Age_group,70-79,31,0.7579185520361991
+Logistic,Age_group,70-79,32,0.8199404761904762
+Logistic,Age_group,70-79,33,0.7661637931034483
+Logistic,Age_group,70-79,34,0.6743961352657005
+Logistic,Age_group,70-79,35,0.7030603804797352
+Logistic,Age_group,70-79,36,0.6822916666666666
+Logistic,Age_group,70-79,37,0.688034188034188
+Logistic,Age_group,70-79,38,0.7552910052910053
+Logistic,Age_group,70-79,39,0.7657784011220197
+Logistic,Age_group,70-79,40,0.7857142857142857
+Logistic,Age_group,70-79,41,0.7772988505747126
+Logistic,Age_group,70-79,42,0.6805555555555556
+Logistic,Age_group,70-79,43,0.8378378378378378
+Logistic,Age_group,70-79,44,0.5965909090909091
+Logistic,Age_group,70-79,45,0.7675324675324675
+Logistic,Age_group,70-79,46,0.6608695652173913
+Logistic,Age_group,70-79,47,0.7378167641325536
+Logistic,Age_group,70-79,48,0.6511627906976745
+Logistic,Age_group,70-79,49,0.8235294117647058
+Logistic,Age_group,70-79,50,0.7831578947368422
+Logistic,Age_group,80+,1,0.7355371900826446
+Logistic,Age_group,80+,2,0.5753968253968255
+Logistic,Age_group,80+,3,0.554945054945055
+Logistic,Age_group,80+,4,0.7015873015873016
+Logistic,Age_group,80+,5,0.7025641025641026
+Logistic,Age_group,80+,6,0.6428571428571429
+Logistic,Age_group,80+,7,0.5343749999999999
+Logistic,Age_group,80+,8,0.7087912087912088
+Logistic,Age_group,80+,9,0.7913043478260869
+Logistic,Age_group,80+,10,0.6954887218045113
+Logistic,Age_group,80+,11,0.75
+Logistic,Age_group,80+,12,0.7619047619047619
+Logistic,Age_group,80+,13,0.6636904761904762
+Logistic,Age_group,80+,14,0.6534090909090909
+Logistic,Age_group,80+,15,0.48663101604278075
+Logistic,Age_group,80+,16,0.5840336134453782
+Logistic,Age_group,80+,17,0.7901785714285714
+Logistic,Age_group,80+,18,0.6992481203007519
+Logistic,Age_group,80+,19,0.551948051948052
+Logistic,Age_group,80+,20,0.5833333333333333
+Logistic,Age_group,80+,21,0.7272727272727273
+Logistic,Age_group,80+,22,0.6313131313131313
+Logistic,Age_group,80+,23,0.5887445887445888
+Logistic,Age_group,80+,24,0.5630252100840336
+Logistic,Age_group,80+,25,0.7523219814241486
+Logistic,Age_group,80+,26,0.675
+Logistic,Age_group,80+,27,0.6587301587301587
+Logistic,Age_group,80+,28,0.7218934911242604
+Logistic,Age_group,80+,29,0.665158371040724
+Logistic,Age_group,80+,30,0.6242424242424243
+Logistic,Age_group,80+,31,0.7846153846153846
+Logistic,Age_group,80+,32,0.6456140350877193
+Logistic,Age_group,80+,33,0.7137254901960784
+Logistic,Age_group,80+,34,0.6319444444444444
+Logistic,Age_group,80+,35,0.6755952380952381
+Logistic,Age_group,80+,36,0.5882352941176471
+Logistic,Age_group,80+,37,0.712962962962963
+Logistic,Age_group,80+,38,0.7052631578947368
+Logistic,Age_group,80+,39,0.5676470588235294
+Logistic,Age_group,80+,40,0.6813186813186813
+Logistic,Age_group,80+,41,0.6882591093117408
+Logistic,Age_group,80+,42,0.6138888888888889
+Logistic,Age_group,80+,43,0.6160714285714286
+Logistic,Age_group,80+,44,0.7722222222222223
+Logistic,Age_group,80+,45,0.6111111111111112
+Logistic,Age_group,80+,46,0.6111111111111112
+Logistic,Age_group,80+,47,0.6704545454545454
+Logistic,Age_group,80+,48,0.6862745098039216
+Logistic,Age_group,80+,49,0.6996336996336996
+Logistic,Age_group,80+,50,0.5026455026455027
+Logistic,Age_group,<50,1,0.765625
+Logistic,Age_group,<50,2,0.8585858585858585
+Logistic,Age_group,<50,3,0.7250000000000001
+Logistic,Age_group,<50,4,0.9166666666666667
+Logistic,Age_group,<50,5,0.628099173553719
+Logistic,Age_group,<50,6,0.5974025974025974
+Logistic,Age_group,<50,7,0.8412698412698413
+Logistic,Age_group,<50,8,0.9523809523809524
+Logistic,Age_group,<50,9,0.7410714285714286
+Logistic,Age_group,<50,10,0.8307692307692308
+Logistic,Age_group,<50,11,0.7863247863247863
+Logistic,Age_group,<50,12,0.5111111111111111
+Logistic,Age_group,<50,13,0.8444444444444444
+Logistic,Age_group,<50,14,0.7846153846153847
+Logistic,Age_group,<50,15,0.7190082644628099
+Logistic,Age_group,<50,16,0.8
+Logistic,Age_group,<50,17,0.711111111111111
+Logistic,Age_group,<50,18,0.8452380952380952
+Logistic,Age_group,<50,19,0.7888888888888889
+Logistic,Age_group,<50,20,0.7142857142857143
+Logistic,Age_group,<50,21,0.75
+Logistic,Age_group,<50,22,0.8484848484848485
+Logistic,Age_group,<50,23,0.9494949494949494
+Logistic,Age_group,<50,24,0.7243589743589745
+Logistic,Age_group,<50,25,0.75
+Logistic,Age_group,<50,26,0.7307692307692308
+Logistic,Age_group,<50,27,0.75
+Logistic,Age_group,<50,28,0.8857142857142857
+Logistic,Age_group,<50,29,0.7142857142857142
+Logistic,Age_group,<50,30,0.763888888888889
+Logistic,Age_group,<50,31,0.6749999999999999
+Logistic,Age_group,<50,32,0.75
+Logistic,Age_group,<50,33,0.8545454545454545
+Logistic,Age_group,<50,34,0.859504132231405
+Logistic,Age_group,<50,35,0.6742424242424242
+Logistic,Age_group,<50,36,0.5208333333333333
+Logistic,Age_group,<50,37,0.738562091503268
+Logistic,Age_group,<50,38,0.7962962962962963
+Logistic,Age_group,<50,39,0.9523809523809523
+Logistic,Age_group,<50,40,0.9191919191919191
+Logistic,Age_group,<50,41,0.8979591836734694
+Logistic,Age_group,<50,42,0.7878787878787878
+Logistic,Age_group,<50,43,0.6666666666666667
+Logistic,Age_group,<50,44,0.7373737373737373
+Logistic,Age_group,<50,45,0.7846153846153846
+Logistic,Age_group,<50,46,0.6909090909090909
+Logistic,Age_group,<50,47,0.9365079365079364
+Logistic,Age_group,<50,48,0.8068181818181819
+Logistic,Age_group,<50,49,0.7962962962962963
+Logistic,Age_group,<50,50,0.803030303030303
+SVM,Sex,Male,1,0.7736418511066397
+SVM,Sex,Male,2,0.7326428845416186
+SVM,Sex,Male,3,0.7463235294117647
+SVM,Sex,Male,4,0.7855614973262033
+SVM,Sex,Male,5,0.8049999999999999
+SVM,Sex,Male,6,0.7637816011235955
+SVM,Sex,Male,7,0.700420168067227
+SVM,Sex,Male,8,0.8149771689497717
+SVM,Sex,Male,9,0.7888845247446975
+SVM,Sex,Male,10,0.7404184247538679
+SVM,Sex,Male,11,0.76440329218107
+SVM,Sex,Male,12,0.7734741784037559
+SVM,Sex,Male,13,0.7738609583660644
+SVM,Sex,Male,14,0.7237333333333333
+SVM,Sex,Male,15,0.7474048442906575
+SVM,Sex,Male,16,0.7534602076124567
+SVM,Sex,Male,17,0.7604979561501302
+SVM,Sex,Male,18,0.7605902777777778
+SVM,Sex,Male,19,0.8083623693379791
+SVM,Sex,Male,20,0.7320910973084886
+SVM,Sex,Male,21,0.7768888888888889
+SVM,Sex,Male,22,0.7824037706205812
+SVM,Sex,Male,23,0.6895959595959595
+SVM,Sex,Male,24,0.7428137651821862
+SVM,Sex,Male,25,0.7855392156862745
+SVM,Sex,Male,26,0.8745833333333334
+SVM,Sex,Male,27,0.6596218020022246
+SVM,Sex,Male,28,0.7462301587301587
+SVM,Sex,Male,29,0.7846153846153846
+SVM,Sex,Male,30,0.7294685990338164
+SVM,Sex,Male,31,0.7130793401413984
+SVM,Sex,Male,32,0.8251923421005546
+SVM,Sex,Male,33,0.7328930471473124
+SVM,Sex,Male,34,0.7093866353125613
+SVM,Sex,Male,35,0.7804706708816298
+SVM,Sex,Male,36,0.7757553011822105
+SVM,Sex,Male,37,0.7400599400599401
+SVM,Sex,Male,38,0.7081410678971654
+SVM,Sex,Male,39,0.782068311195446
+SVM,Sex,Male,40,0.7893226176808266
+SVM,Sex,Male,41,0.7617232808616404
+SVM,Sex,Male,42,0.7372960372960373
+SVM,Sex,Male,43,0.7492640692640693
+SVM,Sex,Male,44,0.716655266757866
+SVM,Sex,Male,45,0.8115942028985507
+SVM,Sex,Male,46,0.737801293356849
+SVM,Sex,Male,47,0.7767229254571028
+SVM,Sex,Male,48,0.7242239467849224
+SVM,Sex,Male,49,0.7828767123287671
+SVM,Sex,Male,50,0.7991071428571429
+SVM,Sex,Female,1,0.8448827292110874
+SVM,Sex,Female,2,0.8397058823529412
+SVM,Sex,Female,3,0.768870523415978
+SVM,Sex,Female,4,0.7754629629629629
+SVM,Sex,Female,5,0.820625
+SVM,Sex,Female,6,0.7483358934971838
+SVM,Sex,Female,7,0.7981220657276995
+SVM,Sex,Female,8,0.7209072978303748
+SVM,Sex,Female,9,0.8275555555555555
+SVM,Sex,Female,10,0.8478545264259549
+SVM,Sex,Female,11,0.7872068230277185
+SVM,Sex,Female,12,0.8370841487279844
+SVM,Sex,Female,13,0.756
+SVM,Sex,Female,14,0.8154099190283401
+SVM,Sex,Female,15,0.7707692307692307
+SVM,Sex,Female,16,0.8012326656394453
+SVM,Sex,Female,17,0.8703353802550781
+SVM,Sex,Female,18,0.8294494238156209
+SVM,Sex,Female,19,0.7377717391304349
+SVM,Sex,Female,20,0.7662076271186441
+SVM,Sex,Female,21,0.7109079445145019
+SVM,Sex,Female,22,0.8107777777777777
+SVM,Sex,Female,23,0.8075927523727351
+SVM,Sex,Female,24,0.7746236559139784
+SVM,Sex,Female,25,0.8364583333333334
+SVM,Sex,Female,26,0.7418743228602384
+SVM,Sex,Female,27,0.8127403846153847
+SVM,Sex,Female,28,0.7610481900954918
+SVM,Sex,Female,29,0.7942396313364056
+SVM,Sex,Female,30,0.8413559322033898
+SVM,Sex,Female,31,0.8335555555555556
+SVM,Sex,Female,32,0.7794334975369458
+SVM,Sex,Female,33,0.791427203065134
+SVM,Sex,Female,34,0.7764508928571427
+SVM,Sex,Female,35,0.7568181818181818
+SVM,Sex,Female,36,0.8288224121557454
+SVM,Sex,Female,37,0.7905405405405406
+SVM,Sex,Female,38,0.7746786983866557
+SVM,Sex,Female,39,0.7519813519813521
+SVM,Sex,Female,40,0.8185336976320582
+SVM,Sex,Female,41,0.7957251082251082
+SVM,Sex,Female,42,0.739630898021309
+SVM,Sex,Female,43,0.7892411642411643
+SVM,Sex,Female,44,0.8028683181225554
+SVM,Sex,Female,45,0.822310405643739
+SVM,Sex,Female,46,0.7912946428571428
+SVM,Sex,Female,47,0.8363636363636364
+SVM,Sex,Female,48,0.7808267997148965
+SVM,Sex,Female,49,0.8029689608636977
+SVM,Sex,Female,50,0.7475369458128079
+SVM,Race,White,1,0.8038150932887775
+SVM,Race,White,2,0.7708677685950414
+SVM,Race,White,3,0.7607276119402985
+SVM,Race,White,4,0.7624644315229493
+SVM,Race,White,5,0.8131649831649831
+SVM,Race,White,6,0.7513699502994775
+SVM,Race,White,7,0.7527985074626865
+SVM,Race,White,8,0.7627186009538951
+SVM,Race,White,9,0.8020102536427416
+SVM,Race,White,10,0.7656086729362591
+SVM,Race,White,11,0.773606210303458
+SVM,Race,White,12,0.7995535714285714
+SVM,Race,White,13,0.7551150895140665
+SVM,Race,White,14,0.7612591911764706
+SVM,Race,White,15,0.7506213211249183
+SVM,Race,White,16,0.7789888079125455
+SVM,Race,White,17,0.7946564885496185
+SVM,Race,White,18,0.7938492063492063
+SVM,Race,White,19,0.7705527497194163
+SVM,Race,White,20,0.7410619351408824
+SVM,Race,White,21,0.7670781893004116
+SVM,Race,White,22,0.7811941251596424
+SVM,Race,White,23,0.7399809160305343
+SVM,Race,White,24,0.7404622667780563
+SVM,Race,White,25,0.8001024458957614
+SVM,Race,White,26,0.8072714916751614
+SVM,Race,White,27,0.7299107142857142
+SVM,Race,White,28,0.7557951482479784
+SVM,Race,White,29,0.7696025778732547
+SVM,Race,White,30,0.7814814814814816
+SVM,Race,White,31,0.758053508053508
+SVM,Race,White,32,0.8072421620087955
+SVM,Race,White,33,0.755588577335573
+SVM,Race,White,34,0.735011079455524
+SVM,Race,White,35,0.7726996966632963
+SVM,Race,White,36,0.7963523917707939
+SVM,Race,White,37,0.7554879374049119
+SVM,Race,White,38,0.7182729007633588
+SVM,Race,White,39,0.7685224089635854
+SVM,Race,White,40,0.799264705882353
+SVM,Race,White,41,0.7699115044247787
+SVM,Race,White,42,0.7424242424242424
+SVM,Race,White,43,0.7528250510551394
+SVM,Race,White,44,0.7538087733123193
+SVM,Race,White,45,0.8153937475267116
+SVM,Race,White,46,0.7572601227840242
+SVM,Race,White,47,0.7967061245496656
+SVM,Race,White,48,0.7310101279317698
+SVM,Race,White,49,0.7921858028241007
+SVM,Race,White,50,0.7704721634954192
+SVM,Race,Other,1,0.45
+SVM,Race,Other,2,0.7
+SVM,Race,Other,3,0.75
+SVM,Race,Other,4,0.7
+SVM,Race,Other,5,1.0
+SVM,Race,Other,6,0.9047619047619048
+SVM,Race,Other,7,0.9722222222222222
+SVM,Race,Other,8,0.6190476190476191
+SVM,Race,Other,9,0.7333333333333334
+SVM,Race,Other,10,0.6666666666666667
+SVM,Race,Other,11,0.7619047619047619
+SVM,Race,Other,12,1.0
+SVM,Race,Other,13,0.7777777777777778
+SVM,Race,Other,14,0.5
+SVM,Race,Other,15,0.8
+SVM,Race,Other,16,0.5555555555555556
+SVM,Race,Other,17,1.0
+SVM,Race,Other,18,0.6666666666666666
+SVM,Race,Other,19,0.9428571428571428
+SVM,Race,Other,20,0.6666666666666667
+SVM,Race,Other,21,0.6333333333333333
+SVM,Race,Other,22,1.0
+SVM,Race,Other,23,0.8571428571428571
+SVM,Race,Other,24,0.8571428571428572
+SVM,Race,Other,25,0.625
+SVM,Race,Other,26,0.8979591836734694
+SVM,Race,Other,27,0.41666666666666663
+SVM,Race,Other,28,0.7142857142857143
+SVM,Race,Other,29,0.8
+SVM,Race,Other,30,0.6
+SVM,Race,Other,31,0.8666666666666667
+SVM,Race,Other,32,0.6296296296296297
+SVM,Race,Other,33,0.9285714285714286
+SVM,Race,Other,34,0.6666666666666667
+SVM,Race,Other,35,0.6666666666666666
+SVM,Race,Other,36,0.6000000000000001
+SVM,Race,Other,37,0.8977272727272727
+SVM,Race,Other,38,0.625
+SVM,Race,Other,39,0.7142857142857142
+SVM,Race,Other,40,1.0
+SVM,Race,Other,41,0.6285714285714286
+SVM,Race,Other,42,0.6428571428571429
+SVM,Race,Other,43,1.0
+SVM,Race,Other,44,0.6
+SVM,Race,Other,45,0.75
+SVM,Race,Other,46,0.7142857142857142
+SVM,Race,Other,47,0.75
+SVM,Race,Other,48,0.7666666666666667
+SVM,Race,Other,49,0.7777777777777778
+SVM,Race,Other,50,0.88
+SVM,Race,Asian,1,0.9166666666666666
+SVM,Race,Asian,2,1.0
+SVM,Race,Asian,3,1.0
+SVM,Race,Asian,4,1.0
+SVM,Race,Asian,5,0.5
+SVM,Race,Asian,6,0.0
+SVM,Race,Asian,7,1.0
+SVM,Race,Asian,8,1.0
+SVM,Race,Asian,9,0.625
+SVM,Race,Asian,10,1.0
+SVM,Race,Asian,11,0.6666666666666667
+SVM,Race,Asian,12,1.0
+SVM,Race,Asian,13,1.0
+SVM,Race,Asian,14,1.0
+SVM,Race,Asian,15,1.0
+SVM,Race,Asian,16,0.0
+SVM,Race,Asian,17,0.9333333333333333
+SVM,Race,Asian,18,0.3333333333333333
+SVM,Race,Asian,19,1.0
+SVM,Race,Asian,20,1.0
+SVM,Race,Asian,21,0.888888888888889
+SVM,Race,Asian,22,0.6666666666666666
+SVM,Race,Asian,23,1.0
+SVM,Race,Asian,24,1.0
+SVM,Race,Asian,25,1.0
+SVM,Race,Asian,26,0.85
+SVM,Race,Asian,27,1.0
+SVM,Race,Asian,28,1.0
+SVM,Race,Asian,29,0.7777777777777778
+SVM,Race,Asian,30,1.0
+SVM,Race,Asian,31,1.0
+SVM,Race,Asian,32,1.0
+SVM,Race,Asian,33,1.0
+SVM,Race,Asian,34,0.6666666666666667
+SVM,Race,Asian,35,0.5
+SVM,Race,Asian,36,0.9333333333333333
+SVM,Race,Black or African American,1,0.9375
+SVM,Race,Black or African American,2,0.8205128205128205
+SVM,Race,Black or African American,3,0.925
+SVM,Race,Black or African American,4,0.9722222222222223
+SVM,Race,Black or African American,5,0.7222222222222222
+SVM,Race,Black or African American,6,0.85
+SVM,Race,Black or African American,7,0.6499999999999999
+SVM,Race,Black or African American,8,0.7777777777777778
+SVM,Race,Black or African American,9,0.8295454545454546
+SVM,Race,Black or African American,10,0.9571428571428571
+SVM,Race,Black or African American,11,0.7472527472527472
+SVM,Race,Black or African American,12,0.9750000000000001
+SVM,Race,Black or African American,13,0.875
+SVM,Race,Black or African American,14,0.8518518518518519
+SVM,Race,Black or African American,15,0.861111111111111
+SVM,Race,Black or African American,16,0.7321428571428572
+SVM,Race,Black or African American,17,1.0
+SVM,Race,Black or African American,18,0.9444444444444445
+SVM,Race,Black or African American,19,0.7444444444444445
+SVM,Race,Black or African American,20,0.9444444444444445
+SVM,Race,Black or African American,21,0.6909090909090909
+SVM,Race,Black or African American,22,1.0
+SVM,Race,Black or African American,23,0.8863636363636362
+SVM,Race,Black or African American,24,0.8641975308641976
+SVM,Race,Black or African American,25,0.9047619047619049
+SVM,Race,Black or African American,26,0.9722222222222223
+SVM,Race,Black or African American,27,0.6222222222222222
+SVM,Race,Black or African American,28,0.7555555555555555
+SVM,Race,Black or African American,29,1.0
+SVM,Race,Black or African American,30,0.8518518518518517
+SVM,Race,Black or African American,31,0.8666666666666667
+SVM,Race,Black or African American,32,0.9206349206349207
+SVM,Race,Black or African American,33,0.7714285714285714
+SVM,Race,Black or African American,34,1.0
+SVM,Race,Black or African American,35,0.7407407407407408
+SVM,Race,Black or African American,36,0.8703703703703705
+SVM,Race,Black or African American,37,0.8400000000000001
+SVM,Race,Black or African American,38,0.9027777777777778
+SVM,Race,Black or African American,39,0.9285714285714286
+SVM,Race,Black or African American,40,0.9111111111111112
+SVM,Race,Black or African American,41,0.75
+SVM,Race,Black or African American,42,0.8625
+SVM,Race,Black or African American,43,0.8571428571428571
+SVM,Race,Black or African American,44,0.8571428571428572
+SVM,Race,Black or African American,45,0.9583333333333334
+SVM,Race,Black or African American,46,0.7142857142857142
+SVM,Race,Black or African American,47,0.7
+SVM,Race,Black or African American,48,1.0
+SVM,Race,Black or African American,49,0.8035714285714285
+SVM,Race,Black or African American,50,0.8412698412698413
+SVM,Race,American Indian/Alaska Native,1,1.0
+SVM,Race,Unknown or not reported,1,1.0
+SVM,Race,Unknown or not reported,2,0.3333333333333333
+SVM,Race,Unknown or not reported,3,0.0
+SVM,Race,Unknown or not reported,4,0.0
+SVM,Race,Unknown or not reported,5,1.0
+SVM,Race,Unknown or not reported,6,1.0
+SVM,Race,Unknown or not reported,7,1.0
+SVM,Race,Unknown or not reported,8,0.0
+SVM,Race,Unknown or not reported,9,1.0
+SVM,Race,Unknown or not reported,10,0.0
+SVM,Race,Unknown or not reported,11,0.75
+SVM,Race,Unknown or not reported,12,0.5
+SVM,Race,Unknown or not reported,13,1.0
+SVM,Race,Unknown or not reported,14,1.0
+SVM,Race,Unknown or not reported,15,0.0
+SVM,Race,Unknown or not reported,16,1.0
+SVM,Race,Unknown or not reported,17,1.0
+SVM,Race,Unknown or not reported,18,0.75
+SVM,Race,Unknown or not reported,19,0.5
+SVM,Race,Unknown or not reported,20,1.0
+SVM,Race,Unknown or not reported,21,1.0
+SVM,Race,Unknown or not reported,22,1.0
+SVM,Race,Unknown or not reported,23,0.5
+SVM,Age_group,50-59,1,0.8572972972972973
+SVM,Age_group,50-59,2,0.7206896551724138
+SVM,Age_group,50-59,3,0.8358974358974358
+SVM,Age_group,50-59,4,0.84
+SVM,Age_group,50-59,5,0.8013392857142857
+SVM,Age_group,50-59,6,0.7587301587301587
+SVM,Age_group,50-59,7,0.7840909090909092
+SVM,Age_group,50-59,8,0.7908113391984359
+SVM,Age_group,50-59,9,0.8664874551971327
+SVM,Age_group,50-59,10,0.7977011494252872
+SVM,Age_group,50-59,11,0.8456221198156683
+SVM,Age_group,50-59,12,0.8960863697705803
+SVM,Age_group,50-59,13,0.7913043478260869
+SVM,Age_group,50-59,14,0.6980952380952381
+SVM,Age_group,50-59,15,0.7612244897959184
+SVM,Age_group,50-59,16,0.8462566844919787
+SVM,Age_group,50-59,17,0.807748538011696
+SVM,Age_group,50-59,18,0.7830385015608741
+SVM,Age_group,50-59,19,0.8676470588235294
+SVM,Age_group,50-59,20,0.7158333333333333
+SVM,Age_group,50-59,21,0.6624869383490073
+SVM,Age_group,50-59,22,0.8483563096500529
+SVM,Age_group,50-59,23,0.714154411764706
+SVM,Age_group,50-59,24,0.8271889400921659
+SVM,Age_group,50-59,25,0.8676236044657097
+SVM,Age_group,50-59,26,0.8368055555555556
+SVM,Age_group,50-59,27,0.7342592592592593
+SVM,Age_group,50-59,28,0.7922312556458897
+SVM,Age_group,50-59,29,0.7597330367074527
+SVM,Age_group,50-59,30,0.8042016806722689
+SVM,Age_group,50-59,31,0.7889546351084813
+SVM,Age_group,50-59,32,0.8230958230958231
+SVM,Age_group,50-59,33,0.8035190615835777
+SVM,Age_group,50-59,34,0.773186409550046
+SVM,Age_group,50-59,35,0.7648648648648648
+SVM,Age_group,50-59,36,0.90625
+SVM,Age_group,50-59,37,0.8025641025641025
+SVM,Age_group,50-59,38,0.7432680538555692
+SVM,Age_group,50-59,39,0.8225152129817445
+SVM,Age_group,50-59,40,0.79296875
+SVM,Age_group,50-59,41,0.7149390243902439
+SVM,Age_group,50-59,42,0.8398989898989899
+SVM,Age_group,50-59,43,0.8896103896103895
+SVM,Age_group,50-59,44,0.8029556650246306
+SVM,Age_group,50-59,45,0.7844427244582044
+SVM,Age_group,50-59,46,0.7932098765432098
+SVM,Age_group,50-59,47,0.868421052631579
+SVM,Age_group,50-59,48,0.7546296296296297
+SVM,Age_group,50-59,49,0.7244744744744746
+SVM,Age_group,50-59,50,0.8069498069498069
+SVM,Age_group,60-69,1,0.8144654088050315
+SVM,Age_group,60-69,2,0.8336439888164027
+SVM,Age_group,60-69,3,0.7414692894419912
+SVM,Age_group,60-69,4,0.7347826086956522
+SVM,Age_group,60-69,5,0.8446153846153847
+SVM,Age_group,60-69,6,0.7887109077040428
+SVM,Age_group,60-69,7,0.7541666666666667
+SVM,Age_group,60-69,8,0.7632411067193676
+SVM,Age_group,60-69,9,0.7948275862068965
+SVM,Age_group,60-69,10,0.7936507936507936
+SVM,Age_group,60-69,11,0.7231121281464532
+SVM,Age_group,60-69,12,0.7870020964360587
+SVM,Age_group,60-69,13,0.7904094827586208
+SVM,Age_group,60-69,14,0.8137420718816067
+SVM,Age_group,60-69,15,0.7991196478591437
+SVM,Age_group,60-69,16,0.7834793491864831
+SVM,Age_group,60-69,17,0.8132798573975045
+SVM,Age_group,60-69,18,0.7861498257839721
+SVM,Age_group,60-69,19,0.7472527472527473
+SVM,Age_group,60-69,20,0.8230119634060521
+SVM,Age_group,60-69,21,0.8038961038961039
+SVM,Age_group,60-69,22,0.8471243042671613
+SVM,Age_group,60-69,23,0.7457070707070708
+SVM,Age_group,60-69,24,0.7444801284624648
+SVM,Age_group,60-69,25,0.8047916666666667
+SVM,Age_group,60-69,26,0.7963636363636364
+SVM,Age_group,60-69,27,0.7564721369021501
+SVM,Age_group,60-69,28,0.7230508474576272
+SVM,Age_group,60-69,29,0.8589440504334122
+SVM,Age_group,60-69,30,0.7940962099125364
+SVM,Age_group,60-69,31,0.7960312296681848
+SVM,Age_group,60-69,32,0.8320851399290501
+SVM,Age_group,60-69,33,0.7444444444444445
+SVM,Age_group,60-69,34,0.7407407407407407
+SVM,Age_group,60-69,35,0.8009661835748793
+SVM,Age_group,60-69,36,0.8089080459770115
+SVM,Age_group,60-69,37,0.780705996131528
+SVM,Age_group,60-69,38,0.7151785714285714
+SVM,Age_group,60-69,39,0.7514792899408285
+SVM,Age_group,60-69,40,0.8178137651821862
+SVM,Age_group,60-69,41,0.834156378600823
+SVM,Age_group,60-69,42,0.735
+SVM,Age_group,60-69,43,0.7360977177756348
+SVM,Age_group,60-69,44,0.7648412333179936
+SVM,Age_group,60-69,45,0.8223905723905723
+SVM,Age_group,60-69,46,0.7843833185448092
+SVM,Age_group,60-69,47,0.7606481481481482
+SVM,Age_group,60-69,48,0.8212149102623102
+SVM,Age_group,60-69,49,0.7974468085106383
+SVM,Age_group,60-69,50,0.8140151515151516
+SVM,Age_group,70-79,1,0.7843388960205392
+SVM,Age_group,70-79,2,0.740650406504065
+SVM,Age_group,70-79,3,0.7867177522349936
+SVM,Age_group,70-79,4,0.7459459459459459
+SVM,Age_group,70-79,5,0.8348484848484848
+SVM,Age_group,70-79,6,0.6956327985739751
+SVM,Age_group,70-79,7,0.7981283422459893
+SVM,Age_group,70-79,8,0.7398119122257053
+SVM,Age_group,70-79,9,0.8684863523573201
+SVM,Age_group,70-79,10,0.7807453416149068
+SVM,Age_group,70-79,11,0.8308080808080808
+SVM,Age_group,70-79,12,0.7542857142857142
+SVM,Age_group,70-79,13,0.7403846153846153
+SVM,Age_group,70-79,14,0.7305487305487306
+SVM,Age_group,70-79,15,0.7953216374269005
+SVM,Age_group,70-79,16,0.7344086021505377
+SVM,Age_group,70-79,17,0.853468899521531
+SVM,Age_group,70-79,18,0.7967332123411978
+SVM,Age_group,70-79,19,0.8020833333333334
+SVM,Age_group,70-79,20,0.6759999999999999
+SVM,Age_group,70-79,21,0.795343137254902
+SVM,Age_group,70-79,22,0.7067448680351905
+SVM,Age_group,70-79,23,0.8081395348837209
+SVM,Age_group,70-79,24,0.764033264033264
+SVM,Age_group,70-79,25,0.7204301075268817
+SVM,Age_group,70-79,26,0.9107142857142857
+SVM,Age_group,70-79,27,0.6779999999999999
+SVM,Age_group,70-79,28,0.7273809523809524
+SVM,Age_group,70-79,29,0.7446581196581196
+SVM,Age_group,70-79,30,0.8021978021978022
+SVM,Age_group,70-79,31,0.7726244343891403
+SVM,Age_group,70-79,32,0.8407738095238095
+SVM,Age_group,70-79,33,0.7586206896551724
+SVM,Age_group,70-79,34,0.7178743961352657
+SVM,Age_group,70-79,35,0.770885028949545
+SVM,Age_group,70-79,36,0.7572916666666667
+SVM,Age_group,70-79,37,0.7384615384615385
+SVM,Age_group,70-79,38,0.7645502645502645
+SVM,Age_group,70-79,39,0.7924263674614306
+SVM,Age_group,70-79,40,0.8160714285714286
+SVM,Age_group,70-79,41,0.757183908045977
+SVM,Age_group,70-79,42,0.7196969696969697
+SVM,Age_group,70-79,43,0.8378378378378378
+SVM,Age_group,70-79,44,0.7491883116883118
+SVM,Age_group,70-79,45,0.7857142857142857
+SVM,Age_group,70-79,46,0.7130434782608694
+SVM,Age_group,70-79,47,0.7397660818713451
+SVM,Age_group,70-79,48,0.6983791402396053
+SVM,Age_group,70-79,49,0.9305882352941176
+SVM,Age_group,70-79,50,0.7326315789473684
+SVM,Age_group,80+,1,0.6776859504132231
+SVM,Age_group,80+,2,0.7182539682539683
+SVM,Age_group,80+,3,0.49450549450549447
+SVM,Age_group,80+,4,0.7047619047619048
+SVM,Age_group,80+,5,0.6820512820512821
+SVM,Age_group,80+,6,0.6224489795918366
+SVM,Age_group,80+,7,0.56875
+SVM,Age_group,80+,8,0.7417582417582418
+SVM,Age_group,80+,9,0.7391304347826088
+SVM,Age_group,80+,10,0.6353383458646616
+SVM,Age_group,80+,11,0.762987012987013
+SVM,Age_group,80+,12,0.6952380952380952
+SVM,Age_group,80+,13,0.6130952380952381
+SVM,Age_group,80+,14,0.7329545454545454
+SVM,Age_group,80+,15,0.5668449197860963
+SVM,Age_group,80+,16,0.6932773109243697
+SVM,Age_group,80+,17,0.8125
+SVM,Age_group,80+,18,0.7706766917293233
+SVM,Age_group,80+,19,0.5616883116883117
+SVM,Age_group,80+,20,0.5777777777777777
+SVM,Age_group,80+,21,0.8116883116883117
+SVM,Age_group,80+,22,0.6161616161616161
+SVM,Age_group,80+,23,0.6883116883116883
+SVM,Age_group,80+,24,0.6470588235294118
+SVM,Age_group,80+,25,0.7801857585139319
+SVM,Age_group,80+,26,0.7261363636363637
+SVM,Age_group,80+,27,0.626984126984127
+SVM,Age_group,80+,28,0.7278106508875739
+SVM,Age_group,80+,29,0.6199095022624435
+SVM,Age_group,80+,30,0.6848484848484848
+SVM,Age_group,80+,31,0.6717948717948719
+SVM,Age_group,80+,32,0.6596491228070176
+SVM,Age_group,80+,33,0.6980392156862745
+SVM,Age_group,80+,34,0.6458333333333334
+SVM,Age_group,80+,35,0.6755952380952381
+SVM,Age_group,80+,36,0.5347593582887701
+SVM,Age_group,80+,37,0.7654320987654322
+SVM,Age_group,80+,38,0.731578947368421
+SVM,Age_group,80+,39,0.6264705882352941
+SVM,Age_group,80+,40,0.6428571428571429
+SVM,Age_group,80+,41,0.7489878542510121
+SVM,Age_group,80+,42,0.5944444444444444
+SVM,Age_group,80+,43,0.5714285714285714
+SVM,Age_group,80+,44,0.7222222222222221
+SVM,Age_group,80+,45,0.7777777777777778
+SVM,Age_group,80+,46,0.6555555555555556
+SVM,Age_group,80+,47,0.7727272727272727
+SVM,Age_group,80+,48,0.6302521008403361
+SVM,Age_group,80+,49,0.717948717948718
+SVM,Age_group,80+,50,0.5132275132275133
+SVM,Age_group,<50,1,0.765625
+SVM,Age_group,<50,2,0.8585858585858586
+SVM,Age_group,<50,3,0.8375
+SVM,Age_group,<50,4,0.9666666666666667
+SVM,Age_group,<50,5,0.8677685950413223
+SVM,Age_group,<50,6,0.7792207792207793
+SVM,Age_group,<50,7,0.865079365079365
+SVM,Age_group,<50,8,0.9523809523809524
+SVM,Age_group,<50,9,0.7142857142857142
+SVM,Age_group,<50,10,0.9230769230769231
+SVM,Age_group,<50,11,0.905982905982906
+SVM,Age_group,<50,12,0.9111111111111112
+SVM,Age_group,<50,13,0.9222222222222222
+SVM,Age_group,<50,14,0.7846153846153846
+SVM,Age_group,<50,15,0.7768595041322314
+SVM,Age_group,<50,16,0.9142857142857144
+SVM,Age_group,<50,17,0.8111111111111111
+SVM,Age_group,<50,18,0.8214285714285715
+SVM,Age_group,<50,19,0.8333333333333334
+SVM,Age_group,<50,20,0.75
+SVM,Age_group,<50,21,0.75
+SVM,Age_group,<50,22,0.8787878787878787
+SVM,Age_group,<50,23,0.8787878787878788
+SVM,Age_group,<50,24,0.826923076923077
+SVM,Age_group,<50,25,0.75
+SVM,Age_group,<50,26,0.8205128205128205
+SVM,Age_group,<50,27,0.8375
+SVM,Age_group,<50,28,0.8142857142857143
+SVM,Age_group,<50,29,0.8785714285714286
+SVM,Age_group,<50,30,0.7361111111111112
+SVM,Age_group,<50,31,0.6000000000000001
+SVM,Age_group,<50,32,0.7916666666666667
+SVM,Age_group,<50,33,0.8181818181818181
+SVM,Age_group,<50,34,0.8429752066115702
+SVM,Age_group,<50,35,0.7803030303030303
+SVM,Age_group,<50,36,0.5833333333333334
+SVM,Age_group,<50,37,0.7450980392156863
+SVM,Age_group,<50,38,0.8703703703703705
+SVM,Age_group,<50,39,0.9047619047619048
+SVM,Age_group,<50,40,0.9696969696969696
+SVM,Age_group,<50,41,0.8367346938775511
+SVM,Age_group,<50,42,0.9242424242424242
+SVM,Age_group,<50,43,0.6
+SVM,Age_group,<50,44,0.7676767676767677
+SVM,Age_group,<50,45,0.9846153846153847
+SVM,Age_group,<50,46,0.8272727272727274
+SVM,Age_group,<50,47,0.9365079365079364
+SVM,Age_group,<50,48,0.8295454545454546
+SVM,Age_group,<50,49,0.7962962962962964
+SVM,Age_group,<50,50,0.7878787878787878
+RF,Sex,Male,1,0.7514252179745138
+RF,Sex,Male,2,0.7140391254315306
+RF,Sex,Male,3,0.7324346405228759
+RF,Sex,Male,4,0.7906951871657754
+RF,Sex,Male,5,0.7564583333333333
+RF,Sex,Male,6,0.764308286516854
+RF,Sex,Male,7,0.714390756302521
+RF,Sex,Male,8,0.7652968036529679
+RF,Sex,Male,9,0.7747446975648075
+RF,Sex,Male,10,0.7124648382559775
+RF,Sex,Male,11,0.7432098765432099
+RF,Sex,Male,12,0.7785301552907186
+RF,Sex,Male,13,0.7911429693637079
+RF,Sex,Male,14,0.7492444444444444
+RF,Sex,Male,15,0.7287197231833911
+RF,Sex,Male,16,0.7222318339100346
+RF,Sex,Male,17,0.7665366034931252
+RF,Sex,Male,18,0.7493055555555554
+RF,Sex,Male,19,0.7948122338366241
+RF,Sex,Male,20,0.7292960662525879
+RF,Sex,Male,21,0.7552592592592593
+RF,Sex,Male,22,0.7579536527886881
+RF,Sex,Male,23,0.6796969696969697
+RF,Sex,Male,24,0.7459514170040487
+RF,Sex,Male,25,0.7289781297134239
+RF,Sex,Male,26,0.8484166666666667
+RF,Sex,Male,27,0.675101965146459
+RF,Sex,Male,28,0.7426587301587302
+RF,Sex,Male,29,0.8178537511870845
+RF,Sex,Male,30,0.701062801932367
+RF,Sex,Male,31,0.7202474469756481
+RF,Sex,Male,32,0.8130255859724459
+RF,Sex,Male,33,0.7228031553843332
+RF,Sex,Male,34,0.7539682539682541
+RF,Sex,Male,35,0.7685282753775904
+RF,Sex,Male,36,0.7527678738975417
+RF,Sex,Male,37,0.7178821178821179
+RF,Sex,Male,38,0.696605141727093
+RF,Sex,Male,39,0.723719165085389
+RF,Sex,Male,40,0.7480864906238041
+RF,Sex,Male,41,0.752444076222038
+RF,Sex,Male,42,0.7446386946386947
+RF,Sex,Male,43,0.7307359307359308
+RF,Sex,Male,44,0.7251196990424077
+RF,Sex,Male,45,0.8127012882447665
+RF,Sex,Male,46,0.726533411718597
+RF,Sex,Male,47,0.7544831223628693
+RF,Sex,Male,48,0.6949371766444937
+RF,Sex,Male,49,0.7747553816046967
+RF,Sex,Male,50,0.7807142857142858
+RF,Sex,Female,1,0.8097014925373135
+RF,Sex,Female,2,0.834436274509804
+RF,Sex,Female,3,0.74366391184573
+RF,Sex,Female,4,0.7308501683501684
+RF,Sex,Female,5,0.7834375
+RF,Sex,Female,6,0.6881720430107526
+RF,Sex,Female,7,0.7671788305591122
+RF,Sex,Female,8,0.7416173570019724
+RF,Sex,Female,9,0.817
+RF,Sex,Female,10,0.8385661957090529
+RF,Sex,Female,11,0.7961620469083156
+RF,Sex,Female,12,0.8033268101761253
+RF,Sex,Female,13,0.7514444444444445
+RF,Sex,Female,14,0.788335020242915
+RF,Sex,Female,15,0.7552564102564103
+RF,Sex,Female,16,0.7519260400616333
+RF,Sex,Female,17,0.8393953708077467
+RF,Sex,Female,18,0.7929577464788733
+RF,Sex,Female,19,0.7487545289855072
+RF,Sex,Female,20,0.7499999999999999
+RF,Sex,Female,21,0.6841109709962169
+RF,Sex,Female,22,0.8415555555555555
+RF,Sex,Female,23,0.7656384814495255
+RF,Sex,Female,24,0.7525806451612902
+RF,Sex,Female,25,0.8238425925925926
+RF,Sex,Female,26,0.6783586132177682
+RF,Sex,Female,27,0.7778846153846153
+RF,Sex,Female,28,0.7903619809016211
+RF,Sex,Female,29,0.7956221198156682
+RF,Sex,Female,30,0.845084745762712
+RF,Sex,Female,31,0.8031111111111111
+RF,Sex,Female,32,0.7376847290640394
+RF,Sex,Female,33,0.7807710727969349
+RF,Sex,Female,34,0.7579241071428573
+RF,Sex,Female,35,0.7295454545454546
+RF,Sex,Female,36,0.8089981006647673
+RF,Sex,Female,37,0.7942458587619878
+RF,Sex,Female,38,0.7593656002187585
+RF,Sex,Female,39,0.7491841491841492
+RF,Sex,Female,40,0.7741347905282331
+RF,Sex,Female,41,0.7590638528138529
+RF,Sex,Female,42,0.737062404870624
+RF,Sex,Female,43,0.7511694386694387
+RF,Sex,Female,44,0.7734028683181225
+RF,Sex,Female,45,0.7977292768959435
+RF,Sex,Female,46,0.7606026785714286
+RF,Sex,Female,47,0.8411616161616162
+RF,Sex,Female,48,0.7424566405321928
+RF,Sex,Female,49,0.7733918128654971
+RF,Sex,Female,50,0.7560344827586207
+RF,Race,White,1,0.7720690615427458
+RF,Race,White,2,0.7540633608815427
+RF,Race,White,3,0.7352078891257995
+RF,Race,White,4,0.7497216380056909
+RF,Race,White,5,0.7664983164983165
+RF,Race,White,6,0.726455970434561
+RF,Race,White,7,0.7452999425947188
+RF,Race,White,8,0.7399973502914678
+RF,Race,White,9,0.8023475445223961
+RF,Race,White,10,0.7560083594566354
+RF,Race,White,11,0.7738179251940722
+RF,Race,White,12,0.7941277472527473
+RF,Race,White,13,0.7624360613810741
+RF,Race,White,14,0.7712381827731092
+RF,Race,White,15,0.7247547416612166
+RF,Race,White,16,0.7333745445080687
+RF,Race,White,17,0.7733156322602057
+RF,Race,White,18,0.7833994708994709
+RF,Race,White,19,0.7688692480359147
+RF,Race,White,20,0.7412612971823498
+RF,Race,White,21,0.7472565157750343
+RF,Race,White,22,0.7855683269476373
+RF,Race,White,23,0.7034146673936751
+RF,Race,White,24,0.7352060707323865
+RF,Race,White,25,0.767159687540018
+RF,Race,White,26,0.7636085626911315
+RF,Race,White,27,0.7198988970588236
+RF,Race,White,28,0.7652628032345012
+RF,Race,White,29,0.7901785714285715
+RF,Race,White,30,0.7724867724867726
+RF,Race,White,31,0.7496246246246248
+RF,Race,White,32,0.7909632571996028
+RF,Race,White,33,0.7463496575784987
+RF,Race,White,34,0.7484963596074709
+RF,Race,White,35,0.7509605662285137
+RF,Race,White,36,0.7781459043291683
+RF,Race,White,37,0.7405998695935666
+RF,Race,White,38,0.714456106870229
+RF,Race,White,39,0.7387254901960785
+RF,Race,White,40,0.7510110294117647
+RF,Race,White,41,0.7503352105122015
+RF,Race,White,42,0.74016835016835
+RF,Race,White,43,0.7307351940095304
+RF,Race,White,44,0.7413974257945889
+RF,Race,White,45,0.8121949610869279
+RF,Race,White,46,0.7348416913844243
+RF,Race,White,47,0.7925566134843026
+RF,Race,White,48,0.7022921108742006
+RF,Race,White,49,0.7770110536067982
+RF,Race,White,50,0.7652572233967583
+RF,Race,Other,1,0.6
+RF,Race,Other,2,0.6000000000000001
+RF,Race,Other,3,0.8035714285714286
+RF,Race,Other,4,0.6
+RF,Race,Other,5,1.0
+RF,Race,Other,6,0.9523809523809524
+RF,Race,Other,7,0.9351851851851851
+RF,Race,Other,8,0.6666666666666667
+RF,Race,Other,9,0.6666666666666667
+RF,Race,Other,10,0.75
+RF,Race,Other,11,0.7222222222222222
+RF,Race,Other,12,0.9333333333333333
+RF,Race,Other,13,0.7222222222222223
+RF,Race,Other,14,0.5
+RF,Race,Other,15,0.8666666666666667
+RF,Race,Other,16,0.6666666666666666
+RF,Race,Other,17,1.0
+RF,Race,Other,18,0.6111111111111112
+RF,Race,Other,19,0.9571428571428571
+RF,Race,Other,20,0.5333333333333333
+RF,Race,Other,21,0.5
+RF,Race,Other,22,1.0
+RF,Race,Other,23,0.8979591836734694
+RF,Race,Other,24,0.9285714285714286
+RF,Race,Other,25,0.6875
+RF,Race,Other,26,0.8775510204081632
+RF,Race,Other,27,0.8333333333333334
+RF,Race,Other,28,0.7285714285714285
+RF,Race,Other,29,0.8
+RF,Race,Other,30,0.8
+RF,Race,Other,31,0.8333333333333334
+RF,Race,Other,32,0.5185185185185186
+RF,Race,Other,33,0.8214285714285714
+RF,Race,Other,34,0.6111111111111112
+RF,Race,Other,35,0.6
+RF,Race,Other,36,0.6
+RF,Race,Other,37,0.8920454545454546
+RF,Race,Other,38,0.375
+RF,Race,Other,39,0.5357142857142857
+RF,Race,Other,40,1.0
+RF,Race,Other,41,0.7285714285714285
+RF,Race,Other,42,0.6428571428571428
+RF,Race,Other,43,1.0
+RF,Race,Other,44,0.6
+RF,Race,Other,45,0.7000000000000001
+RF,Race,Other,46,0.7053571428571428
+RF,Race,Other,47,0.625
+RF,Race,Other,48,0.7333333333333334
+RF,Race,Other,49,0.75
+RF,Race,Other,50,0.74
+RF,Race,Asian,1,0.9166666666666666
+RF,Race,Asian,2,1.0
+RF,Race,Asian,3,0.8333333333333333
+RF,Race,Asian,4,1.0
+RF,Race,Asian,5,0.5
+RF,Race,Asian,6,0.0
+RF,Race,Asian,7,1.0
+RF,Race,Asian,8,1.0
+RF,Race,Asian,9,0.625
+RF,Race,Asian,10,1.0
+RF,Race,Asian,11,0.6666666666666667
+RF,Race,Asian,12,1.0
+RF,Race,Asian,13,1.0
+RF,Race,Asian,14,1.0
+RF,Race,Asian,15,1.0
+RF,Race,Asian,16,0.0
+RF,Race,Asian,17,0.9333333333333333
+RF,Race,Asian,18,0.6666666666666666
+RF,Race,Asian,19,1.0
+RF,Race,Asian,20,1.0
+RF,Race,Asian,21,0.7777777777777778
+RF,Race,Asian,22,0.6666666666666666
+RF,Race,Asian,23,0.75
+RF,Race,Asian,24,1.0
+RF,Race,Asian,25,1.0
+RF,Race,Asian,26,0.9
+RF,Race,Asian,27,1.0
+RF,Race,Asian,28,1.0
+RF,Race,Asian,29,0.888888888888889
+RF,Race,Asian,30,0.5
+RF,Race,Asian,31,1.0
+RF,Race,Asian,32,0.7777777777777779
+RF,Race,Asian,33,1.0
+RF,Race,Asian,34,0.25
+RF,Race,Asian,35,1.0
+RF,Race,Asian,36,1.0
+RF,Race,Black or African American,1,0.8854166666666667
+RF,Race,Black or African American,2,0.8717948717948718
+RF,Race,Black or African American,3,0.9
+RF,Race,Black or African American,4,0.9027777777777778
+RF,Race,Black or African American,5,0.6944444444444444
+RF,Race,Black or African American,6,0.675
+RF,Race,Black or African American,7,0.6
+RF,Race,Black or African American,8,0.8444444444444444
+RF,Race,Black or African American,9,0.7272727272727273
+RF,Race,Black or African American,10,0.9357142857142857
+RF,Race,Black or African American,11,0.7692307692307693
+RF,Race,Black or African American,12,0.8625
+RF,Race,Black or African American,13,0.875
+RF,Race,Black or African American,14,0.7592592592592592
+RF,Race,Black or African American,15,0.8055555555555556
+RF,Race,Black or African American,16,0.6874999999999999
+RF,Race,Black or African American,17,0.9583333333333334
+RF,Race,Black or African American,18,0.8611111111111112
+RF,Race,Black or African American,19,0.8166666666666667
+RF,Race,Black or African American,20,0.9444444444444444
+RF,Race,Black or African American,21,0.6636363636363637
+RF,Race,Black or African American,22,0.9583333333333333
+RF,Race,Black or African American,23,0.8636363636363636
+RF,Race,Black or African American,24,0.845679012345679
+RF,Race,Black or African American,25,0.8333333333333333
+RF,Race,Black or African American,26,0.888888888888889
+RF,Race,Black or African American,27,0.6333333333333333
+RF,Race,Black or African American,28,0.8444444444444444
+RF,Race,Black or African American,29,1.0
+RF,Race,Black or African American,30,0.8024691358024691
+RF,Race,Black or African American,31,0.7666666666666667
+RF,Race,Black or African American,32,0.876984126984127
+RF,Race,Black or African American,33,0.8571428571428571
+RF,Race,Black or African American,34,1.0
+RF,Race,Black or African American,35,0.6944444444444444
+RF,Race,Black or African American,36,0.7962962962962964
+RF,Race,Black or African American,37,0.84
+RF,Race,Black or African American,38,0.7638888888888888
+RF,Race,Black or African American,39,0.9142857142857143
+RF,Race,Black or African American,40,0.7777777777777777
+RF,Race,Black or African American,41,0.625
+RF,Race,Black or African American,42,0.875
+RF,Race,Black or African American,43,0.7738095238095238
+RF,Race,Black or African American,44,0.7959183673469388
+RF,Race,Black or African American,45,0.8819444444444444
+RF,Race,Black or African American,46,0.7142857142857142
+RF,Race,Black or African American,47,0.7375
+RF,Race,Black or African American,48,0.9
+RF,Race,Black or African American,49,0.7500000000000001
+RF,Race,Black or African American,50,0.873015873015873
+RF,Race,American Indian/Alaska Native,1,1.0
+RF,Race,Unknown or not reported,1,1.0
+RF,Race,Unknown or not reported,2,0.0
+RF,Race,Unknown or not reported,3,0.0
+RF,Race,Unknown or not reported,4,0.0
+RF,Race,Unknown or not reported,5,1.0
+RF,Race,Unknown or not reported,6,1.0
+RF,Race,Unknown or not reported,7,1.0
+RF,Race,Unknown or not reported,8,0.0
+RF,Race,Unknown or not reported,9,1.0
+RF,Race,Unknown or not reported,10,0.0
+RF,Race,Unknown or not reported,11,0.75
+RF,Race,Unknown or not reported,12,0.5
+RF,Race,Unknown or not reported,13,1.0
+RF,Race,Unknown or not reported,14,1.0
+RF,Race,Unknown or not reported,15,0.0
+RF,Race,Unknown or not reported,16,1.0
+RF,Race,Unknown or not reported,17,1.0
+RF,Race,Unknown or not reported,18,0.75
+RF,Race,Unknown or not reported,19,0.0
+RF,Race,Unknown or not reported,20,0.5
+RF,Race,Unknown or not reported,21,1.0
+RF,Race,Unknown or not reported,22,1.0
+RF,Race,Unknown or not reported,23,0.25
+RF,Age_group,50-59,1,0.8486486486486486
+RF,Age_group,50-59,2,0.6712643678160919
+RF,Age_group,50-59,3,0.7604395604395604
+RF,Age_group,50-59,4,0.7978571428571428
+RF,Age_group,50-59,5,0.7872023809523809
+RF,Age_group,50-59,6,0.6830687830687832
+RF,Age_group,50-59,7,0.7565559440559441
+RF,Age_group,50-59,8,0.7463343108504399
+RF,Age_group,50-59,9,0.8346774193548386
+RF,Age_group,50-59,10,0.7988505747126435
+RF,Age_group,50-59,11,0.8035714285714285
+RF,Age_group,50-59,12,0.8650472334682862
+RF,Age_group,50-59,13,0.76583850931677
+RF,Age_group,50-59,14,0.669047619047619
+RF,Age_group,50-59,15,0.7306122448979592
+RF,Age_group,50-59,16,0.8228609625668449
+RF,Age_group,50-59,17,0.788377192982456
+RF,Age_group,50-59,18,0.7278876170655568
+RF,Age_group,50-59,19,0.878393665158371
+RF,Age_group,50-59,20,0.68375
+RF,Age_group,50-59,21,0.6661442006269592
+RF,Age_group,50-59,22,0.8335100742311771
+RF,Age_group,50-59,23,0.6815257352941175
+RF,Age_group,50-59,24,0.8185483870967742
+RF,Age_group,50-59,25,0.8409090909090909
+RF,Age_group,50-59,26,0.7685185185185185
+RF,Age_group,50-59,27,0.7287037037037037
+RF,Age_group,50-59,28,0.8215898825654923
+RF,Age_group,50-59,29,0.7541713014460512
+RF,Age_group,50-59,30,0.7781512605042017
+RF,Age_group,50-59,31,0.7657790927021696
+RF,Age_group,50-59,32,0.8034398034398035
+RF,Age_group,50-59,33,0.7546432062561095
+RF,Age_group,50-59,34,0.7722681359044995
+RF,Age_group,50-59,35,0.7270270270270269
+RF,Age_group,50-59,36,0.8203125
+RF,Age_group,50-59,37,0.764102564102564
+RF,Age_group,50-59,38,0.7705018359853122
+RF,Age_group,50-59,39,0.7363083164300203
+RF,Age_group,50-59,40,0.7478298611111112
+RF,Age_group,50-59,41,0.6562499999999999
+RF,Age_group,50-59,42,0.8191919191919192
+RF,Age_group,50-59,43,0.8871753246753247
+RF,Age_group,50-59,44,0.7911330049261084
+RF,Age_group,50-59,45,0.7906346749226005
+RF,Age_group,50-59,46,0.7854938271604938
+RF,Age_group,50-59,47,0.8610197368421053
+RF,Age_group,50-59,48,0.7206790123456791
+RF,Age_group,50-59,49,0.6951951951951952
+RF,Age_group,50-59,50,0.7654440154440154
+RF,Age_group,60-69,1,0.7894828791055206
+RF,Age_group,60-69,2,0.831547064305685
+RF,Age_group,60-69,3,0.7165796868727419
+RF,Age_group,60-69,4,0.7470355731225298
+RF,Age_group,60-69,5,0.801923076923077
+RF,Age_group,60-69,6,0.7698321891685737
+RF,Age_group,60-69,7,0.7340277777777778
+RF,Age_group,60-69,8,0.7636363636363637
+RF,Age_group,60-69,9,0.8066810344827586
+RF,Age_group,60-69,10,0.7997685185185185
+RF,Age_group,60-69,11,0.7015636918382915
+RF,Age_group,60-69,12,0.7870020964360587
+RF,Age_group,60-69,13,0.8017241379310345
+RF,Age_group,60-69,14,0.8357293868921776
+RF,Age_group,60-69,15,0.7713085234093638
+RF,Age_group,60-69,16,0.7298706716729244
+RF,Age_group,60-69,17,0.7943404634581105
+RF,Age_group,60-69,18,0.7948606271777003
+RF,Age_group,60-69,19,0.7822802197802197
+RF,Age_group,60-69,20,0.8258268824771288
+RF,Age_group,60-69,21,0.7813311688311688
+RF,Age_group,60-69,22,0.8430426716141002
+RF,Age_group,60-69,23,0.7388888888888889
+RF,Age_group,60-69,24,0.7715776796467282
+RF,Age_group,60-69,25,0.7470833333333333
+RF,Age_group,60-69,26,0.7561363636363637
+RF,Age_group,60-69,27,0.7544975866608161
+RF,Age_group,60-69,28,0.7277966101694915
+RF,Age_group,60-69,29,0.8780535855003939
+RF,Age_group,60-69,30,0.785167638483965
+RF,Age_group,60-69,31,0.7911515940143136
+RF,Age_group,60-69,32,0.8293259755616871
+RF,Age_group,60-69,33,0.7224074074074074
+RF,Age_group,60-69,34,0.7753527336860669
+RF,Age_group,60-69,35,0.7881642512077295
+RF,Age_group,60-69,36,0.8311781609195402
+RF,Age_group,60-69,37,0.799081237911025
+RF,Age_group,60-69,38,0.6886160714285714
+RF,Age_group,60-69,39,0.7353920118343196
+RF,Age_group,60-69,40,0.7766531713900134
+RF,Age_group,60-69,41,0.8273662551440328
+RF,Age_group,60-69,42,0.7384615384615385
+RF,Age_group,60-69,43,0.6880424300867888
+RF,Age_group,60-69,44,0.7450529222273354
+RF,Age_group,60-69,45,0.8137626262626263
+RF,Age_group,60-69,46,0.7697426796805679
+RF,Age_group,60-69,47,0.774537037037037
+RF,Age_group,60-69,48,0.7768062586286241
+RF,Age_group,60-69,49,0.8082978723404255
+RF,Age_group,60-69,50,0.8253787878787878
+RF,Age_group,70-79,1,0.7708600770218228
+RF,Age_group,70-79,2,0.6772357723577237
+RF,Age_group,70-79,3,0.7509578544061303
+RF,Age_group,70-79,4,0.7266409266409266
+RF,Age_group,70-79,5,0.7492424242424243
+RF,Age_group,70-79,6,0.6871657754010695
+RF,Age_group,70-79,7,0.7760695187165775
+RF,Age_group,70-79,8,0.728448275862069
+RF,Age_group,70-79,9,0.8622828784119106
+RF,Age_group,70-79,10,0.6527950310559006
+RF,Age_group,70-79,11,0.841540404040404
+RF,Age_group,70-79,12,0.7222857142857143
+RF,Age_group,70-79,13,0.6766826923076923
+RF,Age_group,70-79,14,0.796068796068796
+RF,Age_group,70-79,15,0.7992202729044833
+RF,Age_group,70-79,16,0.6835125448028674
+RF,Age_group,70-79,17,0.812799043062201
+RF,Age_group,70-79,18,0.7681488203266787
+RF,Age_group,70-79,19,0.7700892857142857
+RF,Age_group,70-79,20,0.6733333333333333
+RF,Age_group,70-79,21,0.7616421568627451
+RF,Age_group,70-79,22,0.6681329423264907
+RF,Age_group,70-79,23,0.7308970099667774
+RF,Age_group,70-79,24,0.7240124740124739
+RF,Age_group,70-79,25,0.7036290322580646
+RF,Age_group,70-79,26,0.8477182539682541
+RF,Age_group,70-79,27,0.6980000000000001
+RF,Age_group,70-79,28,0.7232142857142858
+RF,Age_group,70-79,29,0.7617521367521368
+RF,Age_group,70-79,30,0.7928571428571428
+RF,Age_group,70-79,31,0.7845022624434389
+RF,Age_group,70-79,32,0.8400297619047619
+RF,Age_group,70-79,33,0.7462284482758621
+RF,Age_group,70-79,34,0.7352657004830918
+RF,Age_group,70-79,35,0.7299421009098429
+RF,Age_group,70-79,36,0.6932291666666667
+RF,Age_group,70-79,37,0.7021367521367522
+RF,Age_group,70-79,38,0.7096560846560847
+RF,Age_group,70-79,39,0.7370266479663394
+RF,Age_group,70-79,40,0.7526785714285714
+RF,Age_group,70-79,41,0.742816091954023
+RF,Age_group,70-79,42,0.6893939393939393
+RF,Age_group,70-79,43,0.7768339768339768
+RF,Age_group,70-79,44,0.7780032467532467
+RF,Age_group,70-79,45,0.7668831168831168
+RF,Age_group,70-79,46,0.7243478260869565
+RF,Age_group,70-79,47,0.7456140350877192
+RF,Age_group,70-79,48,0.6529245947850599
+RF,Age_group,70-79,49,0.871764705882353
+RF,Age_group,70-79,50,0.7189473684210527
+RF,Age_group,80+,1,0.6177685950413223
+RF,Age_group,80+,2,0.7063492063492064
+RF,Age_group,80+,3,0.5631868131868132
+RF,Age_group,80+,4,0.6301587301587301
+RF,Age_group,80+,5,0.7256410256410257
+RF,Age_group,80+,6,0.673469387755102
+RF,Age_group,80+,7,0.6124999999999999
+RF,Age_group,80+,8,0.6565934065934066
+RF,Age_group,80+,9,0.6782608695652175
+RF,Age_group,80+,10,0.6560150375939849
+RF,Age_group,80+,11,0.8068181818181818
+RF,Age_group,80+,12,0.7595238095238095
+RF,Age_group,80+,13,0.7142857142857143
+RF,Age_group,80+,14,0.6392045454545454
+RF,Age_group,80+,15,0.48930481283422456
+RF,Age_group,80+,16,0.6344537815126051
+RF,Age_group,80+,17,0.8459821428571429
+RF,Age_group,80+,18,0.7124060150375939
+RF,Age_group,80+,19,0.5064935064935064
+RF,Age_group,80+,20,0.6277777777777778
+RF,Age_group,80+,21,0.7662337662337663
+RF,Age_group,80+,22,0.7727272727272728
+RF,Age_group,80+,23,0.5865800865800865
+RF,Age_group,80+,24,0.5945378151260505
+RF,Age_group,80+,25,0.7569659442724457
+RF,Age_group,80+,26,0.6840909090909091
+RF,Age_group,80+,27,0.6329365079365079
+RF,Age_group,80+,28,0.7751479289940828
+RF,Age_group,80+,29,0.6877828054298643
+RF,Age_group,80+,30,0.6090909090909091
+RF,Age_group,80+,31,0.6846153846153846
+RF,Age_group,80+,32,0.5052631578947369
+RF,Age_group,80+,33,0.7666666666666667
+RF,Age_group,80+,34,0.6909722222222222
+RF,Age_group,80+,35,0.6711309523809523
+RF,Age_group,80+,36,0.5989304812834225
+RF,Age_group,80+,37,0.8024691358024691
+RF,Age_group,80+,38,0.631578947368421
+RF,Age_group,80+,39,0.6426470588235295
+RF,Age_group,80+,40,0.5659340659340659
+RF,Age_group,80+,41,0.7307692307692307
+RF,Age_group,80+,42,0.6055555555555556
+RF,Age_group,80+,43,0.6986607142857143
+RF,Age_group,80+,44,0.711111111111111
+RF,Age_group,80+,45,0.7388888888888889
+RF,Age_group,80+,46,0.5861111111111111
+RF,Age_group,80+,47,0.7471590909090908
+RF,Age_group,80+,48,0.6176470588235294
+RF,Age_group,80+,49,0.6978021978021978
+RF,Age_group,80+,50,0.6322751322751323
+RF,Age_group,<50,1,0.6796875
+RF,Age_group,<50,2,0.8535353535353536
+RF,Age_group,<50,3,0.875
+RF,Age_group,<50,4,0.9416666666666667
+RF,Age_group,<50,5,0.6694214876033059
+RF,Age_group,<50,6,0.7857142857142857
+RF,Age_group,<50,7,0.8333333333333334
+RF,Age_group,<50,8,0.9761904761904763
+RF,Age_group,<50,9,0.6607142857142857
+RF,Age_group,<50,10,0.9384615384615385
+RF,Age_group,<50,11,0.8547008547008547
+RF,Age_group,<50,12,0.8111111111111111
+RF,Age_group,<50,13,0.9388888888888889
+RF,Age_group,<50,14,0.6769230769230768
+RF,Age_group,<50,15,0.7892561983471074
+RF,Age_group,<50,16,0.9357142857142857
+RF,Age_group,<50,17,0.75
+RF,Age_group,<50,18,0.8928571428571429
+RF,Age_group,<50,19,0.6944444444444444
+RF,Age_group,<50,20,0.6904761904761905
+RF,Age_group,<50,21,0.5982142857142857
+RF,Age_group,<50,22,0.8409090909090909
+RF,Age_group,<50,23,0.8585858585858586
+RF,Age_group,<50,24,0.7532051282051282
+RF,Age_group,<50,25,0.7410714285714286
+RF,Age_group,<50,26,0.858974358974359
+RF,Age_group,<50,27,0.7625000000000001
+RF,Age_group,<50,28,0.8357142857142856
+RF,Age_group,<50,29,0.825
+RF,Age_group,<50,30,0.7708333333333334
+RF,Age_group,<50,31,0.48750000000000004
+RF,Age_group,<50,32,0.75
+RF,Age_group,<50,33,0.8545454545454546
+RF,Age_group,<50,34,0.859504132231405
+RF,Age_group,<50,35,0.7424242424242424
+RF,Age_group,<50,36,0.47916666666666663
+RF,Age_group,<50,37,0.7091503267973855
+RF,Age_group,<50,38,0.8518518518518519
+RF,Age_group,<50,39,0.9166666666666667
+RF,Age_group,<50,40,0.9343434343434344
+RF,Age_group,<50,41,0.7959183673469389
+RF,Age_group,<50,42,0.9318181818181818
+RF,Age_group,<50,43,0.4
+RF,Age_group,<50,44,0.7575757575757576
+RF,Age_group,<50,45,0.9653846153846155
+RF,Age_group,<50,46,0.7272727272727273
+RF,Age_group,<50,47,0.8492063492063491
+RF,Age_group,<50,48,0.8295454545454546
+RF,Age_group,<50,49,0.75
+RF,Age_group,<50,50,0.7954545454545454
+XGB,Sex,Male,1,0.7194835680751174
+XGB,Sex,Male,2,0.7280398925968545
+XGB,Sex,Male,3,0.6929738562091503
+XGB,Sex,Male,4,0.7726203208556149
+XGB,Sex,Male,5,0.72875
+XGB,Sex,Male,6,0.7645716292134831
+XGB,Sex,Male,7,0.7174369747899161
+XGB,Sex,Male,8,0.732054794520548
+XGB,Sex,Male,9,0.7576590730557736
+XGB,Sex,Male,10,0.7436708860759493
+XGB,Sex,Male,11,0.8281893004115226
+XGB,Sex,Male,12,0.7663416395810762
+XGB,Sex,Male,13,0.7172034564021995
+XGB,Sex,Male,14,0.7365333333333333
+XGB,Sex,Male,15,0.698961937716263
+XGB,Sex,Male,16,0.7237024221453288
+XGB,Sex,Male,17,0.7876254180602007
+XGB,Sex,Male,18,0.7366319444444445
+XGB,Sex,Male,19,0.7799070847851335
+XGB,Sex,Male,20,0.7068322981366459
+XGB,Sex,Male,21,0.7112592592592593
+XGB,Sex,Male,22,0.7598193244304791
+XGB,Sex,Male,23,0.6709090909090909
+XGB,Sex,Male,24,0.7417004048582996
+XGB,Sex,Male,25,0.7356711915535444
+XGB,Sex,Male,26,0.8353333333333334
+XGB,Sex,Male,27,0.6662958843159065
+XGB,Sex,Male,28,0.7581349206349207
+XGB,Sex,Male,29,0.777587844254511
+XGB,Sex,Male,30,0.7008695652173913
+XGB,Sex,Male,31,0.6954045561665357
+XGB,Sex,Male,32,0.7895866881374127
+XGB,Sex,Male,33,0.7283067327095945
+XGB,Sex,Male,34,0.7552420145012737
+XGB,Sex,Male,35,0.7170706006322444
+XGB,Sex,Male,36,0.7624319759804842
+XGB,Sex,Male,37,0.7304695304695304
+XGB,Sex,Male,38,0.6814436387607119
+XGB,Sex,Male,39,0.7206831119544592
+XGB,Sex,Male,40,0.6930730960581706
+XGB,Sex,Male,41,0.7436619718309859
+XGB,Sex,Male,42,0.734965034965035
+XGB,Sex,Male,43,0.7026839826839827
+XGB,Sex,Male,44,0.6839945280437757
+XGB,Sex,Male,45,0.7757648953301127
+XGB,Sex,Male,46,0.7327062512247697
+XGB,Sex,Male,47,0.759845288326301
+XGB,Sex,Male,48,0.6864375461936438
+XGB,Sex,Male,49,0.7230919765166341
+XGB,Sex,Male,50,0.7607142857142857
+XGB,Sex,Female,1,0.8323560767590618
+XGB,Sex,Female,2,0.8242647058823529
+XGB,Sex,Female,3,0.7209366391184574
+XGB,Sex,Female,4,0.7272727272727273
+XGB,Sex,Female,5,0.7983333333333333
+XGB,Sex,Female,6,0.7199180747567844
+XGB,Sex,Female,7,0.7053990610328638
+XGB,Sex,Female,8,0.7238658777120315
+XGB,Sex,Female,9,0.7986666666666666
+XGB,Sex,Female,10,0.8526949241234956
+XGB,Sex,Female,11,0.7820895522388059
+XGB,Sex,Female,12,0.817270058708415
+XGB,Sex,Female,13,0.7357777777777779
+XGB,Sex,Female,14,0.7656882591093117
+XGB,Sex,Female,15,0.7212820512820511
+XGB,Sex,Female,16,0.7398561890087314
+XGB,Sex,Female,17,0.8349078885214927
+XGB,Sex,Female,18,0.8007682458386683
+XGB,Sex,Female,19,0.7062952898550725
+XGB,Sex,Female,20,0.7461864406779661
+XGB,Sex,Female,21,0.6765447667087012
+XGB,Sex,Female,22,0.8266666666666667
+XGB,Sex,Female,23,0.7711389128559102
+XGB,Sex,Female,24,0.7612903225806452
+XGB,Sex,Female,25,0.7789351851851852
+XGB,Sex,Female,26,0.7055796316359696
+XGB,Sex,Female,27,0.7783653846153846
+XGB,Sex,Female,28,0.7332889184987786
+XGB,Sex,Female,29,0.7725806451612903
+XGB,Sex,Female,30,0.8262146892655367
+XGB,Sex,Female,31,0.7875555555555557
+XGB,Sex,Female,32,0.7428571428571428
+XGB,Sex,Female,33,0.7473659003831418
+XGB,Sex,Female,34,0.7689732142857144
+XGB,Sex,Female,35,0.7005050505050505
+XGB,Sex,Female,36,0.8449667616334283
+XGB,Sex,Female,37,0.773539668700959
+XGB,Sex,Female,38,0.7435056056877222
+XGB,Sex,Female,39,0.7326340326340327
+XGB,Sex,Female,40,0.7395264116575592
+XGB,Sex,Female,41,0.7497294372294372
+XGB,Sex,Female,42,0.7954718417047184
+XGB,Sex,Female,43,0.7668918918918919
+XGB,Sex,Female,44,0.7611473272490221
+XGB,Sex,Female,45,0.7757936507936508
+XGB,Sex,Female,46,0.7388392857142857
+XGB,Sex,Female,47,0.8106060606060606
+XGB,Sex,Female,48,0.7222618199097173
+XGB,Sex,Female,49,0.7744039586144849
+XGB,Sex,Female,50,0.7187192118226601
+XGB,Race,White,1,0.7697020328599277
+XGB,Race,White,2,0.7451101928374656
+XGB,Race,White,3,0.7014925373134329
+XGB,Race,White,4,0.7429790919213164
+XGB,Race,White,5,0.7653872053872054
+XGB,Race,White,6,0.7400917548107557
+XGB,Race,White,7,0.7271455223880597
+XGB,Race,White,8,0.7129040805511394
+XGB,Race,White,9,0.7677415002698327
+XGB,Race,White,10,0.7673066875653084
+XGB,Race,White,11,0.7935779816513762
+XGB,Race,White,12,0.7993131868131869
+XGB,Race,White,13,0.7095907928388746
+XGB,Race,White,14,0.7385110294117646
+XGB,Race,White,15,0.6996075866579464
+XGB,Race,White,16,0.7337324310255076
+XGB,Race,White,17,0.7861267839362762
+XGB,Race,White,18,0.7861111111111111
+XGB,Race,White,19,0.7398989898989898
+XGB,Race,White,20,0.7303296119085593
+XGB,Race,White,21,0.7126200274348423
+XGB,Race,White,22,0.7776500638569603
+XGB,Race,White,23,0.7373909487459105
+XGB,Race,White,24,0.7407407407407408
+XGB,Race,White,25,0.7523370469970546
+XGB,Race,White,26,0.7747196738022426
+XGB,Race,White,27,0.7220325630252101
+XGB,Race,White,28,0.7522237196765499
+XGB,Race,White,29,0.7533566058002149
+XGB,Race,White,30,0.7651455026455026
+XGB,Race,White,31,0.7323232323232323
+XGB,Race,White,32,0.7690452546460492
+XGB,Race,White,33,0.7291639746737303
+XGB,Race,White,34,0.7570750237416903
+XGB,Race,White,35,0.7060330299966296
+XGB,Race,White,36,0.8044932475072574
+XGB,Race,White,37,0.7426646381221473
+XGB,Race,White,38,0.6999045801526718
+XGB,Race,White,39,0.713655462184874
+XGB,Race,White,40,0.7079656862745097
+XGB,Race,White,41,0.7384017162778225
+XGB,Race,White,42,0.7616835016835016
+XGB,Race,White,43,0.7239618788291354
+XGB,Race,White,44,0.7210401891252955
+XGB,Race,White,45,0.7757551774172272
+XGB,Race,White,46,0.7201489963440713
+XGB,Race,White,47,0.7738677303139475
+XGB,Race,White,48,0.6950959488272921
+XGB,Race,White,49,0.7460226183630441
+XGB,Race,White,50,0.7372093023255814
+XGB,Race,Other,1,0.55
+XGB,Race,Other,2,0.76
+XGB,Race,Other,3,0.75
+XGB,Race,Other,4,0.19999999999999996
+XGB,Race,Other,5,0.9600000000000001
+XGB,Race,Other,6,0.9523809523809524
+XGB,Race,Other,7,0.7592592592592593
+XGB,Race,Other,8,0.761904761904762
+XGB,Race,Other,9,0.7333333333333334
+XGB,Race,Other,10,0.8333333333333333
+XGB,Race,Other,11,0.7936507936507936
+XGB,Race,Other,12,0.8
+XGB,Race,Other,13,0.8055555555555556
+XGB,Race,Other,14,0.6666666666666666
+XGB,Race,Other,15,0.7333333333333334
+XGB,Race,Other,16,0.6111111111111112
+XGB,Race,Other,17,1.0
+XGB,Race,Other,18,0.5
+XGB,Race,Other,19,1.0
+XGB,Race,Other,20,0.6000000000000001
+XGB,Race,Other,21,0.6
+XGB,Race,Other,22,1.0
+XGB,Race,Other,23,0.5714285714285714
+XGB,Race,Other,24,0.8214285714285714
+XGB,Race,Other,25,0.75
+XGB,Race,Other,26,0.7551020408163265
+XGB,Race,Other,27,0.5833333333333333
+XGB,Race,Other,28,0.7428571428571429
+XGB,Race,Other,29,0.8
+XGB,Race,Other,30,0.7
+XGB,Race,Other,31,0.9333333333333333
+XGB,Race,Other,32,0.7037037037037037
+XGB,Race,Other,33,0.9285714285714286
+XGB,Race,Other,34,0.6111111111111112
+XGB,Race,Other,35,0.8666666666666667
+XGB,Race,Other,36,0.8
+XGB,Race,Other,37,0.6477272727272727
+XGB,Race,Other,38,0.625
+XGB,Race,Other,39,0.5714285714285714
+XGB,Race,Other,40,1.0
+XGB,Race,Other,41,0.5428571428571428
+XGB,Race,Other,42,0.7857142857142857
+XGB,Race,Other,43,1.0
+XGB,Race,Other,44,0.6
+XGB,Race,Other,45,0.7
+XGB,Race,Other,46,0.8214285714285714
+XGB,Race,Other,47,0.75
+XGB,Race,Other,48,0.8
+XGB,Race,Other,49,0.7777777777777778
+XGB,Race,Other,50,0.8
+XGB,Race,Asian,1,0.8333333333333333
+XGB,Race,Asian,2,1.0
+XGB,Race,Asian,3,0.8333333333333333
+XGB,Race,Asian,4,1.0
+XGB,Race,Asian,5,0.25
+XGB,Race,Asian,6,0.0
+XGB,Race,Asian,7,1.0
+XGB,Race,Asian,8,1.0
+XGB,Race,Asian,9,0.625
+XGB,Race,Asian,10,1.0
+XGB,Race,Asian,11,1.0
+XGB,Race,Asian,12,1.0
+XGB,Race,Asian,13,1.0
+XGB,Race,Asian,14,1.0
+XGB,Race,Asian,15,1.0
+XGB,Race,Asian,16,0.0
+XGB,Race,Asian,17,1.0
+XGB,Race,Asian,18,0.6666666666666666
+XGB,Race,Asian,19,1.0
+XGB,Race,Asian,20,1.0
+XGB,Race,Asian,21,0.888888888888889
+XGB,Race,Asian,22,0.3333333333333333
+XGB,Race,Asian,23,0.5
+XGB,Race,Asian,24,1.0
+XGB,Race,Asian,25,1.0
+XGB,Race,Asian,26,0.65
+XGB,Race,Asian,27,1.0
+XGB,Race,Asian,28,1.0
+XGB,Race,Asian,29,0.888888888888889
+XGB,Race,Asian,30,1.0
+XGB,Race,Asian,31,1.0
+XGB,Race,Asian,32,1.0
+XGB,Race,Asian,33,1.0
+XGB,Race,Asian,34,0.6666666666666667
+XGB,Race,Asian,35,0.5
+XGB,Race,Asian,36,0.8666666666666667
+XGB,Race,Black or African American,1,0.8333333333333333
+XGB,Race,Black or African American,2,0.9743589743589745
+XGB,Race,Black or African American,3,0.9
+XGB,Race,Black or African American,4,0.8611111111111112
+XGB,Race,Black or African American,5,0.6805555555555556
+XGB,Race,Black or African American,6,0.85
+XGB,Race,Black or African American,7,0.5666666666666667
+XGB,Race,Black or African American,8,0.8888888888888888
+XGB,Race,Black or African American,9,0.8409090909090909
+XGB,Race,Black or African American,10,0.9
+XGB,Race,Black or African American,11,0.8351648351648351
+XGB,Race,Black or African American,12,0.85
+XGB,Race,Black or African American,13,1.0
+XGB,Race,Black or African American,14,0.8148148148148149
+XGB,Race,Black or African American,15,0.8055555555555556
+XGB,Race,Black or African American,16,0.6428571428571428
+XGB,Race,Black or African American,17,1.0
+XGB,Race,Black or African American,18,0.9444444444444445
+XGB,Race,Black or African American,19,0.6555555555555556
+XGB,Race,Black or African American,20,0.8333333333333334
+XGB,Race,Black or African American,21,0.7
+XGB,Race,Black or African American,22,0.9166666666666666
+XGB,Race,Black or African American,23,0.7272727272727273
+XGB,Race,Black or African American,24,0.8148148148148148
+XGB,Race,Black or African American,25,0.8095238095238095
+XGB,Race,Black or African American,26,0.9444444444444444
+XGB,Race,Black or African American,27,0.4888888888888889
+XGB,Race,Black or African American,28,0.7777777777777778
+XGB,Race,Black or African American,29,0.9523809523809524
+XGB,Race,Black or African American,30,0.8271604938271605
+XGB,Race,Black or African American,31,0.7666666666666666
+XGB,Race,Black or African American,32,0.8015873015873016
+XGB,Race,Black or African American,33,0.7428571428571429
+XGB,Race,Black or African American,34,0.9444444444444445
+XGB,Race,Black or African American,35,0.6666666666666667
+XGB,Race,Black or African American,36,0.9259259259259259
+XGB,Race,Black or African American,37,0.9400000000000001
+XGB,Race,Black or African American,38,0.7083333333333334
+XGB,Race,Black or African American,39,0.8857142857142857
+XGB,Race,Black or African American,40,0.8222222222222223
+XGB,Race,Black or African American,41,0.7045454545454546
+XGB,Race,Black or African American,42,0.925
+XGB,Race,Black or African American,43,0.8452380952380951
+XGB,Race,Black or African American,44,0.7142857142857143
+XGB,Race,Black or African American,45,1.0
+XGB,Race,Black or African American,46,0.875
+XGB,Race,Black or African American,47,0.6749999999999999
+XGB,Race,Black or African American,48,0.8
+XGB,Race,Black or African American,49,0.7678571428571428
+XGB,Race,Black or African American,50,0.8095238095238095
+XGB,Race,American Indian/Alaska Native,1,1.0
+XGB,Race,Unknown or not reported,1,1.0
+XGB,Race,Unknown or not reported,2,0.6666666666666666
+XGB,Race,Unknown or not reported,3,0.0
+XGB,Race,Unknown or not reported,4,0.0
+XGB,Race,Unknown or not reported,5,1.0
+XGB,Race,Unknown or not reported,6,1.0
+XGB,Race,Unknown or not reported,7,1.0
+XGB,Race,Unknown or not reported,8,0.0
+XGB,Race,Unknown or not reported,9,1.0
+XGB,Race,Unknown or not reported,10,0.0
+XGB,Race,Unknown or not reported,11,0.5
+XGB,Race,Unknown or not reported,12,0.0
+XGB,Race,Unknown or not reported,13,1.0
+XGB,Race,Unknown or not reported,14,1.0
+XGB,Race,Unknown or not reported,15,0.0
+XGB,Race,Unknown or not reported,16,1.0
+XGB,Race,Unknown or not reported,17,1.0
+XGB,Race,Unknown or not reported,18,0.75
+XGB,Race,Unknown or not reported,19,0.5
+XGB,Race,Unknown or not reported,20,1.0
+XGB,Race,Unknown or not reported,21,0.0
+XGB,Race,Unknown or not reported,22,1.0
+XGB,Race,Unknown or not reported,23,0.25
+XGB,Age_group,50-59,1,0.852972972972973
+XGB,Age_group,50-59,2,0.7160919540229884
+XGB,Age_group,50-59,3,0.7106227106227105
+XGB,Age_group,50-59,4,0.767142857142857
+XGB,Age_group,50-59,5,0.765625
+XGB,Age_group,50-59,6,0.7386243386243386
+XGB,Age_group,50-59,7,0.7884615384615384
+XGB,Age_group,50-59,8,0.7047898338220919
+XGB,Age_group,50-59,9,0.8216845878136201
+XGB,Age_group,50-59,10,0.8689655172413794
+XGB,Age_group,50-59,11,0.869815668202765
+XGB,Age_group,50-59,12,0.8522267206477733
+XGB,Age_group,50-59,13,0.7875776397515527
+XGB,Age_group,50-59,14,0.6580952380952382
+XGB,Age_group,50-59,15,0.7040816326530612
+XGB,Age_group,50-59,16,0.820855614973262
+XGB,Age_group,50-59,17,0.8326023391812866
+XGB,Age_group,50-59,18,0.7200832466181062
+XGB,Age_group,50-59,19,0.8054298642533937
+XGB,Age_group,50-59,20,0.6816666666666666
+XGB,Age_group,50-59,21,0.6259143155694881
+XGB,Age_group,50-59,22,0.8038176033934252
+XGB,Age_group,50-59,23,0.6433823529411764
+XGB,Age_group,50-59,24,0.7880184331797235
+XGB,Age_group,50-59,25,0.8373205741626796
+XGB,Age_group,50-59,26,0.7916666666666665
+XGB,Age_group,50-59,27,0.7194444444444444
+XGB,Age_group,50-59,28,0.8328816621499548
+XGB,Age_group,50-59,29,0.7085650723025584
+XGB,Age_group,50-59,30,0.7974789915966387
+XGB,Age_group,50-59,31,0.6932938856015779
+XGB,Age_group,50-59,32,0.8296478296478297
+XGB,Age_group,50-59,33,0.7526881720430108
+XGB,Age_group,50-59,34,0.7768595041322315
+XGB,Age_group,50-59,35,0.6662162162162162
+XGB,Age_group,50-59,36,0.8863636363636364
+XGB,Age_group,50-59,37,0.8153846153846155
+XGB,Age_group,50-59,38,0.7056303549571604
+XGB,Age_group,50-59,39,0.7657200811359027
+XGB,Age_group,50-59,40,0.7196180555555555
+XGB,Age_group,50-59,41,0.6829268292682927
+XGB,Age_group,50-59,42,0.8474747474747475
+XGB,Age_group,50-59,43,0.862012987012987
+XGB,Age_group,50-59,44,0.7783251231527094
+XGB,Age_group,50-59,45,0.75
+XGB,Age_group,50-59,46,0.808641975308642
+XGB,Age_group,50-59,47,0.819078947368421
+XGB,Age_group,50-59,48,0.6867283950617283
+XGB,Age_group,50-59,49,0.6996996996996997
+XGB,Age_group,50-59,50,0.7693050193050193
+XGB,Age_group,60-69,1,0.7651991614255765
+XGB,Age_group,60-69,2,0.8136067101584343
+XGB,Age_group,60-69,3,0.7286230429546366
+XGB,Age_group,60-69,4,0.750197628458498
+XGB,Age_group,60-69,5,0.8061538461538462
+XGB,Age_group,60-69,6,0.8112128146453089
+XGB,Age_group,60-69,7,0.6564814814814814
+XGB,Age_group,60-69,8,0.7347826086956523
+XGB,Age_group,60-69,9,0.7775862068965517
+XGB,Age_group,60-69,10,0.8158068783068783
+XGB,Age_group,60-69,11,0.7551487414187642
+XGB,Age_group,60-69,12,0.7949685534591195
+XGB,Age_group,60-69,13,0.7277298850574713
+XGB,Age_group,60-69,14,0.8414376321353065
+XGB,Age_group,60-69,15,0.7490996398559424
+XGB,Age_group,60-69,16,0.7246558197747184
+XGB,Age_group,60-69,17,0.8266488413547237
+XGB,Age_group,60-69,18,0.7787456445993032
+XGB,Age_group,60-69,19,0.7448489010989011
+XGB,Age_group,60-69,20,0.791344123856439
+XGB,Age_group,60-69,21,0.7743506493506495
+XGB,Age_group,60-69,22,0.8482374768089054
+XGB,Age_group,60-69,23,0.7606060606060606
+XGB,Age_group,60-69,24,0.7703733440385387
+XGB,Age_group,60-69,25,0.74375
+XGB,Age_group,60-69,26,0.7309090909090908
+XGB,Age_group,60-69,27,0.7670030715225977
+XGB,Age_group,60-69,28,0.723050847457627
+XGB,Age_group,60-69,29,0.8542159180457053
+XGB,Age_group,60-69,30,0.7769679300291545
+XGB,Age_group,60-69,31,0.7498373454782044
+XGB,Age_group,60-69,32,0.8143476547102877
+XGB,Age_group,60-69,33,0.7455555555555555
+XGB,Age_group,60-69,34,0.7817460317460316
+XGB,Age_group,60-69,35,0.7589371980676328
+XGB,Age_group,60-69,36,0.8091954022988505
+XGB,Age_group,60-69,37,0.8191489361702128
+XGB,Age_group,60-69,38,0.6982142857142857
+XGB,Age_group,60-69,39,0.7230029585798816
+XGB,Age_group,60-69,40,0.7278452541610436
+XGB,Age_group,60-69,41,0.8205761316872429
+XGB,Age_group,60-69,42,0.7888461538461539
+XGB,Age_group,60-69,43,0.6891674702667953
+XGB,Age_group,60-69,44,0.7307869305108146
+XGB,Age_group,60-69,45,0.8093434343434343
+XGB,Age_group,60-69,46,0.7533274179236912
+XGB,Age_group,60-69,47,0.7310185185185185
+XGB,Age_group,60-69,48,0.7340082834790612
+XGB,Age_group,60-69,49,0.8148936170212766
+XGB,Age_group,60-69,50,0.8200757575757578
+XGB,Age_group,70-79,1,0.741976893453145
+XGB,Age_group,70-79,2,0.7040650406504065
+XGB,Age_group,70-79,3,0.7062579821200511
+XGB,Age_group,70-79,4,0.7111969111969112
+XGB,Age_group,70-79,5,0.793939393939394
+XGB,Age_group,70-79,6,0.6675579322638147
+XGB,Age_group,70-79,7,0.7606951871657754
+XGB,Age_group,70-79,8,0.7249216300940439
+XGB,Age_group,70-79,9,0.8089330024813896
+XGB,Age_group,70-79,10,0.6695652173913044
+XGB,Age_group,70-79,11,0.8131313131313131
+XGB,Age_group,70-79,12,0.7428571428571429
+XGB,Age_group,70-79,13,0.6778846153846154
+XGB,Age_group,70-79,14,0.6617526617526617
+XGB,Age_group,70-79,15,0.7446393762183235
+XGB,Age_group,70-79,16,0.6874551971326165
+XGB,Age_group,70-79,17,0.8050239234449761
+XGB,Age_group,70-79,18,0.7713248638838476
+XGB,Age_group,70-79,19,0.7633928571428571
+XGB,Age_group,70-79,20,0.6813333333333333
+XGB,Age_group,70-79,21,0.7475490196078431
+XGB,Age_group,70-79,22,0.7096774193548386
+XGB,Age_group,70-79,23,0.7483388704318936
+XGB,Age_group,70-79,24,0.7130977130977131
+XGB,Age_group,70-79,25,0.706989247311828
+XGB,Age_group,70-79,26,0.9007936507936508
+XGB,Age_group,70-79,27,0.677
+XGB,Age_group,70-79,28,0.7011904761904763
+XGB,Age_group,70-79,29,0.7414529914529915
+XGB,Age_group,70-79,30,0.7263736263736263
+XGB,Age_group,70-79,31,0.8178733031674208
+XGB,Age_group,70-79,32,0.8154761904761906
+XGB,Age_group,70-79,33,0.6734913793103449
+XGB,Age_group,70-79,34,0.7101449275362319
+XGB,Age_group,70-79,35,0.6666666666666665
+XGB,Age_group,70-79,36,0.7833333333333333
+XGB,Age_group,70-79,37,0.635897435897436
+XGB,Age_group,70-79,38,0.7447089947089948
+XGB,Age_group,70-79,39,0.782608695652174
+XGB,Age_group,70-79,40,0.7482142857142857
+XGB,Age_group,70-79,41,0.7341954022988507
+XGB,Age_group,70-79,42,0.6906565656565657
+XGB,Age_group,70-79,43,0.8378378378378378
+XGB,Age_group,70-79,44,0.7256493506493505
+XGB,Age_group,70-79,45,0.6844155844155845
+XGB,Age_group,70-79,46,0.6695652173913045
+XGB,Age_group,70-79,47,0.7953216374269005
+XGB,Age_group,70-79,48,0.6434108527131783
+XGB,Age_group,70-79,49,0.8152941176470588
+XGB,Age_group,70-79,50,0.7021052631578948
+XGB,Age_group,80+,1,0.6983471074380165
+XGB,Age_group,80+,2,0.6587301587301586
+XGB,Age_group,80+,3,0.5494505494505495
+XGB,Age_group,80+,4,0.7111111111111111
+XGB,Age_group,80+,5,0.7025641025641025
+XGB,Age_group,80+,6,0.6530612244897959
+XGB,Age_group,80+,7,0.60625
+XGB,Age_group,80+,8,0.6593406593406594
+XGB,Age_group,80+,9,0.8130434782608696
+XGB,Age_group,80+,10,0.6240601503759399
+XGB,Age_group,80+,11,0.8311688311688311
+XGB,Age_group,80+,12,0.7380952380952381
+XGB,Age_group,80+,13,0.5922619047619048
+XGB,Age_group,80+,14,0.8409090909090909
+XGB,Age_group,80+,15,0.5614973262032086
+XGB,Age_group,80+,16,0.6218487394957983
+XGB,Age_group,80+,17,0.8482142857142857
+XGB,Age_group,80+,18,0.8045112781954887
+XGB,Age_group,80+,19,0.5194805194805194
+XGB,Age_group,80+,20,0.7055555555555556
+XGB,Age_group,80+,21,0.7402597402597402
+XGB,Age_group,80+,22,0.7373737373737373
+XGB,Age_group,80+,23,0.5844155844155845
+XGB,Age_group,80+,24,0.7100840336134453
+XGB,Age_group,80+,25,0.7058823529411765
+XGB,Age_group,80+,26,0.7022727272727273
+XGB,Age_group,80+,27,0.6825396825396826
+XGB,Age_group,80+,28,0.7396449704142012
+XGB,Age_group,80+,29,0.6742081447963801
+XGB,Age_group,80+,30,0.6848484848484848
+XGB,Age_group,80+,31,0.6923076923076924
+XGB,Age_group,80+,32,0.5017543859649123
+XGB,Age_group,80+,33,0.7843137254901961
+XGB,Age_group,80+,34,0.7638888888888888
+XGB,Age_group,80+,35,0.6904761904761905
+XGB,Age_group,80+,36,0.6524064171122994
+XGB,Age_group,80+,37,0.7901234567901234
+XGB,Age_group,80+,38,0.7052631578947368
+XGB,Age_group,80+,39,0.5176470588235293
+XGB,Age_group,80+,40,0.510989010989011
+XGB,Age_group,80+,41,0.6720647773279351
+XGB,Age_group,80+,42,0.6055555555555555
+XGB,Age_group,80+,43,0.5580357142857143
+XGB,Age_group,80+,44,0.7111111111111111
+XGB,Age_group,80+,45,0.7555555555555555
+XGB,Age_group,80+,46,0.6833333333333333
+XGB,Age_group,80+,47,0.7670454545454546
+XGB,Age_group,80+,48,0.7086834733893557
+XGB,Age_group,80+,49,0.5787545787545788
+XGB,Age_group,80+,50,0.4708994708994709
+XGB,Age_group,<50,1,0.6875
+XGB,Age_group,<50,2,0.8282828282828283
+XGB,Age_group,<50,3,0.7375
+XGB,Age_group,<50,4,0.9166666666666666
+XGB,Age_group,<50,5,0.6115702479338843
+XGB,Age_group,<50,6,0.6753246753246753
+XGB,Age_group,<50,7,0.8253968253968255
+XGB,Age_group,<50,8,0.9285714285714286
+XGB,Age_group,<50,9,0.5446428571428572
+XGB,Age_group,<50,10,0.9076923076923077
+XGB,Age_group,<50,11,0.8461538461538461
+XGB,Age_group,<50,12,0.8222222222222223
+XGB,Age_group,<50,13,0.8888888888888888
+XGB,Age_group,<50,14,0.6307692307692307
+XGB,Age_group,<50,15,0.743801652892562
+XGB,Age_group,<50,16,0.8857142857142857
+XGB,Age_group,<50,17,0.7888888888888889
+XGB,Age_group,<50,18,0.75
+XGB,Age_group,<50,19,0.7777777777777778
+XGB,Age_group,<50,20,0.6785714285714286
+XGB,Age_group,<50,21,0.5357142857142858
+XGB,Age_group,<50,22,0.8030303030303031
+XGB,Age_group,<50,23,0.9090909090909091
+XGB,Age_group,<50,24,0.7756410256410255
+XGB,Age_group,<50,25,0.6964285714285714
+XGB,Age_group,<50,26,0.7948717948717949
+XGB,Age_group,<50,27,0.7125
+XGB,Age_group,<50,28,0.7857142857142857
+XGB,Age_group,<50,29,0.7428571428571429
+XGB,Age_group,<50,30,0.8333333333333334
+XGB,Age_group,<50,31,0.65
+XGB,Age_group,<50,32,0.6875
+XGB,Age_group,<50,33,0.7636363636363637
+XGB,Age_group,<50,34,0.7933884297520661
+XGB,Age_group,<50,35,0.7045454545454546
+XGB,Age_group,<50,36,0.6458333333333334
+XGB,Age_group,<50,37,0.6601307189542484
+XGB,Age_group,<50,38,0.7592592592592593
+XGB,Age_group,<50,39,0.8928571428571428
+XGB,Age_group,<50,40,0.8585858585858586
+XGB,Age_group,<50,41,0.7040816326530612
+XGB,Age_group,<50,42,0.9393939393939394
+XGB,Age_group,<50,43,0.5111111111111112
+XGB,Age_group,<50,44,0.6666666666666666
+XGB,Age_group,<50,45,0.9846153846153847
+XGB,Age_group,<50,46,0.7909090909090909
+XGB,Age_group,<50,47,0.880952380952381
+XGB,Age_group,<50,48,0.7954545454545454
+XGB,Age_group,<50,49,0.6851851851851852
+XGB,Age_group,<50,50,0.6515151515151516
