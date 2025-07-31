@@ -8,3 +8,4 @@ preprocess/tests
 preprocess/tests2
 preprocess/voxels_stacked
 ct_segmentation/checkpoint_final.pthct_segmentation/checkpoint_final.pth
+deep_learning/ct_segmentation/checkpoint_final.pth
