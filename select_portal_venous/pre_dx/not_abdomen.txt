@@ -1,0 +1,2 @@
+/home/jupyter/dataset/pdac_datasets/deid_datasets/ai_pipeline_results/dcm2nifti/pre_diagnosis_scans/DFC1D6745B2/ACC02224647/DFC1D6745B2_ACC02224647_29666_scan.nii.gz
+/home/jupyter/dataset/pdac_datasets/deid_datasets/ai_pipeline_results/dcm2nifti/pre_diagnosis_scans/DFC1D6745B2/ACC02224647/DFC1D6745B2_ACC02224647_95065_scan.nii.gz
