@@ -7,3 +7,4 @@ preprocess/jupyter/dataset/bc2012/image_dataset/cohorts/pre_diagnostic_cohort/pr
 preprocess/tests
 preprocess/tests2
 preprocess/voxels_stacked
+ct_segmentation/checkpoint_final.pth
