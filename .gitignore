@@ -11,3 +11,5 @@ ct_segmentation/checkpoint_final.pthct_segmentation/checkpoint_final.pth
 deep_learning/ct_segmentation/checkpoint_final.pth
 ct_segmentation/checkpoint_final.pth
 df_pop_orig.csv
+/home/benedikt/Bens_IRP/train/pre_diagnostic_cohort/training_images
+/home/benedikt/Bens_IRP/train/training_images
