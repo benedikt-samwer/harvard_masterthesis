@@ -11,6 +11,10 @@ from IPython.display import clear_output
 from torch.utils.data import Subset
 import torchio as tio
 import os   
+from pathlib import Path
+from torch.utils.data import ConcatDataset, Subset
+from sklearn.model_selection import train_test_split
+import sys
 
 # Model definition (unchanged)
 class SEBlock(nn.Module):
@@ -151,30 +155,42 @@ scheduler = optim.lr_scheduler.ReduceLROnPlateau(
     patience=5
 )
 
-train_ds = PancreasDataset(
-    preproc_dir="/home/jupyter/dataset/bc2012/image_dataset/cohorts/pre_diagnostic_cohort/preprocessed_binary_stacked", 
-    transform=None
-)
 
-# Print number of cases and controls
-num_cases = sum(1 for p in train_ds.paths if p.name.split("__")[0] == "Case")
-num_controls = len(train_ds) - num_cases
+# 1) Point at your two root directories
+case_dir    = "/home/benedikt/Bens_IRP/preprocess/voxels_stacked/dx_new"
+control_dir = "/home/benedikt/Bens_IRP/preprocess/voxels_stacked/controls"
+
+# 2) Make two PancreasDataset instances
+case_ds    = PancreasDataset(preproc_dir=case_dir,    transform=None)
+control_ds = PancreasDataset(preproc_dir=control_dir, transform=None)
+
+# 3) Concat them into one “train_ds”
+train_ds = ConcatDataset([case_ds, control_ds])
+
+#    -- for compatibility with your old code, we’ll stitch
+#       together the .paths lists so you can still do .paths
+train_ds.paths = case_ds.paths + control_ds.paths
+
+# 4) Count how many of each
+num_cases    = len(case_ds)
+num_controls = len(control_ds)
 print(f"Number of cases: {num_cases}, Number of controls: {num_controls}")
 print(f"Total samples: {len(train_ds)}")
 
-# Split data
+# 5) Build your stratification labels
 all_indices = list(range(len(train_ds)))
-all_labels = [1 if p.name.split("__")[0] == "Case" else 0 for p in train_ds.paths]
+all_labels  = [1] * len(case_ds) + [0] * len(control_ds)  # 1=Case, 0=Control
 
+# 6) Split
 train_idx, test_idx = train_test_split(
-    all_indices, 
-    test_size=0.2, 
-    stratify=all_labels, 
+    all_indices,
+    test_size=0.2,
+    stratify=all_labels,
     random_state=41
 )
 
 train_subset = Subset(train_ds, train_idx)
-test_subset = Subset(train_ds, test_idx)
+test_subset  = Subset(train_ds, test_idx)
 
 # DataLoaders
 train_loader = DataLoader(train_subset, batch_size=4, shuffle=True, num_workers=0, pin_memory=True, drop_last=True)
@@ -194,13 +210,22 @@ train_losses = []
 val_losses = []
 train_accuracies = []
 val_accuracies = []
+# Only show bars when we’re on a real terminal
+use_tqdm = sys.stdout.isatty()
 
 for epoch in range(1, n_epochs + 1):
     model.train()
     running_loss = 0.0
     running_acc = 0
 
-    pbar = tqdm(train_loader, desc=f"Epoch {epoch}/{n_epochs}", unit="batch", leave=False,disable=False)
+    pbar = tqdm(
+        train_loader,
+        desc=f"Epoch {epoch}/{n_epochs}",
+        unit="batch",
+        leave=False,
+        disable=not use_tqdm,
+        miniters=10,  # redraw only every 10 batches
+        )
 
     for batch_idx, (x, y) in enumerate(pbar):
         try:
@@ -233,9 +258,7 @@ for epoch in range(1, n_epochs + 1):
                     lr  =f"{current_lr:.6f}"
                 )
                 pbar.refresh()
-            else:
-                # prevent any automatic updates
-                pbar.container.clear()
+
         except RuntimeError as e:
             print(f"Error at batch {batch_idx}: {e}")
             continue
@@ -292,3 +315,4 @@ for epoch in range(1, n_epochs + 1):
     scheduler.step(test_loss)
 
 torch.save(model.state_dict(), "korfiatis_panc_net.pth")
+print("Training complete. Model saved as 'korfiatis_panc_net.pth'.")

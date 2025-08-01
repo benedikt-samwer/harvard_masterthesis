@@ -1,0 +1,625 @@
+Number of cases: 775, Number of controls: 755
+Total samples: 1530
+torch.Size([4, 2, 192, 128, 64])
+torch.float32
+tensor(0.) tensor(1.)
+ → Epoch 1 summary — loss: 0.6844, acc: 0.5743
+[2K[2K → Validation — loss: 0.7112, acc: 0.5261
+ → Training   — loss: 0.6844, acc: 0.5743
+ → Epoch 2 summary — loss: 0.6908, acc: 0.5474
+[2K[2K → Validation — loss: 0.8181, acc: 0.4314
+ → Training   — loss: 0.6908, acc: 0.5474
+ → Epoch 3 summary — loss: 0.6699, acc: 0.6111
+[2K[2K → Validation — loss: 0.6647, acc: 0.5915
+ → Training   — loss: 0.6699, acc: 0.6111
+ → Epoch 4 summary — loss: 0.6399, acc: 0.6266
+[2K[2K → Validation — loss: 0.6479, acc: 0.6601
+ → Training   — loss: 0.6399, acc: 0.6266
+ → Epoch 5 summary — loss: 0.6013, acc: 0.6855
+[2K[2K → Validation — loss: 0.6094, acc: 0.6438
+ → Training   — loss: 0.6013, acc: 0.6855
+ → Epoch 6 summary — loss: 0.6063, acc: 0.6879
+[2K[2K → Validation — loss: 0.5745, acc: 0.7124
+ → Training   — loss: 0.6063, acc: 0.6879
+ → Epoch 7 summary — loss: 0.5942, acc: 0.7059
+[2K[2K → Validation — loss: 0.6754, acc: 0.6307
+ → Training   — loss: 0.5942, acc: 0.7059
+ → Epoch 8 summary — loss: 0.5998, acc: 0.7002
+[2K[2K → Validation — loss: 0.6239, acc: 0.6601
+ → Training   — loss: 0.5998, acc: 0.7002
+ → Epoch 9 summary — loss: 0.5664, acc: 0.7279
+[2K[2K → Validation — loss: 0.5381, acc: 0.7647
+ → Training   — loss: 0.5664, acc: 0.7279
+ → Epoch 10 summary — loss: 0.5490, acc: 0.7418
+[2K[2K → Validation — loss: 0.5206, acc: 0.7484
+ → Training   — loss: 0.5490, acc: 0.7418
+ → Epoch 11 summary — loss: 0.5529, acc: 0.7426
+[2K[2K → Validation — loss: 0.4946, acc: 0.7712
+ → Training   — loss: 0.5529, acc: 0.7426
+ → Epoch 12 summary — loss: 0.5635, acc: 0.7190
+[2K[2K → Validation — loss: 0.5579, acc: 0.7026
+ → Training   — loss: 0.5635, acc: 0.7190
+ → Epoch 13 summary — loss: 0.5369, acc: 0.7582
+[2K[2K → Validation — loss: 0.5146, acc: 0.7549
+ → Training   — loss: 0.5369, acc: 0.7582
+ → Epoch 14 summary — loss: 0.5775, acc: 0.7141
+[2K[2K → Validation — loss: 0.6046, acc: 0.6797
+ → Training   — loss: 0.5775, acc: 0.7141
+ → Epoch 15 summary — loss: 0.5643, acc: 0.7312
+[2K[2K → Validation — loss: 0.5172, acc: 0.7386
+ → Training   — loss: 0.5643, acc: 0.7312
+ → Epoch 16 summary — loss: 0.5242, acc: 0.7639
+[2K[2K → Validation — loss: 0.4761, acc: 0.7582
+ → Training   — loss: 0.5242, acc: 0.7639
+ → Epoch 17 summary — loss: 0.5040, acc: 0.7770
+[2K[2K → Validation — loss: 0.4352, acc: 0.8007
+ → Training   — loss: 0.5040, acc: 0.7770
+ → Epoch 18 summary — loss: 0.4608, acc: 0.8031
+[2K[2K → Validation — loss: 0.4344, acc: 0.7908
+ → Training   — loss: 0.4608, acc: 0.8031
+ → Epoch 19 summary — loss: 0.4325, acc: 0.8301
+[2K[2K → Validation — loss: 0.4411, acc: 0.7810
+ → Training   — loss: 0.4325, acc: 0.8301
+ → Epoch 20 summary — loss: 0.4264, acc: 0.8317
+[2K[2K → Validation — loss: 0.4118, acc: 0.8072
+ → Training   — loss: 0.4264, acc: 0.8317
+ → Epoch 21 summary — loss: 0.3799, acc: 0.8529
+[2K[2K → Validation — loss: 0.4139, acc: 0.8235
+ → Training   — loss: 0.3799, acc: 0.8529
+ → Epoch 22 summary — loss: 0.4440, acc: 0.8194
+[2K[2K → Validation — loss: 0.4845, acc: 0.7941
+ → Training   — loss: 0.4440, acc: 0.8194
+ → Epoch 23 summary — loss: 0.4068, acc: 0.8391
+[2K[2K → Validation — loss: 0.3991, acc: 0.8431
+ → Training   — loss: 0.4068, acc: 0.8391
+ → Epoch 24 summary — loss: 0.3766, acc: 0.8521
+[2K[2K → Validation — loss: 0.4295, acc: 0.8203
+ → Training   — loss: 0.3766, acc: 0.8521
+ → Epoch 25 summary — loss: 0.4058, acc: 0.8350
+[2K[2K → Validation — loss: 0.4445, acc: 0.8170
+ → Training   — loss: 0.4058, acc: 0.8350
+ → Epoch 26 summary — loss: 0.4037, acc: 0.8497
+[2K[2K → Validation — loss: 0.4078, acc: 0.8301
+ → Training   — loss: 0.4037, acc: 0.8497
+ → Epoch 27 summary — loss: 0.4493, acc: 0.8137
+[2K[2K → Validation — loss: 0.4561, acc: 0.7941
+ → Training   — loss: 0.4493, acc: 0.8137
+ → Epoch 28 summary — loss: 0.4151, acc: 0.8342
+[2K[2K → Validation — loss: 0.4346, acc: 0.8137
+ → Training   — loss: 0.4151, acc: 0.8342
+ → Epoch 29 summary — loss: 0.4012, acc: 0.8546
+[2K[2K → Validation — loss: 0.4020, acc: 0.8235
+ → Training   — loss: 0.4012, acc: 0.8546
+ → Epoch 30 summary — loss: 0.3620, acc: 0.8660
+[2K[2K → Validation — loss: 0.3684, acc: 0.8399
+ → Training   — loss: 0.3620, acc: 0.8660
+ → Epoch 31 summary — loss: 0.3666, acc: 0.8644
+[2K[2K → Validation — loss: 0.3908, acc: 0.8497
+ → Training   — loss: 0.3666, acc: 0.8644
+ → Epoch 32 summary — loss: 0.3537, acc: 0.8775
+[2K[2K → Validation — loss: 0.3497, acc: 0.8595
+ → Training   — loss: 0.3537, acc: 0.8775
+ → Epoch 33 summary — loss: 0.3480, acc: 0.8717
+[2K[2K → Validation — loss: 0.3717, acc: 0.8660
+ → Training   — loss: 0.3480, acc: 0.8717
+ → Epoch 34 summary — loss: 0.3403, acc: 0.8840
+[2K[2K → Validation — loss: 0.3659, acc: 0.8431
+ → Training   — loss: 0.3403, acc: 0.8840
+ → Epoch 35 summary — loss: 0.3676, acc: 0.8587
+[2K[2K → Validation — loss: 0.4749, acc: 0.7745
+ → Training   — loss: 0.3676, acc: 0.8587
+ → Epoch 36 summary — loss: 0.3694, acc: 0.8636
+[2K[2K → Validation — loss: 0.3478, acc: 0.8660
+ → Training   — loss: 0.3694, acc: 0.8636
+ → Epoch 37 summary — loss: 0.3433, acc: 0.8750
+[2K[2K → Validation — loss: 0.3277, acc: 0.8562
+ → Training   — loss: 0.3433, acc: 0.8750
+ → Epoch 38 summary — loss: 0.3487, acc: 0.8742
+[2K[2K → Validation — loss: 0.3540, acc: 0.8497
+ → Training   — loss: 0.3487, acc: 0.8742
+ → Epoch 39 summary — loss: 0.3723, acc: 0.8595
+[2K[2K → Validation — loss: 0.3626, acc: 0.8497
+ → Training   — loss: 0.3723, acc: 0.8595
+ → Epoch 40 summary — loss: 0.3173, acc: 0.8824
+[2K[2K → Validation — loss: 0.3582, acc: 0.8497
+ → Training   — loss: 0.3173, acc: 0.8824
+ → Epoch 41 summary — loss: 0.3095, acc: 0.8922
+[2K[2K → Validation — loss: 0.3591, acc: 0.8301
+ → Training   — loss: 0.3095, acc: 0.8922
+ → Epoch 42 summary — loss: 0.3281, acc: 0.8807
+[2K[2K → Validation — loss: 0.3333, acc: 0.8595
+ → Training   — loss: 0.3281, acc: 0.8807
+ → Epoch 43 summary — loss: 0.3202, acc: 0.8815
+[2K[2K → Validation — loss: 0.3404, acc: 0.8562
+ → Training   — loss: 0.3202, acc: 0.8815
+ → Epoch 44 summary — loss: 0.2810, acc: 0.9060
+[2K[2K → Validation — loss: 0.3211, acc: 0.8693
+ → Training   — loss: 0.2810, acc: 0.9060
+ → Epoch 45 summary — loss: 0.3032, acc: 0.8979
+[2K[2K → Validation — loss: 0.3087, acc: 0.8693
+ → Training   — loss: 0.3032, acc: 0.8979
+ → Epoch 46 summary — loss: 0.2950, acc: 0.8905
+[2K[2K → Validation — loss: 0.3143, acc: 0.8758
+ → Training   — loss: 0.2950, acc: 0.8905
+ → Epoch 47 summary — loss: 0.2669, acc: 0.9191
+[2K[2K → Validation — loss: 0.3002, acc: 0.8693
+ → Training   — loss: 0.2669, acc: 0.9191
+ → Epoch 48 summary — loss: 0.3086, acc: 0.8864
+[2K[2K → Validation — loss: 0.2993, acc: 0.8824
+ → Training   — loss: 0.3086, acc: 0.8864
+ → Epoch 49 summary — loss: 0.3479, acc: 0.8587
+[2K[2K → Validation — loss: 0.3266, acc: 0.8497
+ → Training   — loss: 0.3479, acc: 0.8587
+ → Epoch 50 summary — loss: 0.2688, acc: 0.9069
+[2K[2K → Validation — loss: 0.2860, acc: 0.8856
+ → Training   — loss: 0.2688, acc: 0.9069
+ → Epoch 51 summary — loss: 0.2940, acc: 0.8889
+[2K[2K → Validation — loss: 0.3041, acc: 0.8595
+ → Training   — loss: 0.2940, acc: 0.8889
+ → Epoch 52 summary — loss: 0.2885, acc: 0.8971
+[2K[2K → Validation — loss: 0.3052, acc: 0.8660
+ → Training   — loss: 0.2885, acc: 0.8971
+ → Epoch 53 summary — loss: 0.2541, acc: 0.8995
+[2K[2K → Validation — loss: 0.3313, acc: 0.8529
+ → Training   — loss: 0.2541, acc: 0.8995
+ → Epoch 54 summary — loss: 0.2399, acc: 0.9183
+[2K[2K → Validation — loss: 0.3053, acc: 0.8758
+ → Training   — loss: 0.2399, acc: 0.9183
+ → Epoch 55 summary — loss: 0.2400, acc: 0.9142
+[2K[2K → Validation — loss: 0.2825, acc: 0.8725
+ → Training   — loss: 0.2400, acc: 0.9142
+ → Epoch 56 summary — loss: 0.2496, acc: 0.9109
+[2K[2K → Validation — loss: 0.3390, acc: 0.8595
+ → Training   — loss: 0.2496, acc: 0.9109
+ → Epoch 57 summary — loss: 0.2340, acc: 0.9118
+[2K[2K → Validation — loss: 0.2802, acc: 0.8922
+ → Training   — loss: 0.2340, acc: 0.9118
+ → Epoch 58 summary — loss: 0.2867, acc: 0.8897
+[2K[2K → Validation — loss: 0.3065, acc: 0.8922
+ → Training   — loss: 0.2867, acc: 0.8897
+ → Epoch 59 summary — loss: 0.2673, acc: 0.8905
+[2K[2K → Validation — loss: 0.3287, acc: 0.8529
+ → Training   — loss: 0.2673, acc: 0.8905
+ → Epoch 60 summary — loss: 0.2611, acc: 0.9052
+[2K[2K → Validation — loss: 0.2946, acc: 0.8725
+ → Training   — loss: 0.2611, acc: 0.9052
+ → Epoch 61 summary — loss: 0.2316, acc: 0.9142
+[2K[2K → Validation — loss: 0.2844, acc: 0.8954
+ → Training   — loss: 0.2316, acc: 0.9142
+ → Epoch 62 summary — loss: 0.2548, acc: 0.9060
+[2K[2K → Validation — loss: 0.2881, acc: 0.8889
+ → Training   — loss: 0.2548, acc: 0.9060
+ → Epoch 63 summary — loss: 0.2375, acc: 0.9109
+[2K[2K → Validation — loss: 0.3151, acc: 0.8758
+ → Training   — loss: 0.2375, acc: 0.9109
+ → Epoch 64 summary — loss: 0.2210, acc: 0.9142
+[2K[2K → Validation — loss: 0.2865, acc: 0.8856
+ → Training   — loss: 0.2210, acc: 0.9142
+ → Epoch 65 summary — loss: 0.2342, acc: 0.9101
+[2K[2K → Validation — loss: 0.3053, acc: 0.8725
+ → Training   — loss: 0.2342, acc: 0.9101
+ → Epoch 66 summary — loss: 0.2259, acc: 0.9158
+[2K[2K → Validation — loss: 0.2676, acc: 0.8987
+ → Training   — loss: 0.2259, acc: 0.9158
+ → Epoch 67 summary — loss: 0.2203, acc: 0.9224
+[2K[2K → Validation — loss: 0.2904, acc: 0.8791
+ → Training   — loss: 0.2203, acc: 0.9224
+ → Epoch 68 summary — loss: 0.2322, acc: 0.9199
+[2K[2K → Validation — loss: 0.2869, acc: 0.8627
+ → Training   — loss: 0.2322, acc: 0.9199
+ → Epoch 69 summary — loss: 0.1917, acc: 0.9395
+[2K[2K → Validation — loss: 0.2765, acc: 0.8824
+ → Training   — loss: 0.1917, acc: 0.9395
+ → Epoch 70 summary — loss: 0.1692, acc: 0.9363
+[2K[2K → Validation — loss: 0.2638, acc: 0.9020
+ → Training   — loss: 0.1692, acc: 0.9363
+ → Epoch 71 summary — loss: 0.2210, acc: 0.9109
+[2K[2K → Validation — loss: 0.2758, acc: 0.8889
+ → Training   — loss: 0.2210, acc: 0.9109
+ → Epoch 72 summary — loss: 0.1894, acc: 0.9289
+[2K[2K → Validation — loss: 0.2808, acc: 0.8791
+ → Training   — loss: 0.1894, acc: 0.9289
+ → Epoch 73 summary — loss: 0.1915, acc: 0.9240
+[2K[2K → Validation — loss: 0.2563, acc: 0.8856
+ → Training   — loss: 0.1915, acc: 0.9240
+ → Epoch 74 summary — loss: 0.1923, acc: 0.9224
+[2K[2K → Validation — loss: 0.3114, acc: 0.8791
+ → Training   — loss: 0.1923, acc: 0.9224
+ → Epoch 75 summary — loss: 0.1495, acc: 0.9395
+[2K[2K → Validation — loss: 0.2476, acc: 0.8922
+ → Training   — loss: 0.1495, acc: 0.9395
+ → Epoch 76 summary — loss: 0.2032, acc: 0.9175
+[2K[2K → Validation — loss: 0.2963, acc: 0.8758
+ → Training   — loss: 0.2032, acc: 0.9175
+ → Epoch 77 summary — loss: 0.1799, acc: 0.9257
+[2K[2K → Validation — loss: 0.2608, acc: 0.8922
+ → Training   — loss: 0.1799, acc: 0.9257
+ → Epoch 78 summary — loss: 0.2153, acc: 0.9036
+[2K[2K → Validation — loss: 0.2817, acc: 0.8856
+ → Training   — loss: 0.2153, acc: 0.9036
+ → Epoch 79 summary — loss: 0.1680, acc: 0.9289
+[2K[2K → Validation — loss: 0.2530, acc: 0.9183
+ → Training   — loss: 0.1680, acc: 0.9289
+ → Epoch 80 summary — loss: 0.1685, acc: 0.9208
+[2K[2K → Validation — loss: 0.2653, acc: 0.8889
+ → Training   — loss: 0.1685, acc: 0.9208
+ → Epoch 81 summary — loss: 0.1959, acc: 0.9216
+[2K[2K → Validation — loss: 0.2998, acc: 0.8791
+ → Training   — loss: 0.1959, acc: 0.9216
+ → Epoch 82 summary — loss: 0.1890, acc: 0.9052
+[2K[2K → Validation — loss: 0.2668, acc: 0.8954
+ → Training   — loss: 0.1890, acc: 0.9052
+ → Epoch 83 summary — loss: 0.1551, acc: 0.9330
+[2K[2K → Validation — loss: 0.2537, acc: 0.9020
+ → Training   — loss: 0.1551, acc: 0.9330
+ → Epoch 84 summary — loss: 0.1523, acc: 0.9395
+[2K[2K → Validation — loss: 0.2446, acc: 0.8987
+ → Training   — loss: 0.1523, acc: 0.9395
+ → Epoch 85 summary — loss: 0.1459, acc: 0.9371
+[2K[2K → Validation — loss: 0.2571, acc: 0.8889
+ → Training   — loss: 0.1459, acc: 0.9371
+ → Epoch 86 summary — loss: 0.1489, acc: 0.9371
+[2K[2K → Validation — loss: 0.2373, acc: 0.9020
+ → Training   — loss: 0.1489, acc: 0.9371
+ → Epoch 87 summary — loss: 0.1561, acc: 0.9273
+[2K[2K → Validation — loss: 0.2464, acc: 0.8954
+ → Training   — loss: 0.1561, acc: 0.9273
+ → Epoch 88 summary — loss: 0.1088, acc: 0.9526
+[2K[2K → Validation — loss: 0.2941, acc: 0.8824
+ → Training   — loss: 0.1088, acc: 0.9526
+ → Epoch 89 summary — loss: 0.1426, acc: 0.9363
+[2K[2K → Validation — loss: 0.2761, acc: 0.8824
+ → Training   — loss: 0.1426, acc: 0.9363
+ → Epoch 90 summary — loss: 0.1358, acc: 0.9420
+[2K[2K → Validation — loss: 0.2668, acc: 0.8922
+ → Training   — loss: 0.1358, acc: 0.9420
+ → Epoch 91 summary — loss: 0.1214, acc: 0.9477
+[2K[2K → Validation — loss: 0.2523, acc: 0.8987
+ → Training   — loss: 0.1214, acc: 0.9477
+ → Epoch 92 summary — loss: 0.1562, acc: 0.9257
+[2K[2K → Validation — loss: 0.2520, acc: 0.9020
+ → Training   — loss: 0.1562, acc: 0.9257
+ → Epoch 93 summary — loss: 0.1078, acc: 0.9567
+[2K[2K → Validation — loss: 0.2592, acc: 0.9020
+ → Training   — loss: 0.1078, acc: 0.9567
+ → Epoch 94 summary — loss: 0.1180, acc: 0.9469
+[2K[2K → Validation — loss: 0.2646, acc: 0.8954
+ → Training   — loss: 0.1180, acc: 0.9469
+ → Epoch 95 summary — loss: 0.1059, acc: 0.9510
+[2K[2K → Validation — loss: 0.2859, acc: 0.8922
+ → Training   — loss: 0.1059, acc: 0.9510
+ → Epoch 96 summary — loss: 0.1191, acc: 0.9444
+[2K[2K → Validation — loss: 0.2689, acc: 0.8954
+ → Training   — loss: 0.1191, acc: 0.9444
+ → Epoch 97 summary — loss: 0.1268, acc: 0.9387
+[2K[2K → Validation — loss: 0.2701, acc: 0.8758
+ → Training   — loss: 0.1268, acc: 0.9387
+ → Epoch 98 summary — loss: 0.1448, acc: 0.9346
+[2K[2K → Validation — loss: 0.2500, acc: 0.9118
+ → Training   — loss: 0.1448, acc: 0.9346
+ → Epoch 99 summary — loss: 0.1327, acc: 0.9379
+[2K[2K → Validation — loss: 0.2760, acc: 0.8791
+ → Training   — loss: 0.1327, acc: 0.9379
+ → Epoch 100 summary — loss: 0.1113, acc: 0.9477
+[2K[2K → Validation — loss: 0.2749, acc: 0.8856
+ → Training   — loss: 0.1113, acc: 0.9477
+Number of cases: 775, Number of controls: 755
+Total samples: 1530
+torch.Size([4, 2, 192, 128, 64])
+torch.float32
+tensor(0.) tensor(1.)
+Epoch 1/100:   0%|          | 0/306 [00:00<?, ?batch/s]Epoch 1/100:   0%|          | 0/306 [00:03<?, ?batch/s, acc=0.500, loss=0.6605, lr=0.002000]Epoch 1/100:   0%|          | 0/306 [00:03<?, ?batch/s, acc=0.500, loss=0.6605, lr=0.002000]Epoch 1/100:   0%|          | 0/306 [00:03<?, ?batch/s, acc=0.500, loss=0.6605, lr=0.002000]Epoch 1/100:   0%|          | 1/306 [00:03<18:08,  3.57s/batch, acc=0.500, loss=0.6605, lr=0.002000]Epoch 1/100:   0%|          | 1/306 [00:04<18:08,  3.57s/batch, acc=0.625, loss=0.6551, lr=0.002000]Epoch 1/100:   1%|          | 2/306 [00:04<10:09,  2.00s/batch, acc=0.625, loss=0.6551, lr=0.002000]Epoch 1/100:   1%|          | 2/306 [00:05<10:09,  2.00s/batch, acc=0.500, loss=0.7207, lr=0.002000]Epoch 1/100:   1%|          | 3/306 [00:05<06:45,  1.34s/batch, acc=0.500, loss=0.7207, lr=0.002000]Epoch 1/100:   1%|          | 3/306 [00:05<06:45,  1.34s/batch, acc=0.500, loss=0.7191, lr=0.002000]Epoch 1/100:   1%|▏         | 4/306 [00:05<05:31,  1.10s/batch, acc=0.500, loss=0.7191, lr=0.002000]Epoch 1/100:   1%|▏         | 4/306 [00:06<05:31,  1.10s/batch, acc=0.500, loss=0.7187, lr=0.002000]Epoch 1/100:   2%|▏         | 5/306 [00:06<04:41,  1.07batch/s, acc=0.500, loss=0.7187, lr=0.002000]Epoch 1/100:   2%|▏         | 5/306 [00:07<04:41,  1.07batch/s, acc=0.500, loss=0.6899, lr=0.002000]Epoch 1/100:   2%|▏         | 6/306 [00:07<04:11,  1.19batch/s, acc=0.500, loss=0.6899, lr=0.002000]Epoch 1/100:   2%|▏         | 6/306 [00:07<04:11,  1.19batch/s, acc=0.536, loss=0.6777, lr=0.002000]Epoch 1/100:   2%|▏         | 7/306 [00:07<03:56,  1.27batch/s, acc=0.536, loss=0.6777, lr=0.002000]Epoch 1/100:   2%|▏         | 7/306 [00:08<03:56,  1.27batch/s, acc=0.469, loss=0.7531, lr=0.002000]Epoch 1/100:   3%|▎         | 8/306 [00:08<03:33,  1.39batch/s, acc=0.469, loss=0.7531, lr=0.002000]Epoch 1/100:   3%|▎         | 8/306 [00:08<03:33,  1.39batch/s, acc=0.528, loss=0.7213, lr=0.002000]Epoch 1/100:   3%|▎         | 9/306 [00:08<03:22,  1.47batch/s, acc=0.528, loss=0.7213, lr=0.002000]Epoch 1/100:   3%|▎         | 9/306 [00:09<03:22,  1.47batch/s, acc=0.525, loss=0.7108, lr=0.002000]Epoch 1/100:   3%|▎         | 10/306 [00:09<03:11,  1.55batch/s, acc=0.525, loss=0.7108, lr=0.002000]Epoch 1/100:   3%|▎         | 10/306 [00:09<03:11,  1.55batch/s, acc=0.500, loss=0.7442, lr=0.002000]Epoch 1/100:   3%|▎         | 10/306 [00:09<03:11,  1.55batch/s, acc=0.500, loss=0.7442, lr=0.002000]Epoch 1/100:   3%|▎         | 10/306 [00:09<03:11,  1.55batch/s, acc=0.500, loss=0.7442, lr=0.002000]Epoch 1/100:   4%|▎         | 11/306 [00:09<02:56,  1.67batch/s, acc=0.500, loss=0.7442, lr=0.002000]Epoch 1/100:   4%|▎         | 11/306 [00:10<02:56,  1.67batch/s, acc=0.479, loss=0.7527, lr=0.002000]Epoch 1/100:   4%|▍         | 12/306 [00:10<02:58,  1.65batch/s, acc=0.479, loss=0.7527, lr=0.002000]Epoch 1/100:   4%|▍         | 12/306 [00:11<02:58,  1.65batch/s, acc=0.442, loss=0.7749, lr=0.002000]Epoch 1/100:   4%|▍         | 13/306 [00:11<02:54,  1.68batch/s, acc=0.442, loss=0.7749, lr=0.002000]Epoch 1/100:   4%|▍         | 13/306 [00:11<02:54,  1.68batch/s, acc=0.464, loss=0.7631, lr=0.002000]Epoch 1/100:   5%|▍         | 14/306 [00:11<02:56,  1.66batch/s, acc=0.464, loss=0.7631, lr=0.002000]Epoch 1/100:   5%|▍         | 14/306 [00:12<02:56,  1.66batch/s, acc=0.450, loss=0.7610, lr=0.002000]Epoch 1/100:   5%|▍         | 15/306 [00:12<03:08,  1.55batch/s, acc=0.450, loss=0.7610, lr=0.002000]Epoch 1/100:   5%|▍         | 15/306 [00:13<03:08,  1.55batch/s, acc=0.453, loss=0.7614, lr=0.002000]Epoch 1/100:   5%|▌         | 16/306 [00:13<03:02,  1.59batch/s, acc=0.453, loss=0.7614, lr=0.002000]Epoch 1/100:   5%|▌         | 16/306 [00:13<03:02,  1.59batch/s, acc=0.441, loss=0.7687, lr=0.002000]Epoch 1/100:   6%|▌         | 17/306 [00:13<03:04,  1.56batch/s, acc=0.441, loss=0.7687, lr=0.002000]Epoch 1/100:   6%|▌         | 17/306 [00:14<03:04,  1.56batch/s, acc=0.444, loss=0.7586, lr=0.002000]Epoch 1/100:   6%|▌         | 18/306 [00:14<03:06,  1.55batch/s, acc=0.444, loss=0.7586, lr=0.002000]Epoch 1/100:   6%|▌         | 18/306 [00:15<03:06,  1.55batch/s, acc=0.434, loss=0.7614, lr=0.002000]Epoch 1/100:   6%|▌         | 19/306 [00:15<03:12,  1.49batch/s, acc=0.434, loss=0.7614, lr=0.002000]Epoch 1/100:   6%|▌         | 19/306 [00:15<03:12,  1.49batch/s, acc=0.438, loss=0.7564, lr=0.002000]Epoch 1/100:   7%|▋         | 20/306 [00:15<03:05,  1.54batch/s, acc=0.438, loss=0.7564, lr=0.002000]Epoch 1/100:   7%|▋         | 20/306 [00:16<03:05,  1.54batch/s, acc=0.429, loss=0.7532, lr=0.002000]Epoch 1/100:   7%|▋         | 20/306 [00:16<03:05,  1.54batch/s, acc=0.429, loss=0.7532, lr=0.002000]Epoch 1/100:   7%|▋         | 20/306 [00:16<03:05,  1.54batch/s, acc=0.429, loss=0.7532, lr=0.002000]Epoch 1/100:   7%|▋         | 21/306 [00:16<03:12,  1.48batch/s, acc=0.429, loss=0.7532, lr=0.002000]Epoch 1/100:   7%|▋         | 21/306 [00:17<03:12,  1.48batch/s, acc=0.420, loss=0.7509, lr=0.002000]Epoch 1/100:   7%|▋         | 22/306 [00:17<03:04,  1.54batch/s, acc=0.420, loss=0.7509, lr=0.002000]Epoch 1/100:   7%|▋         | 22/306 [00:17<03:04,  1.54batch/s, acc=0.424, loss=0.7463, lr=0.002000]Epoch 1/100:   8%|▊         | 23/306 [00:17<03:05,  1.53batch/s, acc=0.424, loss=0.7463, lr=0.002000]Epoch 1/100:   8%|▊         | 23/306 [00:18<03:05,  1.53batch/s, acc=0.427, loss=0.7437, lr=0.002000]Epoch 1/100:   8%|▊         | 24/306 [00:18<03:04,  1.53batch/s, acc=0.427, loss=0.7437, lr=0.002000]Epoch 1/100:   8%|▊         | 24/306 [00:19<03:04,  1.53batch/s, acc=0.430, loss=0.7405, lr=0.002000]Epoch 1/100:   8%|▊         | 25/306 [00:19<03:11,  1.47batch/s, acc=0.430, loss=0.7405, lr=0.002000]Epoch 1/100:   8%|▊         | 25/306 [00:19<03:11,  1.47batch/s, acc=0.433, loss=0.7408, lr=0.002000]Epoch 1/100:   8%|▊         | 26/306 [00:19<02:59,  1.56batch/s, acc=0.433, loss=0.7408, lr=0.002000]Number of cases: 775, Number of controls: 755
+Total samples: 1530
+torch.Size([4, 2, 192, 128, 64])
+torch.float32
+tensor(0.) tensor(1.)
+Traceback (most recent call last):
+  File "/home/benedikt/Bens_IRP/train/train.py", line 213, in <module>
+    use_tqdm = sys.stdout.isatty()
+NameError: name 'sys' is not defined
+Number of cases: 775, Number of controls: 755
+Total samples: 1530
+torch.Size([4, 2, 192, 128, 64])
+torch.float32
+tensor(0.) tensor(1.)
+ → Epoch 1 summary — loss: 0.6951, acc: 0.5686
+[2K[2K → Validation — loss: 0.6652, acc: 0.5621
+ → Training   — loss: 0.6951, acc: 0.5686
+ → Epoch 2 summary — loss: 0.6962, acc: 0.5343
+[2K[2K → Validation — loss: 0.6866, acc: 0.5294
+ → Training   — loss: 0.6962, acc: 0.5343
+ → Epoch 3 summary — loss: 0.6893, acc: 0.5891
+[2K[2K → Validation — loss: 0.6671, acc: 0.5882
+ → Training   — loss: 0.6893, acc: 0.5891
+ → Epoch 4 summary — loss: 0.6934, acc: 0.5425
+[2K[2K → Validation — loss: 0.6939, acc: 0.5065
+ → Training   — loss: 0.6934, acc: 0.5425
+ → Epoch 5 summary — loss: 0.7037, acc: 0.5180
+[2K[2K → Validation — loss: 0.7172, acc: 0.4706
+ → Training   — loss: 0.7037, acc: 0.5180
+ → Epoch 6 summary — loss: 0.6705, acc: 0.5842
+[2K[2K → Validation — loss: 0.7072, acc: 0.5261
+ → Training   — loss: 0.6705, acc: 0.5842
+ → Epoch 7 summary — loss: 0.7047, acc: 0.5131
+[2K[2K → Validation — loss: 0.6897, acc: 0.4804
+ → Training   — loss: 0.7047, acc: 0.5131
+ → Epoch 8 summary — loss: 0.6742, acc: 0.5858
+[2K[2K → Validation — loss: 0.6671, acc: 0.5980
+ → Training   — loss: 0.6742, acc: 0.5858
+ → Epoch 9 summary — loss: 0.6751, acc: 0.5980
+[2K[2K → Validation — loss: 0.6437, acc: 0.6307
+ → Training   — loss: 0.6751, acc: 0.5980
+ → Epoch 10 summary — loss: 0.6471, acc: 0.6438
+[2K[2K → Validation — loss: 0.6284, acc: 0.6438
+ → Training   — loss: 0.6471, acc: 0.6438
+ → Epoch 11 summary — loss: 0.6417, acc: 0.6438
+[2K[2K → Validation — loss: 0.5923, acc: 0.7092
+ → Training   — loss: 0.6417, acc: 0.6438
+ → Epoch 12 summary — loss: 0.6099, acc: 0.6822
+[2K[2K → Validation — loss: 0.7579, acc: 0.5000
+ → Training   — loss: 0.6099, acc: 0.6822
+ → Epoch 13 summary — loss: 0.6077, acc: 0.6855
+[2K[2K → Validation — loss: 0.6361, acc: 0.6503
+ → Training   — loss: 0.6077, acc: 0.6855
+ → Epoch 14 summary — loss: 0.5767, acc: 0.7181
+[2K[2K → Validation — loss: 0.5566, acc: 0.7190
+ → Training   — loss: 0.5767, acc: 0.7181
+ → Epoch 15 summary — loss: 0.5439, acc: 0.7443
+[2K[2K → Validation — loss: 0.5151, acc: 0.7484
+ → Training   — loss: 0.5439, acc: 0.7443
+ → Epoch 16 summary — loss: 0.5732, acc: 0.7239
+[2K[2K → Validation — loss: 0.6239, acc: 0.6863
+ → Training   — loss: 0.5732, acc: 0.7239
+ → Epoch 17 summary — loss: 0.5787, acc: 0.7141
+[2K[2K → Validation — loss: 0.5299, acc: 0.7353
+ → Training   — loss: 0.5787, acc: 0.7141
+ → Epoch 18 summary — loss: 0.5534, acc: 0.7418
+[2K[2K → Validation — loss: 0.5158, acc: 0.7516
+ → Training   — loss: 0.5534, acc: 0.7418
+ → Epoch 19 summary — loss: 0.5286, acc: 0.7467
+[2K[2K → Validation — loss: 0.4959, acc: 0.7745
+ → Training   — loss: 0.5286, acc: 0.7467
+ → Epoch 20 summary — loss: 0.5263, acc: 0.7672
+[2K[2K → Validation — loss: 0.4961, acc: 0.7680
+ → Training   — loss: 0.5263, acc: 0.7672
+ → Epoch 21 summary — loss: 0.4943, acc: 0.7761
+[2K[2K → Validation — loss: 0.4914, acc: 0.7484
+ → Training   — loss: 0.4943, acc: 0.7761
+ → Epoch 22 summary — loss: 0.5094, acc: 0.7737
+[2K[2K → Validation — loss: 0.4807, acc: 0.7549
+ → Training   — loss: 0.5094, acc: 0.7737
+ → Epoch 23 summary — loss: 0.5168, acc: 0.7802
+[2K[2K → Validation — loss: 0.4745, acc: 0.7745
+ → Training   — loss: 0.5168, acc: 0.7802
+ → Epoch 24 summary — loss: 0.5080, acc: 0.7696
+[2K[2K → Validation — loss: 0.4708, acc: 0.7876
+ → Training   — loss: 0.5080, acc: 0.7696
+ → Epoch 25 summary — loss: 0.4838, acc: 0.7859
+[2K[2K → Validation — loss: 0.4559, acc: 0.7908
+ → Training   — loss: 0.4838, acc: 0.7859
+ → Epoch 26 summary — loss: 0.4978, acc: 0.7802
+[2K[2K → Validation — loss: 0.4702, acc: 0.7908
+ → Training   — loss: 0.4978, acc: 0.7802
+ → Epoch 27 summary — loss: 0.4999, acc: 0.7794
+[2K[2K → Validation — loss: 0.4432, acc: 0.8235
+ → Training   — loss: 0.4999, acc: 0.7794
+ → Epoch 28 summary — loss: 0.4827, acc: 0.7843
+[2K[2K → Validation — loss: 0.4323, acc: 0.8301
+ → Training   — loss: 0.4827, acc: 0.7843
+ → Epoch 29 summary — loss: 0.4881, acc: 0.8015
+[2K[2K → Validation — loss: 0.4751, acc: 0.7680
+ → Training   — loss: 0.4881, acc: 0.8015
+ → Epoch 30 summary — loss: 0.4713, acc: 0.7876
+[2K[2K → Validation — loss: 0.4672, acc: 0.7974
+ → Training   — loss: 0.4713, acc: 0.7876
+ → Epoch 31 summary — loss: 0.4677, acc: 0.8080
+[2K[2K → Validation — loss: 0.4373, acc: 0.8105
+ → Training   — loss: 0.4677, acc: 0.8080
+ → Epoch 32 summary — loss: 0.4241, acc: 0.8219
+[2K[2K → Validation — loss: 0.4154, acc: 0.8431
+ → Training   — loss: 0.4241, acc: 0.8219
+ → Epoch 33 summary — loss: 0.4763, acc: 0.7990
+[2K[2K → Validation — loss: 0.4957, acc: 0.7941
+ → Training   — loss: 0.4763, acc: 0.7990
+ → Epoch 34 summary — loss: 0.4662, acc: 0.8039
+[2K[2K → Validation — loss: 0.4499, acc: 0.8170
+ → Training   — loss: 0.4662, acc: 0.8039
+ → Epoch 35 summary — loss: 0.4392, acc: 0.8080
+[2K[2K → Validation — loss: 0.4318, acc: 0.8203
+ → Training   — loss: 0.4392, acc: 0.8080
+ → Epoch 36 summary — loss: 0.4165, acc: 0.8391
+[2K[2K → Validation — loss: 0.4539, acc: 0.8105
+ → Training   — loss: 0.4165, acc: 0.8391
+ → Epoch 37 summary — loss: 0.4063, acc: 0.8399
+[2K[2K → Validation — loss: 0.4237, acc: 0.8235
+ → Training   — loss: 0.4063, acc: 0.8399
+ → Epoch 38 summary — loss: 0.4171, acc: 0.8366
+[2K[2K → Validation — loss: 0.3976, acc: 0.8497
+ → Training   — loss: 0.4171, acc: 0.8366
+ → Epoch 39 summary — loss: 0.4343, acc: 0.8186
+[2K[2K → Validation — loss: 0.4323, acc: 0.8301
+ → Training   — loss: 0.4343, acc: 0.8186
+ → Epoch 40 summary — loss: 0.4159, acc: 0.8309
+[2K[2K → Validation — loss: 0.4048, acc: 0.8399
+ → Training   — loss: 0.4159, acc: 0.8309
+ → Epoch 41 summary — loss: 0.3794, acc: 0.8554
+[2K[2K → Validation — loss: 0.3967, acc: 0.8301
+ → Training   — loss: 0.3794, acc: 0.8554
+ → Epoch 42 summary — loss: 0.4111, acc: 0.8399
+[2K[2K → Validation — loss: 0.3974, acc: 0.8366
+ → Training   — loss: 0.4111, acc: 0.8399
+ → Epoch 43 summary — loss: 0.3293, acc: 0.8750
+[2K[2K → Validation — loss: 0.4113, acc: 0.8399
+ → Training   — loss: 0.3293, acc: 0.8750
+ → Epoch 44 summary — loss: 0.3711, acc: 0.8701
+[2K[2K → Validation — loss: 0.4283, acc: 0.8137
+ → Training   — loss: 0.3711, acc: 0.8701
+ → Epoch 45 summary — loss: 0.3711, acc: 0.8611
+[2K[2K → Validation — loss: 0.3940, acc: 0.8301
+ → Training   — loss: 0.3711, acc: 0.8611
+ → Epoch 46 summary — loss: 0.3328, acc: 0.8783
+[2K[2K → Validation — loss: 0.3596, acc: 0.8464
+ → Training   — loss: 0.3328, acc: 0.8783
+ → Epoch 47 summary — loss: 0.3611, acc: 0.8554
+[2K[2K → Validation — loss: 0.4006, acc: 0.8235
+ → Training   — loss: 0.3611, acc: 0.8554
+ → Epoch 48 summary — loss: 0.3486, acc: 0.8627
+[2K[2K → Validation — loss: 0.3512, acc: 0.8627
+ → Training   — loss: 0.3486, acc: 0.8627
+ → Epoch 49 summary — loss: 0.3199, acc: 0.8832
+[2K[2K → Validation — loss: 0.3752, acc: 0.8464
+ → Training   — loss: 0.3199, acc: 0.8832
+ → Epoch 50 summary — loss: 0.3046, acc: 0.8856
+[2K[2K → Validation — loss: 0.3566, acc: 0.8529
+ → Training   — loss: 0.3046, acc: 0.8856
+ → Epoch 51 summary — loss: 0.2945, acc: 0.8930
+[2K[2K → Validation — loss: 0.3715, acc: 0.8366
+ → Training   — loss: 0.2945, acc: 0.8930
+ → Epoch 52 summary — loss: 0.3381, acc: 0.8652
+[2K[2K → Validation — loss: 0.5726, acc: 0.7288
+ → Training   — loss: 0.3381, acc: 0.8652
+ → Epoch 53 summary — loss: 0.3188, acc: 0.8873
+[2K[2K → Validation — loss: 0.3229, acc: 0.8824
+ → Training   — loss: 0.3188, acc: 0.8873
+ → Epoch 54 summary — loss: 0.2795, acc: 0.8962
+[2K[2K → Validation — loss: 0.3445, acc: 0.8595
+ → Training   — loss: 0.2795, acc: 0.8962
+ → Epoch 55 summary — loss: 0.2779, acc: 0.9052
+[2K[2K → Validation — loss: 0.3342, acc: 0.8693
+ → Training   — loss: 0.2779, acc: 0.9052
+ → Epoch 56 summary — loss: 0.2756, acc: 0.9011
+[2K[2K → Validation — loss: 0.4265, acc: 0.8137
+ → Training   — loss: 0.2756, acc: 0.9011
+ → Epoch 57 summary — loss: 0.3059, acc: 0.8889
+[2K[2K → Validation — loss: 0.4326, acc: 0.7974
+ → Training   — loss: 0.3059, acc: 0.8889
+ → Epoch 58 summary — loss: 0.2779, acc: 0.9028
+[2K[2K → Validation — loss: 0.2903, acc: 0.8856
+ → Training   — loss: 0.2779, acc: 0.9028
+ → Epoch 59 summary — loss: 0.2293, acc: 0.9142
+[2K[2K → Validation — loss: 0.3287, acc: 0.8660
+ → Training   — loss: 0.2293, acc: 0.9142
+ → Epoch 60 summary — loss: 0.2364, acc: 0.9085
+[2K[2K → Validation — loss: 0.3329, acc: 0.8725
+ → Training   — loss: 0.2364, acc: 0.9085
+ → Epoch 61 summary — loss: 0.2417, acc: 0.9036
+[2K[2K → Validation — loss: 0.3469, acc: 0.8497
+ → Training   — loss: 0.2417, acc: 0.9036
+ → Epoch 62 summary — loss: 0.2065, acc: 0.9232
+[2K[2K → Validation — loss: 0.3231, acc: 0.8791
+ → Training   — loss: 0.2065, acc: 0.9232
+ → Epoch 63 summary — loss: 0.2124, acc: 0.9232
+[2K[2K → Validation — loss: 0.3679, acc: 0.8595
+ → Training   — loss: 0.2124, acc: 0.9232
+ → Epoch 64 summary — loss: 0.2112, acc: 0.9281
+[2K[2K → Validation — loss: 0.3317, acc: 0.8660
+ → Training   — loss: 0.2112, acc: 0.9281
+ → Epoch 65 summary — loss: 0.1629, acc: 0.9436
+[2K[2K → Validation — loss: 0.3371, acc: 0.8627
+ → Training   — loss: 0.1629, acc: 0.9436
+ → Epoch 66 summary — loss: 0.1491, acc: 0.9469
+[2K[2K → Validation — loss: 0.2933, acc: 0.8954
+ → Training   — loss: 0.1491, acc: 0.9469
+ → Epoch 67 summary — loss: 0.1696, acc: 0.9330
+[2K[2K → Validation — loss: 0.2956, acc: 0.9020
+ → Training   — loss: 0.1696, acc: 0.9330
+ → Epoch 68 summary — loss: 0.1881, acc: 0.9248
+[2K[2K → Validation — loss: 0.2798, acc: 0.8725
+ → Training   — loss: 0.1881, acc: 0.9248
+ → Epoch 69 summary — loss: 0.1416, acc: 0.9493
+[2K[2K → Validation — loss: 0.2642, acc: 0.8922
+ → Training   — loss: 0.1416, acc: 0.9493
+ → Epoch 70 summary — loss: 0.1084, acc: 0.9649
+[2K[2K → Validation — loss: 0.3187, acc: 0.8856
+ → Training   — loss: 0.1084, acc: 0.9649
+ → Epoch 71 summary — loss: 0.1094, acc: 0.9575
+[2K[2K → Validation — loss: 0.2407, acc: 0.9020
+ → Training   — loss: 0.1094, acc: 0.9575
+ → Epoch 72 summary — loss: 0.1170, acc: 0.9583
+[2K[2K → Validation — loss: 0.3166, acc: 0.8889
+ → Training   — loss: 0.1170, acc: 0.9583
+ → Epoch 73 summary — loss: 0.1123, acc: 0.9583
+[2K[2K → Validation — loss: 0.4258, acc: 0.7974
+ → Training   — loss: 0.1123, acc: 0.9583
+ → Epoch 74 summary — loss: 0.1346, acc: 0.9469
+[2K[2K → Validation — loss: 0.3215, acc: 0.8497
+ → Training   — loss: 0.1346, acc: 0.9469
+ → Epoch 75 summary — loss: 0.1407, acc: 0.9420
+[2K[2K → Validation — loss: 0.4631, acc: 0.8431
+ → Training   — loss: 0.1407, acc: 0.9420
+ → Epoch 76 summary — loss: 0.1295, acc: 0.9559
+[2K[2K → Validation — loss: 0.3476, acc: 0.8889
+ → Training   — loss: 0.1295, acc: 0.9559
+ → Epoch 77 summary — loss: 0.1201, acc: 0.9575
+[2K[2K → Validation — loss: 0.3564, acc: 0.8758
+ → Training   — loss: 0.1201, acc: 0.9575
+ → Epoch 78 summary — loss: 0.0891, acc: 0.9706
+[2K[2K → Validation — loss: 0.2879, acc: 0.9020
+ → Training   — loss: 0.0891, acc: 0.9706
+ → Epoch 79 summary — loss: 0.0676, acc: 0.9812
+[2K[2K → Validation — loss: 0.2878, acc: 0.9118
+ → Training   — loss: 0.0676, acc: 0.9812
+ → Epoch 80 summary — loss: 0.0912, acc: 0.9673
+[2K[2K → Validation — loss: 0.2936, acc: 0.9118
+ → Training   — loss: 0.0912, acc: 0.9673
+ → Epoch 81 summary — loss: 0.0773, acc: 0.9730
+[2K[2K → Validation — loss: 0.2774, acc: 0.9085
+ → Training   — loss: 0.0773, acc: 0.9730
+ → Epoch 82 summary — loss: 0.0708, acc: 0.9779
+[2K[2K → Validation — loss: 0.2470, acc: 0.9118
+ → Training   — loss: 0.0708, acc: 0.9779
+ → Epoch 83 summary — loss: 0.0859, acc: 0.9722
+[2K[2K → Validation — loss: 0.2937, acc: 0.9020
+ → Training   — loss: 0.0859, acc: 0.9722
+ → Epoch 84 summary — loss: 0.0746, acc: 0.9698
+[2K[2K → Validation — loss: 0.2867, acc: 0.8954
+ → Training   — loss: 0.0746, acc: 0.9698
+ → Epoch 85 summary — loss: 0.0763, acc: 0.9722
+[2K[2K → Validation — loss: 0.3142, acc: 0.9020
+ → Training   — loss: 0.0763, acc: 0.9722
+ → Epoch 86 summary — loss: 0.0581, acc: 0.9796
+[2K[2K → Validation — loss: 0.3286, acc: 0.9052
+ → Training   — loss: 0.0581, acc: 0.9796
+ → Epoch 87 summary — loss: 0.0447, acc: 0.9910
+[2K[2K → Validation — loss: 0.3513, acc: 0.9052
+ → Training   — loss: 0.0447, acc: 0.9910
+ → Epoch 88 summary — loss: 0.0527, acc: 0.9837
+[2K[2K → Validation — loss: 0.3291, acc: 0.9150
+ → Training   — loss: 0.0527, acc: 0.9837
+ → Epoch 89 summary — loss: 0.0627, acc: 0.9771
+[2K[2K → Validation — loss: 0.2978, acc: 0.9150
+ → Training   — loss: 0.0627, acc: 0.9771
+ → Epoch 90 summary — loss: 0.0503, acc: 0.9812
+[2K[2K → Validation — loss: 0.2788, acc: 0.9183
+ → Training   — loss: 0.0503, acc: 0.9812
+ → Epoch 91 summary — loss: 0.0533, acc: 0.9820
+[2K[2K → Validation — loss: 0.2833, acc: 0.9085
+ → Training   — loss: 0.0533, acc: 0.9820
+ → Epoch 92 summary — loss: 0.0575, acc: 0.9804
+[2K[2K → Validation — loss: 0.2965, acc: 0.9216
+ → Training   — loss: 0.0575, acc: 0.9804
+ → Epoch 93 summary — loss: 0.0546, acc: 0.9820
+[2K[2K → Validation — loss: 0.2982, acc: 0.9118
+ → Training   — loss: 0.0546, acc: 0.9820
+ → Epoch 94 summary — loss: 0.0508, acc: 0.9812
+[2K[2K → Validation — loss: 0.3213, acc: 0.9118
+ → Training   — loss: 0.0508, acc: 0.9812
+ → Epoch 95 summary — loss: 0.0410, acc: 0.9918
+[2K[2K → Validation — loss: 0.3174, acc: 0.9052
+ → Training   — loss: 0.0410, acc: 0.9918
+ → Epoch 96 summary — loss: 0.0397, acc: 0.9902
+[2K[2K → Validation — loss: 0.3008, acc: 0.9118
+ → Training   — loss: 0.0397, acc: 0.9902
+ → Epoch 97 summary — loss: 0.0432, acc: 0.9861
+[2K[2K → Validation — loss: 0.3081, acc: 0.9052
+ → Training   — loss: 0.0432, acc: 0.9861
+ → Epoch 98 summary — loss: 0.0546, acc: 0.9788
+[2K[2K → Validation — loss: 0.3067, acc: 0.9150
+ → Training   — loss: 0.0546, acc: 0.9788
+ → Epoch 99 summary — loss: 0.0522, acc: 0.9804
+[2K[2K → Validation — loss: 0.3170, acc: 0.9183
+ → Training   — loss: 0.0522, acc: 0.9804
+ → Epoch 100 summary — loss: 0.0509, acc: 0.9837
+[2K[2K → Validation — loss: 0.3213, acc: 0.9052
+ → Training   — loss: 0.0509, acc: 0.9837
+Training complete. Model saved as 'korfiatis_panc_net.pth'.

@@ -83,7 +83,6 @@ def resize_or_pad(volume, target_shape, is_label=False):
     return out
 
 # === Main preprocessing function ===
-
 def preprocess(
     ct_root: str,
     seg_root: str,
@@ -102,8 +101,8 @@ def preprocess(
         output_folder/{binary_stacked,voxels_stacked}/dx_new/Case__*.npy
     """
     # set up single-output dirs
-    bin_dir = os.path.join(output_folder, "binary_stacked", "dx_new")
-    vox_dir = os.path.join(output_folder, "voxels_stacked", "dx_new")
+    bin_dir = os.path.join(output_folder, "binary_stacked", "pre_dx_new")
+    vox_dir = os.path.join(output_folder, "voxels_stacked", "pre_dx_new")
     os.makedirs(bin_dir, exist_ok=True)
     os.makedirs(vox_dir, exist_ok=True)
 
@@ -209,8 +208,8 @@ def preprocess(
 
 
 if __name__ == "__main__":
-    CT_ROOT   = "/home/jupyter/dataset/pdac_datasets/deid_datasets/ai_pipeline_results/dcm2nifti/at_diagnosis_scans"
-    SEG_ROOT  = "/home/benedikt/Bens_IRP/ct_segmentation/new_dx_segmentations"
+    CT_ROOT   = "/home/jupyter/dataset/pdac_datasets/deid_datasets/ai_pipeline_results/dcm2nifti/pre_diagnosis_scans"
+    SEG_ROOT  = "/home/benedikt/Bens_IRP/ct_segmentation/new_pre_dx_segmentations"
     OUTPUT    = "/home/benedikt/Bens_IRP/preprocess"
     SPACING   = (0.8, 0.8, 2.0)
     SHAPE     = (192, 128, 64)
