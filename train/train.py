@@ -14,7 +14,6 @@ import os
 from pathlib import Path
 from torch.utils.data import ConcatDataset, Subset
 from sklearn.model_selection import train_test_split
-import sys
 
 # Model definition (unchanged)
 class SEBlock(nn.Module):
@@ -105,20 +104,65 @@ class KorfiatisPancreasNet(nn.Module):
 #     tio.RandomNoise(mean=0, std=0.01),
 # ])
 
+# transform = tio.Compose([
+#     tio.RandomFlip(axes=('LR',),                p=0.5),
+#     tio.RandomAffine(
+#       scales=(0.9, 1.1), degrees=10, 
+#       translation=5,                            p=0.3
+#     ),
+#     tio.RandomNoise(mean=0, std=0.01,            p=0.3),
+# ])
+
 transform = tio.Compose([
-    tio.RandomFlip(axes=('LR',),                p=0.5),
+    # flip left/right half the time
+    tio.RandomFlip(axes=('LR',), p=0.5),
+
+    # stronger affine: a bit more scale, rotation & translation
     tio.RandomAffine(
-      scales=(0.9, 1.1), degrees=10, 
-      translation=5,                            p=0.3
+        scales=(0.85, 1.15),      # ±15% zoom
+        degrees=15,               # ±15° rotation
+        translation=10,           # ±10 voxels shift
+        p=0.5                     # 50% of samples
     ),
-    tio.RandomNoise(mean=0, std=0.01,            p=0.3),
+
+    # elastic deformation to mimic non-rigid anatomical variation
+    tio.RandomElasticDeformation(
+        num_control_points=7,     # grid of deformations
+        max_displacement=7,       # up to 7 voxels
+        p=0.3                     # 30% of samples
+    ),
+
+    # boost noise level & frequency
+    tio.RandomNoise(
+        mean=0,
+        std=0.03,                 # std = 3% of intensity range
+        p=0.5                     # half the time
+    ),
+
+    # smooth low-frequency intensity biases
+    tio.RandomBiasField(
+        coefficients=0.5,         # strength of the field
+        p=0.3
+    ),
+
+    # random contrast / gamma shifts
+    tio.RandomGamma(
+        log_gamma=(-0.3, 0.3),    # ±30% gamma
+        p=0.3
+    ),
 ])
+
 
 # Updated Dataset for combined files
 class PancreasDataset(Dataset):
-    def __init__(self, preproc_dir, transform=transform):
+    def __init__(self, preproc_dirs, transform=transform):
         self.transform = transform
-        self.paths = sorted(Path(preproc_dir).glob("*.npy"))  # Load combined files
+        # allow a single string or a list of strings
+        if isinstance(preproc_dirs, str):
+            preproc_dirs = [preproc_dirs]
+        self.paths = []
+        for d in preproc_dirs:
+            self.paths += sorted(Path(d).glob("*.npy"))
 
     def __len__(self):
         return len(self.paths)
@@ -156,20 +200,23 @@ scheduler = optim.lr_scheduler.ReduceLROnPlateau(
 )
 
 
-# 1) Point at your two root directories
-case_dir    = "/home/benedikt/Bens_IRP/preprocess/voxels_stacked/dx_new"
-control_dir = "/home/benedikt/Bens_IRP/preprocess/voxels_stacked/controls"
+# # 1) Point at your two root directories
+# case_dir    = "/home/benedikt/Bens_IRP/preprocess/binary_stacked/dx_new"
+# control_dir = "/home/benedikt/Bens_IRP/preprocess/binary_stacked/controls"
+# 1) point at your three root directories
 
-# 2) Make two PancreasDataset instances
-case_ds    = PancreasDataset(preproc_dir=case_dir,    transform=None)
-control_ds = PancreasDataset(preproc_dir=control_dir, transform=None)
+control_dir  = "/home/benedikt/Bens_IRP/preprocess/binary_stacked/controls"
+all_case_dirs = [
+    "/home/benedikt/Bens_IRP/preprocess/binary_stacked/dx_new",
+    "/home/benedikt/Bens_IRP/preprocess/binary_stacked/more_dx_new",
+]
+case_ds = PancreasDataset(preproc_dirs=all_case_dirs, transform=None)
+control_ds = PancreasDataset(preproc_dirs=control_dir, transform=None)
 
-# 3) Concat them into one “train_ds”
 train_ds = ConcatDataset([case_ds, control_ds])
-
-#    -- for compatibility with your old code, we’ll stitch
-#       together the .paths lists so you can still do .paths
 train_ds.paths = case_ds.paths + control_ds.paths
+
+
 
 # 4) Count how many of each
 num_cases    = len(case_ds)
@@ -205,12 +252,11 @@ print(x.min(), x.max())  # Check it’s normalized ~[0,1]
 scaler = torch.amp.GradScaler('cuda')
 torch.backends.cudnn.benchmark = True
 
-n_epochs = 100
+n_epochs = 250
 train_losses = []
 val_losses = []
 train_accuracies = []
 val_accuracies = []
-# Only show bars when we’re on a real terminal
 use_tqdm = sys.stdout.isatty()
 
 for epoch in range(1, n_epochs + 1):
@@ -226,7 +272,6 @@ for epoch in range(1, n_epochs + 1):
         disable=not use_tqdm,
         miniters=10,  # redraw only every 10 batches
         )
-
     for batch_idx, (x, y) in enumerate(pbar):
         try:
             x = x.to(device, non_blocking=True)
@@ -315,4 +360,3 @@ for epoch in range(1, n_epochs + 1):
     scheduler.step(test_loss)
 
 torch.save(model.state_dict(), "korfiatis_panc_net.pth")
-print("Training complete. Model saved as 'korfiatis_panc_net.pth'.")
