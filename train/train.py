@@ -14,6 +14,7 @@ import os
 from pathlib import Path
 from torch.utils.data import ConcatDataset, Subset
 from sklearn.model_selection import train_test_split
+import sys
 
 # Model definition (unchanged)
 class SEBlock(nn.Module):
@@ -359,4 +360,4 @@ for epoch in range(1, n_epochs + 1):
     print(f" → Training   — loss: {epoch_loss:.4f}, acc: {epoch_acc:.4f}")
     scheduler.step(test_loss)
 
-torch.save(model.state_dict(), "korfiatis_panc_net.pth")
+torch.save(model.state_dict(), "korfiatis_panc_net_no_contrast_doubles.pth")
