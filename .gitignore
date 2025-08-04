@@ -15,3 +15,10 @@ train/pre_diagnostic_cohort/training_images
 train/training_images
 train/saved_models
 *.pth
+*.png
+*.npy
+*.jpg
+*.jpeg
+*.nii.gz
+*.nii
+*.png
