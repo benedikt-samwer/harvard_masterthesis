@@ -105,84 +105,239 @@ class KorfiatisPancreasNet(nn.Module):
 #     tio.RandomNoise(mean=0, std=0.01),
 # ])
 
-# transform = tio.Compose([
-#     tio.RandomFlip(axes=('LR',),                p=0.5),
-#     tio.RandomAffine(
-#       scales=(0.9, 1.1), degrees=10, 
-#       translation=5,                            p=0.3
-#     ),
-#     tio.RandomNoise(mean=0, std=0.01,            p=0.3),
-# ])
-
 transform = tio.Compose([
-    # flip left/right half the time
-    tio.RandomFlip(axes=('LR',), p=0.5),
-
-    # stronger affine: a bit more scale, rotation & translation
+    tio.RandomFlip(axes=('LR',),                p=0.5),
     tio.RandomAffine(
-        scales=(0.85, 1.15),      # ±15% zoom
-        degrees=15,               # ±15° rotation
-        translation=10,           # ±10 voxels shift
-        p=0.5                     # 50% of samples
+      scales=(0.9, 1.1), degrees=10, 
+      translation=5,                            p=0.3
     ),
-
-    # elastic deformation to mimic non-rigid anatomical variation
-    tio.RandomElasticDeformation(
-        num_control_points=7,     # grid of deformations
-        max_displacement=7,       # up to 7 voxels
-        p=0.3                     # 30% of samples
-    ),
-
-    # boost noise level & frequency
-    tio.RandomNoise(
-        mean=0,
-        std=0.03,                 # std = 3% of intensity range
-        p=0.5                     # half the time
-    ),
-
-    # smooth low-frequency intensity biases
-    tio.RandomBiasField(
-        coefficients=0.5,         # strength of the field
-        p=0.3
-    ),
-
-    # random contrast / gamma shifts
-    tio.RandomGamma(
-        log_gamma=(-0.3, 0.3),    # ±30% gamma
-        p=0.3
-    ),
+    tio.RandomNoise(mean=0, std=0.01,            p=0.3),
 ])
+
+# transform = tio.Compose([
+#     # flip left/right half the time
+#     tio.RandomFlip(axes=('LR',), p=0.5),
+
+#     # stronger affine: a bit more scale, rotation & translation
+#     tio.RandomAffine(
+#         scales=(0.85, 1.15),      # ±15% zoom
+#         degrees=15,               # ±15° rotation
+#         translation=10,           # ±10 voxels shift
+#         p=0.5                     # 50% of samples
+#     ),
+
+#     # elastic deformation to mimic non-rigid anatomical variation
+#     tio.RandomElasticDeformation(
+#         num_control_points=7,     # grid of deformations
+#         max_displacement=7,       # up to 7 voxels
+#         p=0.3                     # 30% of samples
+#     ),
+
+#     # boost noise level & frequency
+#     tio.RandomNoise(
+#         mean=0,
+#         std=0.03,                 # std = 3% of intensity range
+#         p=0.5                     # half the time
+#     ),
+
+#     # smooth low-frequency intensity biases
+#     tio.RandomBiasField(
+#         coefficients=0.5,         # strength of the field
+#         p=0.3
+#     ),
+
+#     # random contrast / gamma shifts
+#     tio.RandomGamma(
+#         log_gamma=(-0.3, 0.3),    # ±30% gamma
+#         p=0.3
+#     ),
+# ])
 
 
 # Updated Dataset for combined files
+# class PancreasDataset(Dataset):
+#     def __init__(self, preproc_dirs, transform=transform):
+#         self.transform = transform
+#         # allow a single string or a list of strings
+#         if isinstance(preproc_dirs, str):
+#             preproc_dirs = [preproc_dirs]
+#         self.paths = []
+#         for d in preproc_dirs:
+#             self.paths += sorted(Path(d).glob("*.npy"))
+
+#     def __len__(self):
+#         return len(self.paths)
+
+#     def __getitem__(self, idx):
+#         path = self.paths[idx]
+#         x = np.load(str(path))  # Shape [2, D, H, W]
+
+#         tag = path.name.split("__")[0]
+#         y = 1 if tag == "Case" else 0
+
+#         x_tensor = torch.from_numpy(x).float()
+#         x_tensor = x_tensor.clamp(0, 1)  # Ensure values are in [0, 1]
+#         if self.transform:
+#             subject = tio.Subject(ct_mask=tio.ScalarImage(tensor=x_tensor))
+#             transformed = self.transform(subject)
+#             x_tensor = transformed.ct_mask.data
+
+#         return x_tensor, torch.tensor(y, dtype=torch.float32)
+    
+
 class PancreasDataset(Dataset):
-    def __init__(self, preproc_dirs, transform=transform):
+    def __init__(self, preproc_dirs_or_paths, transform=None):
         self.transform = transform
-        # allow a single string or a list of strings
-        if isinstance(preproc_dirs, str):
-            preproc_dirs = [preproc_dirs]
         self.paths = []
-        for d in preproc_dirs:
-            self.paths += sorted(Path(d).glob("*.npy"))
+
+        if isinstance(preproc_dirs_or_paths, (str, Path)):
+            preproc_dirs_or_paths = [preproc_dirs_or_paths]
+
+        for item in preproc_dirs_or_paths:
+            item = Path(item)
+            if item.is_dir():
+                self.paths += sorted(item.glob("*.npy"))
+            elif item.is_file() and item.suffix == ".npy":
+                self.paths.append(item)
 
     def __len__(self):
         return len(self.paths)
 
     def __getitem__(self, idx):
         path = self.paths[idx]
-        x = np.load(str(path))  # Shape [2, D, H, W]
+        x = np.load(str(path))  # [2, D, H, W]
 
-        tag = path.name.split("__")[0]
-        y = 1 if tag == "Case" else 0
+        # Label detection
+        fname = path.name
+        if fname.startswith("Case__") or fname.startswith("case___"):
+            y = 1
+        else:
+            y = 0
 
         x_tensor = torch.from_numpy(x).float()
-        x_tensor = x_tensor.clamp(0, 1)  # Ensure values are in [0, 1]
+        x_tensor = x_tensor.clamp(0, 1)
         if self.transform:
             subject = tio.Subject(ct_mask=tio.ScalarImage(tensor=x_tensor))
             transformed = self.transform(subject)
             x_tensor = transformed.ct_mask.data
 
         return x_tensor, torch.tensor(y, dtype=torch.float32)
+
+
+import re
+from pathlib import Path
+
+import re
+from pathlib import Path
+
+# def filter_case_paths(case_dirs, allowed_txts):
+#     """
+#     case_dirs: list of dx/dx_new directories
+#     allowed_txts: list of txt files containing allowed patient IDs
+#     """
+#     # load allowed IDs
+#     allowed_ids = set()
+#     for txt in allowed_txts:
+#         with open(txt) as f:
+#             for line in f:
+#                 allowed_ids.add(line.strip())
+
+#     all_case_files = []
+#     filtered_paths = []
+
+#     for d in case_dirs:
+#         all_case_files.extend(Path(d).glob("*.npy"))
+#         for f in Path(d).glob("*.npy"):
+#             name = f.name
+
+#             if name.startswith("Case__"):  # dx_new
+#                 pid = name.split("__", 1)[-1].split("_")[0]
+
+#             elif name.startswith("case___"):  # dx
+#                 stem = f.stem  # "case___t48XD1q57NWkY5m_01436"
+#                 pid = stem.replace("case___", "", 1)
+#                 pid = re.sub(r'_\d{5}$', '', pid)  # remove last _xxxxx
+
+#             else:
+#                 continue
+
+#             if pid in allowed_ids:
+#                 filtered_paths.append(f)
+
+#     print(f"📊 Initial case files: {len(all_case_files)}")
+#     print(f"✅ Filtered {len(filtered_paths)} case files from {len(allowed_ids)} allowed patients")
+
+#     return filtered_paths
+
+import re
+from pathlib import Path
+
+def filter_case_paths(case_dirs, allowed_txts):
+    """
+    Filters the .npy case files in `case_dirs` down to only those
+    whose patient‐IDs appear in the union of the txts in `allowed_txts`.
+    Prints a full summary of files vs. patients so you can see exactly
+    how everything adds up.
+    """
+    # 1) Load allowed patient IDs
+    allowed_ids = set()
+    for txt in allowed_txts:
+        with open(txt) as f:
+            for line in f:
+                allowed_ids.add(line.strip())
+    
+    # 2) Gather every case file, extract its patient ID
+    all_files = []
+    file2pid = {}
+    for d in case_dirs:
+        for f in Path(d).glob("*.npy"):
+            all_files.append(f)
+            name = f.name
+            if name.startswith("Case__"):
+                pid = name.split("__",1)[1].split("_",1)[0]
+            elif name.startswith("case__"):
+                stem = f.stem.replace("case__","",1)
+                pid = re.sub(r'_\d{5}$', "", stem)
+            else:
+                continue
+            file2pid[f] = pid
+
+    # 3) Compute initial stats
+    total_files         = len(all_files)
+    initial_unique_pids = set(file2pid.values())
+    num_initial_patients = len(initial_unique_pids)
+
+    # 4) Which allowed IDs have no files at all?
+    missing_allowed = allowed_ids - initial_unique_pids
+
+    # 5) Filter
+    filtered = [f for f,p in file2pid.items() if p in allowed_ids]
+    filtered_files       = len(filtered)
+    filtered_unique_pids = len({file2pid[f] for f in filtered})
+
+    # 6) Print everything
+    print(f"📊 Initial case files:            {total_files}")
+    print(f"📊 Initial unique patients:       {num_initial_patients}")
+    print(f"📊 Allowed patients (from txts):  {len(allowed_ids)}")
+    print(f"⚠️  Allowed w/o any files:        {len(missing_allowed)}")
+    if missing_allowed:
+        print("   (examples:", list(missing_allowed)[:5], "…)")
+    print(f"✅ Filtered case files:           {filtered_files}")
+    print(f"✅ Filtered unique patients:      {filtered_unique_pids}")
+    
+    return filtered
+
+from pathlib import Path
+
+def load_control_paths_from_txt(txt_file):
+    """Load full control file paths from a txt file."""
+    with open(txt_file) as f:
+        paths = [Path(line.strip()) for line in f if line.strip()]
+    # keep only existing files
+    paths = [p for p in paths if p.exists()]
+    print(f"✅ Loaded {len(paths)} control files from {txt_file}")
+    return paths
+
 
 # Training setup
 device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
@@ -201,18 +356,37 @@ scheduler = optim.lr_scheduler.ReduceLROnPlateau(
 )
 
 
-# # 1) Point at your two root directories
-# case_dir    = "/home/benedikt/Bens_IRP/preprocess/binary_stacked/dx_new"
-# control_dir = "/home/benedikt/Bens_IRP/preprocess/binary_stacked/controls"
-# 1) point at your three root directories
 
-control_dir  = "/home/benedikt/Bens_IRP/preprocess/binary_stacked/controls"
+
+# control_dir  = "/home/benedikt/Bens_IRP/preprocess/binary_stacked/controls_new"
+
+# allowed_txts = [
+#     "/home/benedikt/Bens_IRP/txt_files/txt_tests/train_ids.txt"#,
+#    # "/home/benedikt/Bens_IRP/txt_files/dx_without_predx.txt"
+# ]
+# filtered_case_paths = filter_case_paths(all_case_dirs, allowed_txts)
+
+# case_ds = PancreasDataset(filtered_case_paths, transform=None)  # assuming your Dataset supports explicit paths
+
+# control_ds = PancreasDataset(control_dir, transform=None)
+
+# train_ds = ConcatDataset([case_ds, control_ds])
+# train_ds.paths = case_ds.paths + control_ds.paths
+
 all_case_dirs = [
     "/home/benedikt/Bens_IRP/preprocess/binary_stacked/dx_new",
     "/home/benedikt/Bens_IRP/preprocess/binary_stacked/dx",
 ]
-case_ds = PancreasDataset(preproc_dirs=all_case_dirs, transform=None)
-control_ds = PancreasDataset(preproc_dirs=control_dir, transform=None)
+
+
+control_txt = "/home/benedikt/Bens_IRP/txt_files/txt_tests/train_control.txt"
+allowed_case_txts = ["/home/benedikt/Bens_IRP/txt_files/txt_tests/train_ids.txt"]
+
+filtered_case_paths = filter_case_paths(all_case_dirs, allowed_case_txts)
+filtered_control_paths = load_control_paths_from_txt(control_txt)
+
+case_ds    = PancreasDataset(filtered_case_paths, transform=None)
+control_ds = PancreasDataset(filtered_control_paths, transform=None)
 
 train_ds = ConcatDataset([case_ds, control_ds])
 train_ds.paths = case_ds.paths + control_ds.paths
@@ -244,6 +418,22 @@ test_subset  = Subset(train_ds, test_idx)
 train_loader = DataLoader(train_subset, batch_size=4, shuffle=True, num_workers=0, pin_memory=True, drop_last=True)
 test_loader = DataLoader(test_subset, batch_size=4, shuffle=False, num_workers=0, pin_memory=True, drop_last=True)
 
+# build the actual file-paths for each subset
+train_paths = [ train_ds.paths[i] for i in train_idx ]
+test_paths  = [ train_ds.paths[i] for i in test_idx  ]
+
+# count cases vs controls
+train_cases    = sum(all_labels[i] == 1 for i in train_idx)
+train_controls = sum(all_labels[i] == 0 for i in train_idx)
+
+test_cases     = sum(all_labels[i] == 1 for i in test_idx)
+test_controls  = sum(all_labels[i] == 0 for i in test_idx)
+
+
+print(f"Train cases: {train_cases}, Train controls: {train_controls}")
+print(f"Test  cases: {test_cases}, Test  controls: {test_controls}")
+
+
 # Verify data shape
 x, y = next(iter(train_loader))
 print(x.shape)   # Should be: torch.Size([batch_size, 2, D, H, W])
@@ -253,12 +443,12 @@ print(x.min(), x.max())  # Check it’s normalized ~[0,1]
 scaler = torch.amp.GradScaler('cuda')
 torch.backends.cudnn.benchmark = True
 
-n_epochs = 250
+n_epochs = 100
 train_losses = []
 val_losses = []
 train_accuracies = []
 val_accuracies = []
-use_tqdm = sys.stdout.isatty()
+use_tqdm = False
 
 for epoch in range(1, n_epochs + 1):
     model.train()
@@ -350,8 +540,8 @@ for epoch in range(1, n_epochs + 1):
     axes[1].legend()
 
     if epoch % 10 == 0 or epoch == n_epochs or epoch == 1:
-        os.makedirs("pre_diagnostic_cohort/training_images", exist_ok=True)
-        fig.savefig(f"pre_diagnostic_cohort/training_images/epoch_{epoch}_loss_acc.png", bbox_inches='tight')
+        os.makedirs("training_images", exist_ok=True)
+        fig.savefig(f"training_images/epoch_{epoch}_loss_acc.png", bbox_inches='tight')
 
     plt.show()
     plt.close(fig)
@@ -360,4 +550,5 @@ for epoch in range(1, n_epochs + 1):
     print(f" → Training   — loss: {epoch_loss:.4f}, acc: {epoch_acc:.4f}")
     scheduler.step(test_loss)
 
-torch.save(model.state_dict(), "saved_models/korfiatis_panc_net_no_contrast_or_pre_dx_doubles.pth")
+torch.save(model.state_dict(), "saved_models/3d_resnet_txt_tests_mixed.pth")
+
