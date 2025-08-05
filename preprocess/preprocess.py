@@ -198,7 +198,7 @@ def preprocess(
         out_vox = os.path.join(voxels_root, category, fname)
 
         np.save(out_bin, merged_binary)
-        np.save(out_vox, merged_voxel)
+        # np.save(out_vox, merged_voxel)
         # print(f"✅ Saved binary → {out_bin}")
         # print(f"✅ Saved voxel  → {out_vox}")
 

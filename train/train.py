@@ -209,7 +209,7 @@ scheduler = optim.lr_scheduler.ReduceLROnPlateau(
 control_dir  = "/home/benedikt/Bens_IRP/preprocess/binary_stacked/controls"
 all_case_dirs = [
     "/home/benedikt/Bens_IRP/preprocess/binary_stacked/dx_new",
-    "/home/benedikt/Bens_IRP/preprocess/binary_stacked/more_dx_new",
+    "/home/benedikt/Bens_IRP/preprocess/binary_stacked/dx",
 ]
 case_ds = PancreasDataset(preproc_dirs=all_case_dirs, transform=None)
 control_ds = PancreasDataset(preproc_dirs=control_dir, transform=None)
@@ -360,4 +360,4 @@ for epoch in range(1, n_epochs + 1):
     print(f" → Training   — loss: {epoch_loss:.4f}, acc: {epoch_acc:.4f}")
     scheduler.step(test_loss)
 
-torch.save(model.state_dict(), "korfiatis_panc_net_no_contrast_doubles.pth")
+torch.save(model.state_dict(), "saved_models/korfiatis_panc_net_no_contrast_or_pre_dx_doubles.pth")
