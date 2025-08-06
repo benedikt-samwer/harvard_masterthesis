@@ -1,0 +1,1750 @@
+REDCap_ID,pathological_diagnosis_date,RetrievedImageUID,Cohort,Cohort_detail,REDCap_Study_Date
+DFCI_0001,3/1/13,Xf3U9rvKvz7KF4p4,Case,Diagnosis Scan,3/2/13 0:00
+DFCI_0001,3/1/13,5uVXHWTVPeL1GsP4,Case,Selected Pre-dx Scan,11/30/10 0:00
+DFCI_0002,3/28/06,uFaaanCeZc2hRPhF,Case,Selected Pre-dx Scan,9/30/03 0:00
+DFCI_0002,3/28/06,6yG429n6is6eqcCE,Case,Diagnosis Scan,3/27/06 0:00
+DFCI_0003,7/28/15,HRc9HfbggiI-GyAv,Case,Selected Pre-dx Scan,9/9/10 0:00
+DFCI_0003,7/28/15,IsBxGDPGCFwlf5GD,Case,Serial Pre-dx Scan,7/28/08 0:00
+DFCI_0003,7/28/15,uJTvVjavT16-uTmC,Case,Diagnosis Scan,6/30/15 0:00
+DFCI_0004,10/3/06,wIhBGHrEa4FJnN9p,Case,Diagnosis Scan,9/17/06 0:00
+DFCI_0004,10/3/06,WKx0n2v2ho5KRtQ7,Case,Selected Pre-dx Scan,9/16/05 0:00
+DFCI_0005,4/12/13,W4hgt5VP8pmtX2t2,Case,Diagnosis Scan,4/1/13 0:00
+DFCI_0005,4/12/13,p_0A9lWIlxYq5FX9,Case,Serial Pre-dx Scan,12/2/11 0:00
+DFCI_0005,4/12/13,3HbGpcmplNM6WCH4,Case,Selected Pre-dx Scan,12/18/11 0:00
+DFCI_0006,2/13/08,qZcYM0ckUNsEywPg,Case,Selected Pre-dx Scan,3/15/07 0:00
+DFCI_0006,2/13/08,0qW1TJ-tu264Kwpt,Case,Diagnosis Scan,2/7/08 0:00
+DFCI_0007,9/3/04,,Case,Selected Pre-dx Scan,4/17/04 0:00
+DFCI_0007,9/3/04,,Case,Serial Pre-dx Scan,7/30/03 0:00
+DFCI_0007,9/3/04,VeC8P-aEqjqOSmnF,Case,Diagnosis Scan,8/26/04 0:00
+DFCI_0008,1/10/05,puAWLa1LgdIBKYJk,Case,Diagnosis Scan,12/21/04 0:00
+DFCI_0008,1/10/05,TWL85OHRFeiIMbaa,Case,Selected Pre-dx Scan,8/20/04 0:00
+DFCI_0009,12/2/13,EqSs-8zkMnlZwcz1,Case,Diagnosis Scan,10/22/13 0:00
+DFCI_0009,12/2/13,W2ipiuzxIyOqRMfP,Case,Selected Pre-dx Scan,1/14/12 0:00
+DFCI_0010,1/31/17,WwfAD0CSF9J1Rqf8,Case,Selected Pre-dx Scan,9/13/16 0:00
+DFCI_0010,1/31/17,BzwMSQiI5wtmJB-F,Case,Diagnosis Scan,1/20/17 0:00
+DFCI_0011,6/23/06,hD_SRSZj88H7shxN,Case,Diagnosis Scan,6/22/06 0:00
+DFCI_0011,6/23/06,N2s110f5aAyWFJr-,Case,Serial Pre-dx Scan,11/17/04 0:00
+DFCI_0011,6/23/06,nMUWJzAf2QfC6ZuH,Case,Selected Pre-dx Scan,9/28/04 0:00
+DFCI_0012,7/28/06,JH7ji6MZLDOe1L24,Case,Selected Pre-dx Scan,11/16/04 0:00
+DFCI_0012,7/28/06,_LGcBUsI0m1kUrkG,Case,Diagnosis Scan,7/26/06 0:00
+DFCI_0013,8/30/06,uGNGCpNJJH5lHRgk,Case,Serial Pre-dx Scan,5/24/06 0:00
+DFCI_0013,8/30/06,gpQT0IidDbl_7KhF,Case,Selected Pre-dx Scan,2/22/05 0:00
+DFCI_0013,8/30/06,JqHaAnelwmvNPbHS,Case,Diagnosis Scan,7/7/06 0:00
+DFCI_0014,12/6/06,Y2w1wyknocajGpes,Case,Selected Pre-dx Scan,11/27/06 0:00
+DFCI_0014,12/6/06,tjy6u1cFxZR6kDJU,Case,Diagnosis Scan,12/3/06 0:00
+DFCI_0014,12/6/06,xQRBx5OrlbCYGy_c,Case,Serial Pre-dx Scan,11/3/06 0:00
+DFCI_0015,12/7/06,MQqrFIxQE4IZCEIL,Case,Diagnosis Scan,10/11/06 0:00
+DFCI_0015,12/7/06,MLLLofb5Hz0M8Fbd,Case,Selected Pre-dx Scan,12/2/06 0:00
+DFCI_0017,6/26/07,vl5phdK3QotLTz2O,Case,Selected Pre-dx Scan,10/2/05 0:00
+DFCI_0017,6/26/07,6yAjgul-m7GMKHtA,Case,Diagnosis Scan,6/20/07 0:00
+DFCI_0018,9/10/07,d4vwnLtY15wS9XBk,Case,Selected Pre-dx Scan,3/6/06 0:00
+DFCI_0018,9/10/07,wUgsl3dQaHwompmn,Case,Diagnosis Scan,8/27/07 0:00
+DFCI_0019,4/23/08,sfL37HkalfuppoGO,Case,Serial Pre-dx Scan,5/15/06 0:00
+DFCI_0019,4/23/08,Zs2st-UnSwSzpdBx,Case,Selected Pre-dx Scan,2/15/08 0:00
+DFCI_0019,4/23/08,JwdbtR02B0Xqjgsx,Case,Diagnosis Scan,4/22/08 0:00
+DFCI_0020,5/5/08,BRCb3410YuAckhpZ,Case,Selected Pre-dx Scan,3/28/04 0:00
+DFCI_0020,5/5/08,zCakyFFL57dsfhjb,Case,Diagnosis Scan,2/29/08 0:00
+DFCI_0022,7/11/08,BbNzAE_7cgfHHF8E,Case,Diagnosis Scan,7/15/08 0:00
+DFCI_0022,7/11/08,obWC1NEhzyYhByNV,Case,Selected Pre-dx Scan,3/24/08 0:00
+DFCI_0023,7/14/08,zLIQ3RSyre58x5Xz,Case,Serial Pre-dx Scan,10/29/07 0:00
+DFCI_0023,7/14/08,5sKRaDBaTTlh4nxZ,Case,Diagnosis Scan,7/10/08 0:00
+DFCI_0023,7/14/08,mQOIU2pFE5d2ynqN,Case,Selected Pre-dx Scan,2/6/08 0:00
+DFCI_0024,8/14/14,WcBUn9iOTmiYAelF,Case,Diagnosis Scan,8/20/14 0:00
+DFCI_0024,8/14/14,,Case,Serial Pre-dx Scan,3/10/09 0:00
+DFCI_0024,8/14/14,AKcMUv5hZUHsrEjD,Case,Selected Pre-dx Scan,5/27/11 0:00
+DFCI_0024,8/14/14,khH37W_qQJZMwtCY,Case,Serial Pre-dx Scan,10/11/13 0:00
+DFCI_0025,1/18/11,UFQ4j_JlFZazFtDL,Case,Diagnosis Scan,1/19/11 0:00
+DFCI_0025,1/18/11,G9RCx-p2WMfFig0A,Case,Selected Pre-dx Scan,10/12/06 0:00
+DFCI_0026,12/18/08,5BDcC3Z4I8TfowtI,Case,Selected Pre-dx Scan,1/24/07 0:00
+DFCI_0026,12/18/08,#NAME?,Case,Diagnosis Scan,12/11/08 0:00
+DFCI_0026,12/18/08,i__jW6Nb2eRLWCpu,Case,Serial Pre-dx Scan,11/24/08 0:00
+DFCI_0027,10/8/09,Ph7Y82ZFx7dmgofa,Case,Diagnosis Scan,9/23/09 0:00
+DFCI_0027,10/8/09,yNvXURIfmGiphE6w,Case,Selected Pre-dx Scan,4/10/08 0:00
+DFCI_0028,9/18/09,A2FSg-x89SsNRrgW,Case,Selected Pre-dx Scan,4/23/09 0:00
+DFCI_0028,9/18/09,ltJvhjqM2jhKv3vd,Case,Diagnosis Scan,9/17/09 0:00
+DFCI_0029,11/5/09,DAF_IpHTvbEeUPUW,Case,Diagnosis Scan,10/30/09 0:00
+DFCI_0029,11/5/09,kpc2MeDncgGzDGUk,Case,Selected Pre-dx Scan,9/16/09 0:00
+DFCI_0030,3/1/10,,Case,Serial Pre-dx Scan,11/6/07 0:00
+DFCI_0030,3/1/10,,Case,Selected Pre-dx Scan,6/17/09 0:00
+DFCI_0030,3/1/10,fOdPzPccBcbgg2mR,Case,Diagnosis Scan,2/3/10 0:00
+DFCI_0031,7/1/10,3UvKufUbsJhbsq6h,Case,Serial Pre-dx Scan,3/21/09 0:00
+DFCI_0031,7/1/10,bdcvY6mia2op-34T,Case,Selected Pre-dx Scan,1/24/08 0:00
+DFCI_0031,7/1/10,fz4KmU43xUK3eyKD,Case,Serial Pre-dx Scan,5/19/07 0:00
+DFCI_0031,7/1/10,aylJCOF8jQXzrCLc,Case,Serial Pre-dx Scan,7/9/07 0:00
+DFCI_0031,7/1/10,Lp1lAVl2e06-xLm7,Case,Diagnosis Scan,6/28/10 0:00
+DFCI_0032,7/13/10,iW1zYgcHkNTLS2yT,Case,Selected Pre-dx Scan,12/16/05 0:00
+DFCI_0032,7/13/10,2ThpKrqZJDboB6Wo,Case,Diagnosis Scan,6/17/10 0:00
+DFCI_0033,6/28/10,oGVLkmen2trlMsca,Case,Selected Pre-dx Scan,5/19/08 0:00
+DFCI_0033,6/28/10,h2RgQsdUmBNcH4Af,Case,Diagnosis Scan,6/7/10 0:00
+DFCI_0034,9/24/10,lyVF6kgZDGqnkjCs,Case,Diagnosis Scan,9/16/10 0:00
+DFCI_0034,9/24/10,R-BgOML9gTttQYtJ,Case,Selected Pre-dx Scan,5/25/07 0:00
+DFCI_0035,1/31/11,Ps6ZmKTOR8xXg7-c,Case,Diagnosis Scan,1/20/11 0:00
+DFCI_0035,1/31/11,xHVY2O0rvD1xSx3X,Case,Selected Pre-dx Scan,3/10/09 0:00
+DFCI_0035,1/31/11,,Case,Serial Pre-dx Scan,8/23/06 0:00
+DFCI_0035,1/31/11,,Case,Serial Pre-dx Scan,6/13/07 0:00
+DFCI_0035,1/31/11,,Case,Serial Pre-dx Scan,3/8/06 0:00
+DFCI_0036,3/7/11,cXXi8A91zuw56y7b,Case,Selected Pre-dx Scan,2/12/10 0:00
+DFCI_0036,3/7/11,vLWTqjuATHZVKRmu,Case,Diagnosis Scan,3/6/11 0:00
+DFCI_0037,2/28/14,SrN_y5Fx-lVEsU_m,Case,Selected Pre-dx Scan,1/6/12 0:00
+DFCI_0037,2/28/14,x9MVe5WRV1IM2jjg,Case,Diagnosis Scan,2/15/14 0:00
+DFCI_0038,6/20/11,WjlH-Z2VTR1FonYd,Case,Selected Pre-dx Scan,1/26/11 0:00
+DFCI_0038,6/20/11,YX_VdaMZqe8HaNDs,Case,Diagnosis Scan,5/5/11 0:00
+DFCI_0038,6/20/11,r0QEsaz27oShCUlm,Case,Serial Pre-dx Scan,2/7/11 0:00
+DFCI_0039,6/13/11,st2t1_79bA3jfMjw,Case,Diagnosis Scan,6/14/11 0:00
+DFCI_0039,6/13/11,GaGUdJ2vi5RdUMO_,Case,Selected Pre-dx Scan,3/19/08 0:00
+DFCI_0040,7/14/11,hoa36wbGEADwgb7j,Case,Diagnosis Scan,6/10/11 0:00
+DFCI_0040,7/14/11,DWfyCvpKGkNK-pq6,Case,Selected Pre-dx Scan,10/5/09 0:00
+DFCI_0041,8/22/11,yFAvibjAxSRYZGpG,Case,Selected Pre-dx Scan,1/23/10 0:00
+DFCI_0041,8/22/11,3q8KMN4_7dpUbGuN,Case,Diagnosis Scan,7/27/11 0:00
+DFCI_0042,9/15/11,wR1ynCX2lB7Nsvet,Case,Selected Pre-dx Scan,4/27/10 0:00
+DFCI_0042,9/15/11,qaT23kV1XkgmCfx5,Case,Diagnosis Scan,8/30/11 0:00
+DFCI_0043,9/16/11,37I_chd8diBrZw3J,Case,Diagnosis Scan,7/7/11 0:00
+DFCI_0043,9/16/11,0OjdIlonkSVIsyo2,Case,Selected Pre-dx Scan,6/1/10 0:00
+DFCI_0044,10/25/11,Q7vPLY-xlTYepHGT,Case,Selected Pre-dx Scan,6/12/09 0:00
+DFCI_0044,10/25/11,jEmbfvvva-afYuDl,Case,Diagnosis Scan,10/26/11 0:00
+DFCI_0045,10/27/11,5QN6wWs1dsXXp8Cv,Case,Diagnosis Scan,11/30/11 0:00
+DFCI_0045,10/27/11,A5OrH8jNhuYkXZdY,Case,Selected Pre-dx Scan,2/16/11 0:00
+DFCI_0046,11/27/11,hNCf0GZlNao59tq0,Case,Selected Pre-dx Scan,7/15/11 0:00
+DFCI_0046,11/27/11,NxI_SrDl3X0peIbs,Case,Diagnosis Scan,11/26/11 0:00
+DFCI_0047,8/1/13,r2edAYV5kJXxcahu,Case,Selected Pre-dx Scan,12/12/11 0:00
+DFCI_0047,8/1/13,q_pvku5keIKy2k5O,Case,Diagnosis Scan,7/22/13 0:00
+DFCI_0048,12/28/11,cJYFgND_Vg0j-6OI,Case,Diagnosis Scan,12/17/11 0:00
+DFCI_0048,12/28/11,UYtDb4tk5VvTF6U_,Case,Selected Pre-dx Scan,1/21/08 0:00
+DFCI_0049,2/8/12,OQW4tTEmNq9ad1Zs,Case,Serial Pre-dx Scan,6/12/10 0:00
+DFCI_0049,2/8/12,C6r0e71n_MDCMvey,Case,Serial Pre-dx Scan,3/7/10 0:00
+DFCI_0049,2/8/12,VXpHEG_afBWsP33S,Case,Selected Pre-dx Scan,5/13/09 0:00
+DFCI_0049,2/8/12,gsbRr5SFBcmH-UBO,Case,Diagnosis Scan,12/30/11 0:00
+DFCI_0049,2/8/12,5cie9FuTioLQZH_Q,Case,Serial Pre-dx Scan,1/28/08 0:00
+DFCI_0050,9/7/11,ynYx3Icx-UNpT6ie,Case,Diagnosis Scan,9/6/11 0:00
+DFCI_0050,9/7/11,37zdV8aBgtNoNGWa,Case,Selected Pre-dx Scan,12/4/09 0:00
+DFCI_0051,3/26/12,Vq1Gkk7dCpRvbwLe,Case,Diagnosis Scan,2/23/12 0:00
+DFCI_0051,3/26/12,y7v5fhQZRjtlm_LD,Case,Selected Pre-dx Scan,8/10/07 0:00
+DFCI_0052,4/5/12,_LEqs35hk0tcWprz,Case,Selected Pre-dx Scan,7/28/11 0:00
+DFCI_0052,4/5/12,QbQwOOYr2iKVBkLX,Case,Diagnosis Scan,4/25/12 0:00
+DFCI_0053,4/16/12,WA0S3k6dH8Ti5WuO,Case,Serial Pre-dx Scan,10/2/10 0:00
+DFCI_0053,4/16/12,ilD6v-TqGE9fWSnK,Case,Selected Pre-dx Scan,10/31/11 0:00
+DFCI_0053,4/16/12,tG57SCQD28RMD7z-,Case,Diagnosis Scan,3/26/12 0:00
+DFCI_0054,7/3/12,i2prkF2c1rZR5V8s,Case,Selected Pre-dx Scan,6/22/10 0:00
+DFCI_0054,7/3/12,CEPlHsUermiq_lxI,Case,Serial Pre-dx Scan,10/1/11 0:00
+DFCI_0054,7/3/12,m5TMiDsXYULD9N_A,Case,Diagnosis Scan,6/8/12 0:00
+DFCI_0055,10/9/12,nJQ9RZ_e-9fzN31e,Case,Selected Pre-dx Scan,3/30/11 0:00
+DFCI_0055,10/9/12,bIfbk3EqT2-TiXbI,Case,Diagnosis Scan,10/1/12 0:00
+DFCI_0056,12/27/12,8_l-DJdGrZdyvHNO,Case,Diagnosis Scan,11/28/12 0:00
+DFCI_0056,12/27/12,IQdfuwdsyS5N3Rf7,Case,Selected Pre-dx Scan,6/7/12 0:00
+DFCI_0057,10/17/16,71EBqlpx6jlXW8E8,Case,Diagnosis Scan,9/26/16 0:00
+DFCI_0057,10/17/16,rHhCOq8qp8MsZLkW,Case,Selected Pre-dx Scan,5/7/12 0:00
+DFCI_0058,9/13/13,GYrYkYO4x-gTlp5w,Case,Selected Pre-dx Scan,10/23/10 0:00
+DFCI_0058,9/13/13,MiZq6sQ93XFwqTEl,Case,Diagnosis Scan,7/15/13 0:00
+DFCI_0059,8/28/13,,Case,Diagnosis Scan,8/16/13 0:00
+DFCI_0059,8/28/13,8w1A03kecy9Q9QKs,Case,Selected Pre-dx Scan,3/12/13 0:00
+DFCI_0060,9/30/13,fZTR3PGKywyhrI_T,Case,Selected Pre-dx Scan,2/7/13 0:00
+DFCI_0060,9/30/13,c4sgRNPzgA7dihI2,Case,Diagnosis Scan,9/4/13 0:00
+DFCI_0061,8/23/13,XYPs0TfEIOJB45QF,Case,Diagnosis Scan,10/3/13 0:00
+DFCI_0061,8/23/13,bmshU1G__oTXKVgb,Case,Selected Pre-dx Scan,12/5/12 0:00
+DFCI_0062,9/26/13,K27u__8RwzRpfZ5n,Case,Diagnosis Scan,9/21/13 0:00
+DFCI_0062,9/26/13,L5hmUolXAnsR3maR,Case,Selected Pre-dx Scan,6/26/13 0:00
+DFCI_0063,2/5/15,lbCW7U2z9g9zUI1J,Case,Diagnosis Scan,2/19/15 0:00
+DFCI_0063,2/5/15,PhyaiAV_WSmZUJT3,Case,Serial Pre-dx Scan,11/27/13 0:00
+DFCI_0063,2/5/15,iGGg_Dwnxa86RU-z,Case,Selected Pre-dx Scan,8/20/13 0:00
+DFCI_0063,2/5/15,k4oxldPzPCStdQ9n,Case,Serial Pre-dx Scan,10/29/13 0:00
+DFCI_0064,11/12/13,4Pu2e0LsC5YEljn_,Case,Selected Pre-dx Scan,2/10/12 0:00
+DFCI_0064,11/12/13,2A14colG53Ff21rB,Case,Diagnosis Scan,10/25/13 0:00
+DFCI_0065,10/18/13,q9MTyYlSRVRnHmXx,Case,Serial Pre-dx Scan,8/29/13 0:00
+DFCI_0065,10/18/13,bb8Wm4rA7HXU_651,Case,Selected Pre-dx Scan,5/24/13 0:00
+DFCI_0065,10/18/13,kZskAK7zXFLqr7uo,Case,Serial Pre-dx Scan,9/4/13 0:00
+DFCI_0065,10/18/13,nuEqDIzxL1hANy4H,Case,Diagnosis Scan,9/24/13 0:00
+DFCI_0066,10/31/13,fquunGyBzTiDfmGw,Case,Selected Pre-dx Scan,8/13/13 0:00
+DFCI_0066,10/31/13,rHFBn4iXF-z8r3_S,Case,Serial Pre-dx Scan,3/22/13 0:00
+DFCI_0066,10/31/13,-5X4oiSYUwaWiaXx,Case,Diagnosis Scan,10/31/13 0:00
+DFCI_0067,11/7/13,6gCg5njyV1ETDMow,Case,Selected Pre-dx Scan,8/8/12 0:00
+DFCI_0067,11/7/13,MHh1vtaDcvK7J2GS,Case,Serial Pre-dx Scan,9/14/13 0:00
+DFCI_0067,11/7/13,F7sxN19deBlgLqAD,Case,Diagnosis Scan,11/1/13 0:00
+DFCI_0068,11/27/13,,Case,Serial Pre-dx Scan,9/30/13 0:00
+DFCI_0068,11/27/13,H-8Ce-kUn4gsPNlP,Case,Diagnosis Scan,11/22/13 0:00
+DFCI_0068,11/27/13,izEenTuKVdyPIwCR,Case,Selected Pre-dx Scan,11/16/11 0:00
+DFCI_0069,12/16/13,CnV5eZm57ZexwwbI,Case,Diagnosis Scan,11/20/13 0:00
+DFCI_0069,12/16/13,Q4Y_oxmVyWD6eE28,Case,Selected Pre-dx Scan,4/12/13 0:00
+DFCI_0070,8/4/17,ILLb3Blf4886oMOI,Case,Serial Pre-dx Scan,7/12/12 0:00
+DFCI_0070,8/4/17,QUNiHLkcOo5eSFpz,Case,Serial Pre-dx Scan,12/13/16 0:00
+DFCI_0070,8/4/17,HWe8vb9rW_uIBrFA,Case,Selected Pre-dx Scan,12/14/15 0:00
+DFCI_0070,8/4/17,ip_fruVmhQphapHT,Case,Diagnosis Scan,8/2/17 0:00
+DFCI_0070,8/4/17,Ir0COjjLVYWYAP4Y,Case,Serial Pre-dx Scan,1/23/14 0:00
+DFCI_0071,4/1/14,SjHbaeQSonG63id_,Case,Diagnosis Scan,3/31/14 0:00
+DFCI_0071,4/1/14,VMzmyL-sp8qYNihI,Case,Serial Pre-dx Scan,7/25/13 0:00
+DFCI_0071,4/1/14,P62ksbhR-4H9Hxls,Case,Selected Pre-dx Scan,6/5/11 0:00
+DFCI_0071,4/1/14,uy90V3fONMwzUk5g,Case,Serial Pre-dx Scan,12/8/11 0:00
+DFCI_0072,4/22/14,qU1i5vsSbwUKtOoh,Case,Diagnosis Scan,3/31/14 0:00
+DFCI_0072,4/22/14,ls_LSiUB0nAMrMMG,Case,Selected Pre-dx Scan,5/7/09 0:00
+DFCI_0073,1/29/14,2a-V7CmY-Z81kz02,Case,Diagnosis Scan,1/21/14 0:00
+DFCI_0073,1/29/14,hCp08xcD7GUiY7cI,Case,Selected Pre-dx Scan,7/22/13 0:00
+DFCI_0074,4/25/14,nA2gKMC3J89XEdVu,Case,Selected Pre-dx Scan,2/10/14 0:00
+DFCI_0074,4/25/14,y2gOC6qPPnfBCch_,Case,Diagnosis Scan,4/11/14 0:00
+DFCI_0075,6/4/14,yic1UMB4qXbS-2jh,Case,Diagnosis Scan,6/19/14 0:00
+DFCI_0075,6/4/14,j50FkUHU7gc-_YZ_,Case,Selected Pre-dx Scan,12/2/13 0:00
+DFCI_0076,8/7/14,,Case,Diagnosis Scan,6/13/14 0:00
+DFCI_0076,8/7/14,VlISd2fIJKJvNxTe,Case,Selected Pre-dx Scan,12/23/13 0:00
+DFCI_0077,3/11/14,,Case,Diagnosis Scan,2/28/14 0:00
+DFCI_0077,3/11/14,v2iBMsxRAX-fM7un,Case,Selected Pre-dx Scan,7/18/13 0:00
+DFCI_0078,6/19/14,8NmsWoxtZuN4SvuO,Case,Serial Pre-dx Scan,7/21/09 0:00
+DFCI_0078,6/19/14,dwU_1zzqSitFCz_z,Case,Diagnosis Scan,6/22/14 0:00
+DFCI_0078,6/19/14,ElJfFaqIrhmIkvMW,Case,Selected Pre-dx Scan,3/30/14 0:00
+DFCI_0079,6/13/14,dPWCl3uknUQCszsc,Case,Diagnosis Scan,6/8/14 0:00
+DFCI_0079,6/13/14,gXDUGt-Y_sHJ7UrP,Case,Selected Pre-dx Scan,5/2/11 0:00
+DFCI_0079,6/13/14,BnIbiNtry6U33lPx,Case,Serial Pre-dx Scan,1/8/12 0:00
+DFCI_0081,7/22/14,lf2bkR8I5xN3Usw-,Case,Selected Pre-dx Scan,6/8/12 0:00
+DFCI_0081,7/22/14,0MxPfwunHld400dv,Case,Diagnosis Scan,8/14/14 0:00
+DFCI_0082,4/22/14,Jf_vl9qEtRCiY2HJ,Case,Selected Pre-dx Scan,1/10/12 0:00
+DFCI_0082,4/22/14,1pHx2y1Q_ES2U1ub,Case,Diagnosis Scan,4/16/14 0:00
+DFCI_0082,4/22/14,HOZlOdBOLMQcxdbs,Case,Serial Pre-dx Scan,8/30/13 0:00
+DFCI_0083,7/3/13,Rer7RljrgAS7WEoM,Case,Diagnosis Scan,6/29/13 0:00
+DFCI_0083,7/3/13,dbJVGhrhtQIyZZZN,Case,Selected Pre-dx Scan,3/13/11 0:00
+DFCI_0084,10/23/14,5Hr02N7g0Bt3gFs2,Case,Diagnosis Scan,9/29/14 0:00
+DFCI_0084,10/23/14,m2fU2ay8TO3Ajcz5,Case,Selected Pre-dx Scan,11/16/09 0:00
+DFCI_0085,11/13/14,KgcHBU8g3f0FwoqL,Case,Serial Pre-dx Scan,11/19/13 0:00
+DFCI_0085,11/13/14,gYLW5zW6BZKzXdkK,Case,Selected Pre-dx Scan,12/5/13 0:00
+DFCI_0085,11/13/14,kmZOd_T94qamaFVG,Case,Diagnosis Scan,11/11/14 0:00
+DFCI_0086,9/9/15,CJKEs5p4wBdR0Mr4,Case,Selected Pre-dx Scan,4/22/10 0:00
+DFCI_0086,9/9/15,TzkDsF_We0BqiY-Y,Case,Diagnosis Scan,8/3/15 0:00
+DFCI_0086,9/9/15,zY55eQnC1H7Yg9lB,Case,Serial Pre-dx Scan,8/13/14 0:00
+DFCI_0086,9/9/15,WUkYDOjcQxr9jcme,Case,Serial Pre-dx Scan,7/11/10 0:00
+DFCI_0086,9/9/15,_iUYnffmS-bM_AgQ,Case,Serial Pre-dx Scan,4/7/10 0:00
+DFCI_0087,12/17/14,VLr-f3--ODCh5xD5,Case,Diagnosis Scan,10/22/14 0:00
+DFCI_0087,12/17/14,cKPa3g9fBAwXGHCc,Case,Selected Pre-dx Scan,7/21/14 0:00
+DFCI_0088,1/13/15,okgdFC1hWm-U0pra,Case,Selected Pre-dx Scan,5/18/14 0:00
+DFCI_0088,1/13/15,ft0fJIICsmloI5eJ,Case,Diagnosis Scan,1/21/15 0:00
+DFCI_0090,3/20/15,y3GOhUGIXpQ-u2Si,Case,Diagnosis Scan,3/7/15 0:00
+DFCI_0090,3/20/15,78QwspU91t_H-nNl,Case,Selected Pre-dx Scan,9/27/11 0:00
+DFCI_0091,3/17/15,pfqwllnCI5MUvLfI,Case,Diagnosis Scan,3/16/15 0:00
+DFCI_0091,3/17/15,JO831LKxDhtMuaTQ,Case,Selected Pre-dx Scan,6/21/14 0:00
+DFCI_0092,4/29/15,c4yBnTrUR_45Yq70,Case,Diagnosis Scan,3/27/15 0:00
+DFCI_0092,4/29/15,dH17gF1eJn_wQDcB,Case,Selected Pre-dx Scan,1/15/14 0:00
+DFCI_0092,4/29/15,hFw7TXd4q88GxuGU,Case,Serial Pre-dx Scan,10/11/11 0:00
+DFCI_0093,4/7/15,gSDJ9ftbRbZRTvg4,Case,Serial Pre-dx Scan,4/11/14 0:00
+DFCI_0093,4/7/15,2LwyiebLBZv9_Rca,Case,Selected Pre-dx Scan,7/14/14 0:00
+DFCI_0093,4/7/15,x_lfPJoVwGN1LC2F,Case,Serial Pre-dx Scan,1/9/15 0:00
+DFCI_0093,4/7/15,OYtPAWR4Ta3zwBGd,Case,Diagnosis Scan,4/7/15 0:00
+DFCI_0094,5/19/15,mXK3FvTSPKJD8Bhv,Case,Diagnosis Scan,5/11/15 0:00
+DFCI_0094,5/19/15,dl-dMPQ4gMLeNPcN,Case,Selected Pre-dx Scan,4/10/12 0:00
+DFCI_0095,11/6/14,RWkEgoUvS_Z4ZsG0,Case,Diagnosis Scan,10/27/14 0:00
+DFCI_0095,11/6/14,pW1DSfj68QVKDS-B,Case,Selected Pre-dx Scan,11/4/13 0:00
+DFCI_0096,2/14/14,oK4GqaucNqzf_lA3,Case,Diagnosis Scan,2/7/14 0:00
+DFCI_0096,2/14/14,1jS5QJ5oKgcy7uHo,Case,Selected Pre-dx Scan,9/23/09 0:00
+DFCI_0097,7/7/15,SAmQsewM3uSrr2bs,Case,Selected Pre-dx Scan,5/17/12 0:00
+DFCI_0097,7/7/15,tD_UCOiVMsJUE1gu,Case,Diagnosis Scan,5/28/15 0:00
+DFCI_0098,3/25/14,ISz-lkCRKOzAIUX-,Case,Selected Pre-dx Scan,11/13/10 0:00
+DFCI_0098,3/25/14,BXL7FW2jijlsuKck,Case,Diagnosis Scan,3/10/14 0:00
+DFCI_0099,6/29/15,Oz3P_uhustk4s9iR,Case,Selected Pre-dx Scan,10/25/14 0:00
+DFCI_0099,6/29/15,eG-ltOpPyn0Bargh,Case,Diagnosis Scan,4/16/15 0:00
+DFCI_0100,6/3/15,GBQ7xdq5wuj-WIxN,Case,Selected Pre-dx Scan,3/2/15 0:00
+DFCI_0100,6/3/15,ctu4L5UiBLXYmeey,Case,Diagnosis Scan,5/21/15 0:00
+DFCI_0101,7/10/15,3EZOGphYPMu74xVC,Case,Selected Pre-dx Scan,12/26/14 0:00
+DFCI_0101,7/10/15,0jQbfbM_GSkMlxcZ,Case,Diagnosis Scan,5/26/15 0:00
+DFCI_0102,7/24/15,WDbzcn6OXiLoIWD7,Case,Diagnosis Scan,7/6/15 0:00
+DFCI_0102,7/24/15,cT_0MkQQR2RFRTzr,Case,Selected Pre-dx Scan,1/19/15 0:00
+DFCI_0103,7/31/15,7A_w87Rqy5o58M5P,Case,Diagnosis Scan,7/28/15 0:00
+DFCI_0103,7/31/15,4DRmBV4V4KNPnlUp,Case,Selected Pre-dx Scan,10/16/14 0:00
+DFCI_0104,8/9/17,xCbgxBQ62i_qG_8r,Case,Serial Pre-dx Scan,5/29/15 0:00
+DFCI_0104,8/9/17,Gcwd_kFUj4PdYsQq,Case,Selected Pre-dx Scan,8/11/15 0:00
+DFCI_0104,8/9/17,L25OgGQfOW55mWLN,Case,Serial Pre-dx Scan,9/4/13 0:00
+DFCI_0104,8/9/17,xfHEDkbot-AjoTxx,Case,Diagnosis Scan,8/7/17 0:00
+DFCI_0105,8/28/15,dDYeyGHr6f7RoHlj,Case,Serial Pre-dx Scan,8/28/14 0:00
+DFCI_0105,8/28/15,nkZuiUutWaxAd3k_,Case,Diagnosis Scan,8/12/15 0:00
+DFCI_0105,8/28/15,LEoWCttdcMhVszvu,Case,Selected Pre-dx Scan,8/1/13 0:00
+DFCI_0105,8/28/15,7eyrJkjUXgMkClwT,Case,Serial Pre-dx Scan,12/27/10 0:00
+DFCI_0105,8/28/15,XEeIRtd1F94W294w,Case,Serial Pre-dx Scan,2/4/14 0:00
+DFCI_0106,2/6/15,GWDO2vjB9j7ybxJe,Case,Selected Pre-dx Scan,1/3/14 0:00
+DFCI_0106,2/6/15,8ZsYo2S94BcslvUv,Case,Serial Pre-dx Scan,5/9/14 0:00
+DFCI_0106,2/6/15,6o3-ZGCe6dBZ-TJM,Case,Diagnosis Scan,2/11/15 0:00
+DFCI_0106,2/6/15,3ZU3iyb4_p3CAamm,Case,Serial Pre-dx Scan,12/18/13 0:00
+DFCI_0107,9/10/15,HNeQ8La4-qJ84uXP,Case,Selected Pre-dx Scan,2/12/15 0:00
+DFCI_0107,9/10/15,VIIUjLeRPFkThD_Q,Case,Serial Pre-dx Scan,8/31/14 0:00
+DFCI_0107,9/10/15,0SoqjZhnkotGSFqh,Case,Diagnosis Scan,9/23/15 0:00
+DFCI_0108,9/17/15,EqAxKRQTrczoaXcU,Case,Diagnosis Scan,10/2/15 0:00
+DFCI_0108,9/17/15,wfPcm_iFuvJNr7Fe,Case,Selected Pre-dx Scan,4/22/15 0:00
+DFCI_0109,9/30/15,355bJtKKiP_aA2wD,Case,Diagnosis Scan,10/1/15 0:00
+DFCI_0109,9/30/15,k8iidjbbcvjIk6NL,Case,Selected Pre-dx Scan,6/6/15 0:00
+DFCI_0109,9/30/15,vetAU-NG1owF7aTq,Case,Serial Pre-dx Scan,5/20/15 0:00
+DFCI_0110,8/28/15,XmYVHvNdXeJJApi0,Case,Selected Pre-dx Scan,3/31/15 0:00
+DFCI_0110,8/28/15,axqRhSt6UmfxJ-m6,Case,Diagnosis Scan,8/25/15 0:00
+DFCI_0111,3/15/17,ZZpHQDV72aR0Opd4,Case,Diagnosis Scan,3/9/17 0:00
+DFCI_0111,3/15/17,TIuy7W8jqxkR9khw,Case,Selected Pre-dx Scan,8/28/14 0:00
+DFCI_0112,10/27/15,_GnjsW8IBOYel3g7,Case,Selected Pre-dx Scan,5/29/13 0:00
+DFCI_0112,10/27/15,5kjhvAemzfYe4SNK,Case,Diagnosis Scan,10/26/15 0:00
+DFCI_0112,10/27/15,BGkhABsy31JFgQSw,Case,Serial Pre-dx Scan,2/5/15 0:00
+DFCI_0113,12/8/15,Vf89TKc92Xnj2uEZ,Case,Diagnosis Scan,11/20/15 0:00
+DFCI_0113,12/8/15,6KDHvb2RjBq_Xlnb,Case,Selected Pre-dx Scan,3/11/10 0:00
+DFCI_0114,1/21/16,nbuCm8wEOu1xyqcR,Case,Diagnosis Scan,1/19/16 0:00
+DFCI_0114,1/21/16,HTiIBbIOkkr7obI6,Case,Selected Pre-dx Scan,11/16/15 0:00
+DFCI_0115,1/11/16,d-bNQnJZKLS3pc8z,Case,Selected Pre-dx Scan,4/28/15 0:00
+DFCI_0115,1/11/16,v7D3tB6jnaNg_8Eh,Case,Diagnosis Scan,1/7/16 0:00
+DFCI_0116,1/20/16,h-hdDl52LbCYed-c,Case,Diagnosis Scan,1/18/16 0:00
+DFCI_0116,1/20/16,vIWBTbANqdAy61lI,Case,Selected Pre-dx Scan,10/19/15 0:00
+DFCI_0117,12/30/14,cHB-MHS1AFssR4hr,Case,Diagnosis Scan,12/27/14 0:00
+DFCI_0117,12/30/14,rIrqBAxYj-Clla7y,Case,Serial Pre-dx Scan,9/20/12 0:00
+DFCI_0117,12/30/14,Akl6T39-PD5YcFus,Case,Selected Pre-dx Scan,10/16/14 0:00
+DFCI_0118,1/19/15,jOssfaMpAofQkEUE,Case,Diagnosis Scan,1/14/15 0:00
+DFCI_0118,1/19/15,DVHEPuB4rExQR96c,Case,Selected Pre-dx Scan,8/5/13 0:00
+DFCI_0118,1/19/15,6PEb6w-sp4PqsJF0,Case,Serial Pre-dx Scan,5/7/12 0:00
+DFCI_0118,1/19/15,mqyL03izNy2BQMgP,Case,Serial Pre-dx Scan,3/23/12 0:00
+DFCI_0118,1/19/15,NEUqXcDBjKIy5jug,Case,Serial Pre-dx Scan,7/27/12 0:00
+DFCI_0119,3/11/16,J1-c4YOXdvK-F41u,Case,Diagnosis Scan,2/25/16 0:00
+DFCI_0119,3/11/16,S10uukNGG1JP33yg,Case,Selected Pre-dx Scan,7/15/15 0:00
+DFCI_0120,2/29/16,EMJVRgSZ08mc17B1,Case,Diagnosis Scan,2/9/16 0:00
+DFCI_0120,2/29/16,OSqHH47yG-fags-y,Case,Selected Pre-dx Scan,3/19/15 0:00
+DFCI_0121,11/6/15,99WcfTbFtRJ8ThjQ,Case,Selected Pre-dx Scan,8/30/13 0:00
+DFCI_0121,11/6/15,Fd_P6kyUoCoqZMAx,Case,Diagnosis Scan,11/4/15 0:00
+DFCI_0122,9/22/15,8Ad8YZJ8vAUG7XZz,Case,Diagnosis Scan,9/21/15 0:00
+DFCI_0122,9/22/15,QhGOo125vTps8WT9,Case,Selected Pre-dx Scan,8/22/13 0:00
+DFCI_0123,7/28/14,5U2Sid_nID3zVH0F,Case,Selected Pre-dx Scan,9/30/13 0:00
+DFCI_0123,7/28/14,2tsZQMm0Li3T3ADT,Case,Diagnosis Scan,7/16/14 0:00
+DFCI_0124,4/21/16,rvU7DARCVe6qYzme,Case,Serial Pre-dx Scan,2/29/16 0:00
+DFCI_0124,4/21/16,tT_Gf4HZuH0jPNWG,Case,Serial Pre-dx Scan,9/25/15 0:00
+DFCI_0124,4/21/16,kSq8HG3Xvl31xxzB,Case,Diagnosis Scan,4/17/16 0:00
+DFCI_0124,4/21/16,Eu-VdgVP6tWav8eB,Case,Selected Pre-dx Scan,7/8/15 0:00
+DFCI_0125,5/3/16,YS18jlHQHVTcxG3x,Case,Serial Pre-dx Scan,11/11/13 0:00
+DFCI_0125,5/3/16,EEKCKkQG7vkibtTF,Case,Diagnosis Scan,5/3/16 0:00
+DFCI_0125,5/3/16,pzsi-NGKD1jk4AjD,Case,Selected Pre-dx Scan,10/20/13 0:00
+DFCI_0126,5/12/16,YaJmh0KaAMEoz-Qc,Case,Selected Pre-dx Scan,11/20/12 0:00
+DFCI_0126,5/12/16,4FgZT0j0syUi-FBZ,Case,Diagnosis Scan,5/11/16 0:00
+DFCI_0127,3/4/16,fJdiFZv0jDDG9uLZ,Case,Diagnosis Scan,3/9/16 0:00
+DFCI_0127,3/4/16,f6qXvBa3nrkzj8G6,Case,Selected Pre-dx Scan,1/2/13 0:00
+DFCI_0128,12/19/16,VXGANVKXnk28mUJd,Case,Diagnosis Scan,5/28/16 0:00
+DFCI_0128,12/19/16,7i5k_4DTqv8LAt5f,Case,Selected Pre-dx Scan,2/19/16 0:00
+DFCI_0129,3/16/16,,Case,Selected Pre-dx Scan,11/9/15 0:00
+DFCI_0129,3/16/16,7NmA2nTDE3uxLUn1,Case,Diagnosis Scan,3/11/16 0:00
+DFCI_0129,3/16/16,sNIQvYcmMPPwMb8M,Case,Serial Pre-dx Scan,4/20/12 0:00
+DFCI_0129,3/16/16,AiTO-Ph_xuk8E7yg,Case,Serial Pre-dx Scan,8/20/15 0:00
+DFCI_0130,6/13/16,mXEJocetPIXd7IO9,Case,Selected Pre-dx Scan,2/14/13 0:00
+DFCI_0130,6/13/16,O7E0VThcsoC35Mqp,Case,Diagnosis Scan,6/7/16 0:00
+DFCI_0131,6/12/15,StbmrJEAp8kD2w-t,Case,Serial Pre-dx Scan,3/26/15 0:00
+DFCI_0131,6/12/15,VunAMzmh42c1CRYj,Case,Selected Pre-dx Scan,1/15/13 0:00
+DFCI_0131,6/12/15,5a9Fk1QzEeNd3fhn,Case,Diagnosis Scan,6/12/15 0:00
+DFCI_0132,7/15/16,OJOYlWgCSyWMfDjT,Case,Diagnosis Scan,7/8/16 0:00
+DFCI_0132,7/15/16,SRHyIdVQN4OQSpGc,Case,Selected Pre-dx Scan,9/9/15 0:00
+DFCI_0135,12/28/15,-0lNSZWM2SI8wET3,Case,Selected Pre-dx Scan,12/10/11 0:00
+DFCI_0135,12/28/15,b3ygs1QdvnV8wTrT,Case,Serial Pre-dx Scan,2/10/12 0:00
+DFCI_0135,12/28/15,D-QOM770NUlFrUQO,Case,Diagnosis Scan,11/17/15 0:00
+DFCI_0136,8/22/16,7Fy4ZyZ-ZAfXS_Wf,Case,Diagnosis Scan,8/12/16 0:00
+DFCI_0136,8/22/16,7c4stnhB8ZBOWII5,Case,Selected Pre-dx Scan,12/15/14 0:00
+DFCI_0137,8/15/16,5XiujGJBdxfx5jiF,Case,Diagnosis Scan,8/5/16 0:00
+DFCI_0137,8/15/16,p-kcA21k3cezDqiA,Case,Selected Pre-dx Scan,6/25/15 0:00
+DFCI_0138,9/8/16,ouFvRmOWcTGj57Am,Case,Diagnosis Scan,9/6/16 0:00
+DFCI_0138,9/8/16,jIPebZu6UUPXkMeS,Case,Selected Pre-dx Scan,12/9/13 0:00
+DFCI_0140,2/16/16,BpngfF_SvHKx-1H8,Case,Selected Pre-dx Scan,12/11/09 0:00
+DFCI_0140,2/16/16,I1_In0AiOyFaG4hH,Case,Diagnosis Scan,1/30/16 0:00
+DFCI_0141,9/16/16,uxYjyOdnBronzAYE,Case,Serial Pre-dx Scan,7/10/15 0:00
+DFCI_0141,9/16/16,xkppyd0xljwC_dVM,Case,Selected Pre-dx Scan,3/27/16 0:00
+DFCI_0141,9/16/16,myjSiHRuS516npT6,Case,Diagnosis Scan,9/13/16 0:00
+DFCI_0142,10/12/16,3At3720G_y3U0xDq,Case,Serial Pre-dx Scan,10/27/14 0:00
+DFCI_0142,10/12/16,moHNHWSVW06U9SqF,Case,Diagnosis Scan,10/3/16 0:00
+DFCI_0142,10/12/16,KIkTdxr40mqO6721,Case,Serial Pre-dx Scan,5/4/14 0:00
+DFCI_0142,10/12/16,_PopP50N1rEy62yy,Case,Serial Pre-dx Scan,4/17/14 0:00
+DFCI_0142,10/12/16,7BmPhDZiH45QpdlC,Case,Selected Pre-dx Scan,5/13/14 0:00
+DFCI_0143,4/1/16,Jm-L2DLlvvpwCPTa,Case,Selected Pre-dx Scan,8/15/12 0:00
+DFCI_0143,4/1/16,4RaV3G0UIujtPPMQ,Case,Diagnosis Scan,4/20/16 0:00
+DFCI_0144,11/3/16,UctvStIiKeCnbzRr,Case,Diagnosis Scan,10/22/16 0:00
+DFCI_0144,11/3/16,LmuEPGdP4T_RU84G,Case,Selected Pre-dx Scan,8/15/16 0:00
+DFCI_0145,10/19/16,WBWpzk8VhQWooNJp,Case,Diagnosis Scan,9/16/16 0:00
+DFCI_0145,10/19/16,vXPjpbamkJXhQZzk,Case,Selected Pre-dx Scan,9/9/14 0:00
+DFCI_0146,11/7/16,#NAME?,Case,Selected Pre-dx Scan,8/6/14 0:00
+DFCI_0146,11/7/16,SeTlhPREeHC4YCLj,Case,Diagnosis Scan,11/5/16 0:00
+DFCI_0146,11/7/16,H4mVudP9Mzs_NryI,Case,Serial Pre-dx Scan,6/3/16 0:00
+DFCI_0147,11/17/16,,Case,Diagnosis Scan,11/15/16 0:00
+DFCI_0147,11/17/16,3aFUWWxkBmp_726_,Case,Selected Pre-dx Scan,11/3/14 0:00
+DFCI_0148,11/18/16,GCypzi5Ys_4o1hBP,Case,Selected Pre-dx Scan,8/22/16 0:00
+DFCI_0148,11/18/16,PD7KzDzqP5C8zOwT,Case,Serial Pre-dx Scan,2/8/16 0:00
+DFCI_0148,11/18/16,jyG52qRvn0BF279G,Case,Diagnosis Scan,11/3/16 0:00
+DFCI_0149,11/22/16,nZKvx7yg-MYOwWQd,Case,Diagnosis Scan,12/2/16 0:00
+DFCI_0149,11/22/16,FPWzDuJVeZ0AYzPm,Case,Selected Pre-dx Scan,1/22/16 0:00
+DFCI_0150,4/28/16,Ly2BzwtgMsriUa6x,Case,Selected Pre-dx Scan,9/30/15 0:00
+DFCI_0150,4/28/16,W9u4aLnU5jyrioO3,Case,Diagnosis Scan,4/10/16 0:00
+DFCI_0150,4/28/16,KDoPCQGcApmpvYY2,Case,Serial Pre-dx Scan,10/20/15 0:00
+DFCI_0151,9/23/16,,Case,Diagnosis Scan,8/28/16 0:00
+DFCI_0151,9/23/16,Sp2oBoV35LBFcRpt,Case,Selected Pre-dx Scan,12/6/14 0:00
+DFCI_0152,10/20/17,hxGbElxx9i4UkqSA,Case,Diagnosis Scan,1/8/17 0:00
+DFCI_0152,10/20/17,tcSulGrfgB2V9rLT,Case,Selected Pre-dx Scan,1/28/14 0:00
+DFCI_0154,3/2/17,yHjT3YhxdyRbCKHS,Case,Selected Pre-dx Scan,12/29/14 0:00
+DFCI_0154,3/2/17,mO6B_R4fp_JR3ru0,Case,Diagnosis Scan,2/20/17 0:00
+DFCI_0155,3/16/17,06KawwwZYral3-4C,Case,Diagnosis Scan,3/2/17 0:00
+DFCI_0155,3/16/17,7tSv51cPCI95_ZtF,Case,Selected Pre-dx Scan,3/9/15 0:00
+DFCI_0156,3/20/17,TOHo1tRoWjIF3Zvq,Case,Selected Pre-dx Scan,5/13/16 0:00
+DFCI_0156,3/20/17,V7i1hCKmxsGXh_1F,Case,Diagnosis Scan,3/11/17 0:00
+DFCI_0157,3/30/17,bHBtoBanb95oUaVz,Case,Diagnosis Scan,3/27/17 0:00
+DFCI_0157,3/30/17,-19o_RY7HIXqXQbi,Case,Selected Pre-dx Scan,11/7/16 0:00
+DFCI_0158,4/5/17,mluSr9ywwutzBMht,Case,Diagnosis Scan,4/6/17 0:00
+DFCI_0158,4/5/17,QVnwLzrkzrMRvN4j,Case,Selected Pre-dx Scan,1/19/16 0:00
+DFCI_0158,4/5/17,lhKvVkgI45Pq-bLU,Case,Serial Pre-dx Scan,1/25/16 0:00
+DFCI_0159,3/3/17,BlOhp-F-Xl-IXSjm,Case,Diagnosis Scan,12/31/16 0:00
+DFCI_0159,3/3/17,K5U8UFNGHme-4dDQ,Case,Selected Pre-dx Scan,10/3/14 0:00
+DFCI_0160,3/13/17,Ml7hZzfsquyiG9cI,Case,Diagnosis Scan,3/12/17 0:00
+DFCI_0160,3/13/17,_wGa5qp8V9AYlRxL,Case,Serial Pre-dx Scan,1/31/17 0:00
+DFCI_0160,3/13/17,6sGelb7T5FBBmQYT,Case,Selected Pre-dx Scan,7/11/15 0:00
+DFCI_0160,3/13/17,C-FupQCed4gbN0at,Case,Serial Pre-dx Scan,8/10/15 0:00
+DFCI_0160,3/13/17,F6Mst_55Ifg8lFzM,Case,Serial Pre-dx Scan,9/15/15 0:00
+DFCI_0161,5/8/17,pSEPc-Bo8_gqKGLA,Case,Diagnosis Scan,4/26/17 0:00
+DFCI_0161,5/8/17,emBKvzYfM5zht6fk,Case,Selected Pre-dx Scan,8/20/15 0:00
+DFCI_0162,3/15/17,5M-S2wxiXwTneu3T,Case,Diagnosis Scan,3/14/17 0:00
+DFCI_0162,3/15/17,i3GxDFODAJdafdcd,Case,Selected Pre-dx Scan,8/28/14 0:00
+DFCI_0163,1/26/17,ATf9m8IVt8kBVQIk,Case,Selected Pre-dx Scan,10/23/14 0:00
+DFCI_0163,1/26/17,naWZl1nMydNV8Tr9,Case,Serial Pre-dx Scan,4/7/15 0:00
+DFCI_0163,1/26/17,m_ljLZC3o9lSaGgv,Case,Diagnosis Scan,1/6/17 0:00
+DFCI_0164,5/22/17,AEhqwh47eEt9Uc7c,Case,Diagnosis Scan,5/19/17 0:00
+DFCI_0164,5/22/17,0-F33BcYpZZ-eQgh,Case,Selected Pre-dx Scan,4/24/13 0:00
+DFCI_0165,5/15/17,bpP1OSh0LFYG50ef,Case,Diagnosis Scan,6/2/17 0:00
+DFCI_0165,5/15/17,OjeZkEOvRN7zIiMR,Case,Serial Pre-dx Scan,11/18/15 0:00
+DFCI_0165,5/15/17,#NAME?,Case,Serial Pre-dx Scan,2/2/17 0:00
+DFCI_0165,5/15/17,Hw00gb5YDM5xhby4,Case,Selected Pre-dx Scan,2/8/17 0:00
+DFCI_0166,7/18/17,PyEzZyqaNvhp4ktK,Case,Selected Pre-dx Scan,8/7/13 0:00
+DFCI_0166,7/18/17,me4BGR7xsi3TRfWe,Case,Serial Pre-dx Scan,9/9/13 0:00
+DFCI_0166,7/18/17,v63jYdjA4JKhHPTL,Case,Diagnosis Scan,6/9/17 0:00
+DFCI_0168,6/14/17,yiWVUWkMBbN4dwLm,Case,Diagnosis Scan,6/20/17 0:00
+DFCI_0168,6/14/17,ukJg3zEUPLdUBbK_,Case,Selected Pre-dx Scan,3/3/15 0:00
+DFCI_0169,7/6/17,UObg8eiRPOU2hklb,Case,Selected Pre-dx Scan,12/15/12 0:00
+DFCI_0169,7/6/17,ekkZhrnIcqNguE2D,Case,Serial Pre-dx Scan,8/31/11 0:00
+DFCI_0169,7/6/17,OLyZrzpgUhaS0npK,Case,Serial Pre-dx Scan,3/19/13 0:00
+DFCI_0169,7/6/17,qDxYqyuDkkuhXYyx,Case,Diagnosis Scan,7/2/17 0:00
+DFCI_0169,7/6/17,zKo4yJrcqan8u4bl,Case,Serial Pre-dx Scan,5/2/13 0:00
+DFCI_0171,5/4/17,ruofFN07h20Ba8e8,Case,Selected Pre-dx Scan,1/9/17 0:00
+DFCI_0171,5/4/17,Ua_h_D7d2gJVG_rb,Case,Diagnosis Scan,4/13/17 0:00
+DFCI_0172,5/24/16,aQnHyisEznsIBKqf,Case,Diagnosis Scan,5/23/16 0:00
+DFCI_0172,5/24/16,9AWKDKNbouJGiDXx,Case,Selected Pre-dx Scan,6/21/11 0:00
+DFCI_0173,5/3/17,24BkoxhgDsNzpl2g,Case,Selected Pre-dx Scan,3/25/16 0:00
+DFCI_0173,5/3/17,AlRua-vIkG_AKd7U,Case,Diagnosis Scan,4/18/17 0:00
+DFCI_0174,8/17/17,5e1s3s1X5pqzRTOt,Case,Serial Pre-dx Scan,11/19/13 0:00
+DFCI_0174,8/17/17,Npr6iuyTxHrfkrZb,Case,Selected Pre-dx Scan,12/15/15 0:00
+DFCI_0174,8/17/17,XNbA07K0S5g5VZVm,Case,Serial Pre-dx Scan,3/1/13 0:00
+DFCI_0174,8/17/17,VlljfXPWlCV8G0jM,Case,Serial Pre-dx Scan,2/18/13 0:00
+DFCI_0174,8/17/17,5_HctlNLSyDKHbse,Case,Diagnosis Scan,8/13/17 0:00
+DFCI_0175,8/2/17,9zsTasiyIUtr8F1A,Case,Serial Pre-dx Scan,12/17/16 0:00
+DFCI_0175,8/2/17,h-VGucMw7-CkOmpc,Case,Selected Pre-dx Scan,12/9/16 0:00
+DFCI_0175,8/2/17,B2Y6fMbBlp0sM7GD,Case,Serial Pre-dx Scan,2/17/17 0:00
+DFCI_0175,8/2/17,#NAME?,Case,Diagnosis Scan,6/22/17 0:00
+DFCI_0175,8/2/17,6E3Csg0QFYXrgDOQ,Case,Serial Pre-dx Scan,1/4/17 0:00
+DFCI_0176,9/6/17,upFD6ke2cxn72FAl,Case,Diagnosis Scan,8/29/17 0:00
+DFCI_0176,9/6/17,mk91XIUguId5-uMI,Case,Selected Pre-dx Scan,11/13/13 0:00
+DFCI_0177,8/7/15,SEFBdkKu0KWvUbhY,Case,Diagnosis Scan,8/11/15 0:00
+DFCI_0177,8/7/15,OCwyHUYCXcuLDpYg,Case,Selected Pre-dx Scan,6/4/15 0:00
+DFCI_0178,9/27/17,Z5uffdFOCDp_fref,Case,Serial Pre-dx Scan,5/1/13 0:00
+DFCI_0178,9/27/17,-4wcMJfhym7lrj-V,Case,Diagnosis Scan,9/22/17 0:00
+DFCI_0178,9/27/17,7G_ZrV-xjH__1LPQ,Case,Selected Pre-dx Scan,9/20/16 0:00
+DFCI_0179,8/24/17,1BNmbdJYpx_5iY_k,Case,Selected Pre-dx Scan,8/21/12 0:00
+DFCI_0179,8/24/17,cIFFadBCRB702p-J,Case,Diagnosis Scan,8/21/17 0:00
+DFCI_0181,10/17/17,AQ1jCK8DeIF4gs8H,Case,Serial Pre-dx Scan,3/12/15 0:00
+DFCI_0181,10/17/17,UBo21xyUWD2aB4Ds,Case,Diagnosis Scan,10/14/17 0:00
+DFCI_0181,10/17/17,qOhzGKne8OIy0p7u,Case,Selected Pre-dx Scan,5/2/17 0:00
+DFCI_0182,7/26/17,Egw7PlqkWRyz8CM8,Case,Selected Pre-dx Scan,10/10/14 0:00
+DFCI_0182,7/26/17,vNG_Hcmpv-sf6zgf,Case,Diagnosis Scan,7/10/17 0:00
+DFCI_0183,11/10/17,,Case,Serial Pre-dx Scan,5/15/17 0:00
+DFCI_0183,11/10/17,CrkYcsO7rf-y_HOR,Case,Diagnosis Scan,11/8/17 0:00
+DFCI_0183,11/10/17,H7TPeMLlcrfwJCDU,Case,Serial Pre-dx Scan,3/19/17 0:00
+DFCI_0183,11/10/17,Cjau3duQfTCSczm1,Case,Selected Pre-dx Scan,7/2/17 0:00
+DFCI_0184,4/5/17,6jB4CFKCEDWkjwTT,Case,Diagnosis Scan,3/28/17 0:00
+DFCI_0184,4/5/17,1k37LHpNnhTDeFUY,Case,Selected Pre-dx Scan,9/10/16 0:00
+DFCI_0185,7/16/18,a96x-tnrcvrC9s_s,Case,Selected Pre-dx Scan,6/22/15 0:00
+DFCI_0185,7/16/18,#NAME?,Case,Diagnosis Scan,7/12/18 0:00
+DFCI_0186,10/14/09,eDh_HwMPtWKBUC4_,Case,Selected Pre-dx Scan,7/21/08 0:00
+DFCI_0186,10/14/09,SBbQdY2mt-SZvToO,Case,Diagnosis Scan,9/28/09 0:00
+DFCI_0187,2/9/16,7oTLb7V2-j72ncSC,Case,Diagnosis Scan,2/8/16 0:00
+DFCI_0187,2/9/16,BWdj-cAlPV2mr5zS,Case,Selected Pre-dx Scan,4/19/13 0:00
+DFCI_0188,9/7/07,QhdvF5RwodyrDDH_,Case,Diagnosis Scan,8/25/07 0:00
+DFCI_0188,9/7/07,UTBUhPHH-WLhKaoU,Case,Selected Pre-dx Scan,8/17/06 0:00
+DFCI_0189,9/12/13,OJ0jODUpve3dXgtc,Case,Selected Pre-dx Scan,11/15/10 0:00
+DFCI_0189,9/12/13,Ygz-s96ffZZaTCdY,Case,Diagnosis Scan,9/9/13 0:00
+DFCI_0190,3/19/12,u54NQNTwiwPR57Cz,Case,Selected Pre-dx Scan,10/28/10 0:00
+DFCI_0190,3/19/12,a-BjNdgm4kl047zw,Case,Diagnosis Scan,3/15/12 0:00
+DFCI_0191,11/18/09,RmZq8l3paj4dp9Pb,Case,Selected Pre-dx Scan,2/28/05 0:00
+DFCI_0191,11/18/09,n5QW-CtO3RJ6X9Lp,Case,Diagnosis Scan,10/30/09 0:00
+DFCI_0192,8/30/13,Z9Uo6WcPikMU4mMZ,Case,Diagnosis Scan,8/23/13 0:00
+DFCI_0192,8/30/13,D9OmOGVRb7ktTNpr,Case,Selected Pre-dx Scan,11/16/12 0:00
+DFCI_0193,5/15/08,x0_MRqtf7ZAudMAX,Case,Selected Pre-dx Scan,1/9/05 0:00
+DFCI_0193,5/15/08,43iVBKZwXjgQBBV7,Case,Diagnosis Scan,5/13/08 0:00
+DFCI_0194,3/10/14,AXqqwzmLv6sbvP0B,Case,Selected Pre-dx Scan,6/8/12 0:00
+DFCI_0194,3/10/14,HvT8jpyDCsgdzKO3,Case,Diagnosis Scan,3/11/14 0:00
+DFCI_0196,1/26/17,FHY8IvGjHivhuZnI,Case,Selected Pre-dx Scan,1/10/14 0:00
+DFCI_0196,1/26/17,WuovGg8k_djb9Y_t,Case,Diagnosis Scan,1/24/17 0:00
+DFCI_0198,8/7/07,rgnD-Llm6yHMusne,Case,Selected Pre-dx Scan,3/14/06 0:00
+DFCI_0198,8/7/07,yfxxA4TwV93qVcZp,Case,Diagnosis Scan,6/29/07 0:00
+DFCI_0199,7/15/15,LBLq061erOjJoRbg,Case,Selected Pre-dx Scan,4/1/14 0:00
+DFCI_0199,7/15/15,JoUaKTZGfcyo31We,Case,Diagnosis Scan,7/14/15 0:00
+DFCI_0200,4/3/18,#NAME?,Case,Selected Pre-dx Scan,9/27/15 0:00
+DFCI_0200,4/3/18,UxQv0-baQle2vAu9,Case,Diagnosis Scan,4/1/18 0:00
+DFCI_0201,3/9/09,nXXj7XGze9ea8Z9A,Case,Selected Pre-dx Scan,10/30/08 0:00
+DFCI_0201,3/9/09,14kdtw-sKlaB0F-7,Case,Diagnosis Scan,3/30/09 0:00
+DFCI_0202,1/20/10,7bWBp6ygJSU6bCcy,Case,Selected Pre-dx Scan,7/23/06 0:00
+DFCI_0202,1/20/10,JAaQUcL61N2cW5gx,Case,Diagnosis Scan,1/20/10 0:00
+DFCI_0203,1/5/12,,Case,Selected Pre-dx Scan,8/22/11 0:00
+DFCI_0204,4/10/08,iU9pGVo1XG4oZjKR,Case,Diagnosis Scan,4/1/08 0:00
+DFCI_0204,4/10/08,k9kOXz6s3J3up8Fl,Case,Selected Pre-dx Scan,4/7/05 0:00
+DFCI_0205,6/23/14,mkQf6QgQH2wgFgjG,Case,Selected Pre-dx Scan,3/19/12 0:00
+DFCI_0205,6/23/14,0dYtnGwMMp-ClX7K,Case,Diagnosis Scan,6/10/14 0:00
+DFCI_0207,2/10/12,n824kHgBgF7AaOhc,Case,Selected Pre-dx Scan,11/25/08 0:00
+DFCI_0207,2/10/12,yW6doiXngkNlj5H8,Case,Diagnosis Scan,2/9/12 0:00
+DFCI_0208,1/15/15,YSs5zQqBQbfSZPuC,Case,Selected Pre-dx Scan,8/13/14 0:00
+DFCI_0208,1/15/15,UrRrpwkdtFvwrQ0A,Case,Diagnosis Scan,1/7/15 0:00
+DFCI_0210,1/21/15,,Case,Diagnosis Scan,1/14/15 0:00
+DFCI_0210,1/21/15,,Case,Selected Pre-dx Scan,5/8/14 0:00
+DFCI_0211,4/6/15,OaJkFgXzmzegUYxi,Case,Diagnosis Scan,3/23/15 0:00
+DFCI_0211,4/6/15,z4adxNSV0x_wQk9A,Case,Selected Pre-dx Scan,10/25/14 0:00
+DFCI_0212,10/14/16,NPcv2dg3lZpTjTcx,Case,Selected Pre-dx Scan,4/18/14 0:00
+DFCI_0212,10/14/16,A2818wNoIpV9AVA-,Case,Diagnosis Scan,10/18/16 0:00
+DFCI_0213,1/3/07,iHfLPmyTv_WfuHUp,Case,Selected Pre-dx Scan,4/15/05 0:00
+DFCI_0213,1/3/07,,Case,Diagnosis Scan,12/22/06 0:00
+DFCI_0215,3/27/18,p-8KlHNoHBlIZm0M,Case,Selected Pre-dx Scan,9/21/17 0:00
+DFCI_0215,3/27/18,R5eOmvKUIFxIq_eB,Case,Diagnosis Scan,2/2/18 0:00
+DFCI_0216,4/16/14,8M5KfUi0pkv_W5o8,Case,Diagnosis Scan,5/3/14 0:00
+DFCI_0216,4/16/14,v0gZ7KfpPbfYUulE,Case,Selected Pre-dx Scan,6/5/13 0:00
+DFCI_0217,11/11/13,R1d1ErGNuOmgNh71,Case,Diagnosis Scan,11/6/13 0:00
+DFCI_0217,11/11/13,xtrzVzwUFNBNLtg0,Case,Selected Pre-dx Scan,12/18/11 0:00
+DFCI_0218,4/20/15,T6BwLuPs8bfJKfu7,Case,Selected Pre-dx Scan,7/23/14 0:00
+DFCI_0218,4/20/15,ruuMGwWlXccCr1-v,Case,Diagnosis Scan,4/6/15 0:00
+DFCI_0219,7/7/14,Je4w7OjYnS0crY-Q,Case,Selected Pre-dx Scan,1/28/13 0:00
+DFCI_0219,7/7/14,r4q2k0mpOFA-QGX4,Case,Diagnosis Scan,7/4/14 0:00
+DFCI_0220,1/20/06,Fu3akuFX9gwV0GpF,Case,Selected Pre-dx Scan,1/28/05 0:00
+DFCI_0220,1/20/06,jAv6U7jftsiFM3X2,Case,Diagnosis Scan,1/19/06 0:00
+DFCI_0221,2/3/15,rMkFFnDE1raADLoc,Case,Diagnosis Scan,2/1/15 0:00
+DFCI_0221,2/3/15,pvD8qdeftDMZiroJ,Case,Selected Pre-dx Scan,7/22/13 0:00
+DFCI_0222,3/13/18,,Case,Diagnosis Scan,2/23/18 0:00
+DFCI_0222,3/13/18,4Ic49Y46E9wae6gE,Case,Selected Pre-dx Scan,8/26/16 0:00
+DFCI_0223,9/27/13,xTy9XkzHdMgcu8rg,Case,Selected Pre-dx Scan,11/3/11 0:00
+DFCI_0223,9/27/13,jhfkjRCv9W02fJ-S,Case,Diagnosis Scan,7/10/13 0:00
+DFCI_0224,1/25/08,NFtMDR0jilaRCHYz,Case,Selected Pre-dx Scan,4/1/07 0:00
+DFCI_0224,1/25/08,PDCccab70yQtKztj,Case,Diagnosis Scan,1/1/08 0:00
+DFCI_0225,11/25/05,oqM8iqgzOQxbQAo9,Case,Selected Pre-dx Scan,4/11/05 0:00
+DFCI_0225,11/25/05,oEpxVKt1AEt5ygR6,Case,Diagnosis Scan,11/23/05 0:00
+DFCI_0227,8/18/15,wjOEtSmo881o_tKH,Case,Selected Pre-dx Scan,6/9/15 0:00
+DFCI_0227,8/18/15,IgLw6CUZO_JksjGr,Case,Diagnosis Scan,8/14/15 0:00
+DFCI_0228,4/6/12,MYvnuG9DbRXBu9yA,Case,Selected Pre-dx Scan,4/3/08 0:00
+DFCI_0228,4/6/12,rDR-7zoeN1ty7w2X,Case,Diagnosis Scan,4/3/12 0:00
+DFCI_0230,12/15/14,4oyQNt0G8t0TFS_s,Case,Selected Pre-dx Scan,5/25/10 0:00
+DFCI_0230,12/15/14,lLzk6Q6cbdsg6o3b,Case,Diagnosis Scan,12/14/14 0:00
+DFCI_0231,4/15/14,,Case,Diagnosis Scan,4/15/14 0:00
+DFCI_0231,4/15/14,KAl2SraRwn3KIRbo,Case,Selected Pre-dx Scan,7/25/10 0:00
+DFCI_0232,4/13/15,vCMcXyrxy2wkwwSt,Case,Selected Pre-dx Scan,10/18/13 0:00
+DFCI_0232,4/13/15,YT8kgWcYSM1mSwy3,Case,Diagnosis Scan,4/11/15 0:00
+DFCI_0233,10/11/10,NUzSJ7YVBpgF1A08,Case,Selected Pre-dx Scan,3/20/09 0:00
+DFCI_0233,10/11/10,NhlPLkeNt6Iq6S3y,Case,Diagnosis Scan,10/8/10 0:00
+DFCI_0234,9/26/14,VMkzKf6orOaOxbkG,Case,Selected Pre-dx Scan,5/3/10 0:00
+DFCI_0234,9/26/14,olyeY2sn1P2Jrgcq,Case,Diagnosis Scan,9/25/14 0:00
+DFCI_0235,12/14/13,i60j_3zHlBiAal4V,Case,Diagnosis Scan,12/10/13 0:00
+DFCI_0235,12/14/13,7UCbivIgVKIIgRoS,Case,Selected Pre-dx Scan,5/23/13 0:00
+DFCI_0236,7/24/14,N96W7C0InNg7zmOd,Case,Diagnosis Scan,7/17/14 0:00
+DFCI_0236,7/24/14,YTdextgV-EmiyZZ2,Case,Selected Pre-dx Scan,2/5/08 0:00
+DFCI_0237,5/22/18,mQ7uGhX2tj-5PQlU,Case,Selected Pre-dx Scan,10/21/16 0:00
+DFCI_0237,5/22/18,NGL2mATyLXycdLe1,Case,Diagnosis Scan,5/18/18 0:00
+DFCI_0238,3/7/12,89z5uJit9CTwD-Iv,Case,Selected Pre-dx Scan,11/13/11 0:00
+DFCI_0238,3/7/12,b4HhzZOsK0fT5EMG,Case,Diagnosis Scan,3/8/12 0:00
+DFCI_0239,5/16/12,myruMbalcxqAd9hC,Case,Diagnosis Scan,4/13/12 0:00
+DFCI_0239,5/16/12,NoICdU2rb45ZMvTH,Case,Selected Pre-dx Scan,8/15/11 0:00
+DFCI_0240,12/3/12,jyZH0rTajBIB1XMw,Case,Diagnosis Scan,11/19/12 0:00
+DFCI_0240,12/3/12,9Ye1YJGPQefsarmg,Case,Selected Pre-dx Scan,5/2/11 0:00
+DFCI_0241,3/26/13,YenDBTVkJLftAgQ0,Case,Diagnosis Scan,2/6/13 0:00
+DFCI_0241,3/26/13,uJrZnC5DUku7Ordj,Case,Selected Pre-dx Scan,10/16/08 0:00
+DFCI_0242,8/9/13,0JAcp_9b-P998rVT,Case,Selected Pre-dx Scan,3/24/13 0:00
+DFCI_0242,8/9/13,TwOh3EbrAu_xRoWW,Case,Diagnosis Scan,5/31/13 0:00
+DFCI_0243,7/11/13,9b1aqNUZLencdNoV,Case,Selected Pre-dx Scan,1/24/12 0:00
+DFCI_0243,7/11/13,hYhA0D78i0CsEmhe,Case,Diagnosis Scan,6/21/13 0:00
+DFCI_0244,2/3/18,TTCp1nzNaZp-Sftc,Case,Selected Pre-dx Scan,4/15/13 0:00
+DFCI_0244,2/3/18,KCoM1qxJ2-3yQDE_,Case,Diagnosis Scan,2/3/18 0:00
+DFCI_0245,9/22/14,xSga8ocSsbCXGiD-,Case,Diagnosis Scan,8/28/14 0:00
+DFCI_0245,9/22/14,4TxZ04m0zOqTt783,Case,Selected Pre-dx Scan,8/17/13 0:00
+DFCI_0246,11/13/17,tsrFdMy2oACrSRPM,Case,Selected Pre-dx Scan,12/18/13 0:00
+DFCI_0246,11/13/17,ako0eCIGfax_B0CK,Case,Diagnosis Scan,10/19/17 0:00
+DFCI_0248,11/30/16,QODSYzTnWumRtiyu,Case,Diagnosis Scan,10/6/16 0:00
+DFCI_0248,11/30/16,ZpnlvUQjVI081JLa,Case,Selected Pre-dx Scan,7/7/16 0:00
+DFCI_0249,7/7/14,AY5DxVHKDSjDu-__,Case,Selected Pre-dx Scan,5/21/13 0:00
+DFCI_0249,7/7/14,4CJXEfaeHWsE-LPJ,Case,Diagnosis Scan,6/26/14 0:00
+DFCI_0250,10/23/14,,Case,Diagnosis Scan,9/24/14 0:00
+DFCI_0250,10/23/14,CeL4SF2gSAoGPl9Q,Case,Selected Pre-dx Scan,9/24/13 0:00
+DFCI_0251,7/13/15,4PNtFWdK4Bv3RKb8,Case,Selected Pre-dx Scan,11/18/13 0:00
+DFCI_0251,7/13/15,qEtNfzrxBRd-rqjY,Case,Diagnosis Scan,6/22/15 0:00
+DFCI_0252,11/9/15,l38PlBJn7NDR_iKz,Case,Selected Pre-dx Scan,5/30/14 0:00
+DFCI_0252,11/9/15,Dg1E5gfAQJCmcql_,Case,Diagnosis Scan,11/6/15 0:00
+DFCI_0253,11/19/15,fSLdkOTSAwawM_a8,Case,Diagnosis Scan,11/2/15 0:00
+DFCI_0253,11/19/15,RNUeZyZzSouF1pfY,Case,Selected Pre-dx Scan,8/29/13 0:00
+DFCI_0254,8/17/17,CFS76j-pcReBBT-v,Case,Selected Pre-dx Scan,6/30/14 0:00
+DFCI_0254,8/17/17,qyHCFVSDKofPBGJf,Case,Diagnosis Scan,8/17/17 0:00
+DFCI_0255,2/1/18,spuFXdfyvjYKt_YU,Case,Selected Pre-dx Scan,8/5/17 0:00
+DFCI_0255,2/1/18,2_-KEMWmkQyJO-gp,Case,Diagnosis Scan,1/23/18 0:00
+DFCI_0256,8/4/05,,Case,Diagnosis Scan,8/27/05 0:00
+DFCI_0256,8/4/05,GtUmoMcLJU12taXD,Case,Selected Pre-dx Scan,4/7/05 0:00
+DFCI_0257,2/12/18,#NAME?,Case,Diagnosis Scan,2/21/18 0:00
+DFCI_0257,2/12/18,wxl-dM6_kgbXRb_G,Case,Selected Pre-dx Scan,6/8/16 0:00
+DFCI_0258,6/28/18,waUV-MhlJ8J6MB8G,Case,Diagnosis Scan,6/26/18 0:00
+DFCI_0258,6/28/18,LIXHP-awZ5vBkdgN,Case,Selected Pre-dx Scan,9/24/15 0:00
+DFCI_0259,3/25/11,5RBZDWAz29DtiLob,Case,Diagnosis Scan,3/21/11 0:00
+DFCI_0259,3/25/11,i9wG_pu7jWWJlIXI,Case,Selected Pre-dx Scan,3/5/08 0:00
+DFCI_0260,3/30/18,nuQkIUy0Wgk9G8CH,Case,Selected Pre-dx Scan,10/27/17 0:00
+DFCI_0261,3/6/12,kBuf6EzpCKSnwjwZ,Case,Selected Pre-dx Scan,8/3/10 0:00
+DFCI_0261,3/6/12,sXl-MvuGqZE3sra4,Case,Diagnosis Scan,2/25/12 0:00
+DFCI_0262,12/10/15,Zdcj6KAOWSdSd7Kh,Case,Selected Pre-dx Scan,3/19/15 0:00
+DFCI_0262,12/10/15,XbmfxrsZ4EwTMTaP,Case,Diagnosis Scan,12/11/15 0:00
+DFCI_0263,10/11/12,gAgqnkuZNW3t4V5_,Case,Selected Pre-dx Scan,1/14/11 0:00
+DFCI_0263,10/11/12,uAHIyj2XEU1pNjmc,Case,Diagnosis Scan,9/26/12 0:00
+DFCI_0265,11/2/15,,Case,Selected Pre-dx Scan,7/10/12 0:00
+DFCI_0265,11/2/15,rFgpHFWPW_HREOna,Case,Diagnosis Scan,11/11/15 0:00
+DFCI_0266,5/18/15,7OfhX9cNRWhxYem6,Case,Diagnosis Scan,5/17/15 0:00
+DFCI_0266,5/18/15,b-vB-U-04_oUNP8O,Case,Selected Pre-dx Scan,4/22/13 0:00
+DFCI_0267,2/3/17,469ELy87gNAwHx2O,Case,Selected Pre-dx Scan,10/16/15 0:00
+DFCI_0267,2/3/17,3LltmxAWTOtLvqte,Case,Diagnosis Scan,1/31/17 0:00
+DFCI_0268,12/17/14,,Case,Selected Pre-dx Scan,10/1/14 0:00
+DFCI_0268,12/17/14,,Case,Diagnosis Scan,10/22/14 0:00
+DFCI_0269,8/17/07,qM_rrfpy6zuqTeRx,Case,Serial Pre-dx Scan,6/26/06 0:00
+DFCI_0269,8/17/07,bCGGdXokyBhEIuFQ,Case,Diagnosis Scan,9/16/07 0:00
+DFCI_0269,8/17/07,#NAME?,Case,Serial Pre-dx Scan,8/25/06 0:00
+DFCI_0269,8/17/07,MHldktWYS7UXgjlh,Case,Serial Pre-dx Scan,7/12/06 0:00
+DFCI_0269,8/17/07,9wQc2_l8nduSCpgv,Case,Selected Pre-dx Scan,7/5/06 0:00
+DFCI_0270,5/10/12,nLXQzmuUiSNxfsvE,Case,Serial Pre-dx Scan,5/22/09 0:00
+DFCI_0270,5/10/12,JzAwjYze8GQUtwRD,Case,Serial Pre-dx Scan,10/25/07 0:00
+DFCI_0270,5/10/12,9e6eTUhzFHrQ-rhK,Case,Selected Pre-dx Scan,11/30/10 0:00
+DFCI_0270,5/10/12,1Z_AGHwk_1e68y3G,Case,Diagnosis Scan,5/7/12 0:00
+DFCI_0271,3/16/17,ih4heDiMEVOQ7bjD,Case,Selected Pre-dx Scan,6/3/14 0:00
+DFCI_0271,3/16/17,2SywnE4ETPWNthmd,Case,Serial Pre-dx Scan,7/6/12 0:00
+DFCI_0271,3/16/17,TmxIOVSImvSmmYzx,Case,Diagnosis Scan,3/16/17 0:00
+DFCI_0271,3/16/17,p_k96zchTw5JASF9,Case,Serial Pre-dx Scan,1/25/17 0:00
+DFCI_0271,3/16/17,EcSkPhDymMA20OVp,Case,Serial Pre-dx Scan,9/6/14 0:00
+DFCI_0272,7/18/18,,Case,Diagnosis Scan,7/11/18 0:00
+DFCI_0272,7/18/18,EYIIxnUOTC39s1WM,Case,Serial Pre-dx Scan,7/30/14 0:00
+DFCI_0272,7/18/18,wHX2hKXCjebRLTZU,Case,Selected Pre-dx Scan,12/21/15 0:00
+DFCI_0273,5/28/09,X6_BTkmUSFV676WW,Case,Selected Pre-dx Scan,1/29/09 0:00
+DFCI_0273,5/28/09,Q-MEFOQ5cPbq-E-d,Case,Serial Pre-dx Scan,7/17/08 0:00
+DFCI_0273,5/28/09,fQK1L1YYItTztJG9,Case,Diagnosis Scan,5/26/09 0:00
+DFCI_0274,4/17/13,lC2ulpkmkgMmdnPA,Case,Serial Pre-dx Scan,9/10/12 0:00
+DFCI_0274,4/17/13,vs8nIsTOK6frcd2q,Case,Diagnosis Scan,4/30/13 0:00
+DFCI_0274,4/17/13,NtFK6ZPirxYTyaPR,Case,Serial Pre-dx Scan,11/24/12 0:00
+DFCI_0274,4/17/13,4Vgd3IEexlKJOTyI,Case,Selected Pre-dx Scan,9/29/12 0:00
+DFCI_0274,4/17/13,u_3QF80oxj1byHWB,Case,Serial Pre-dx Scan,10/13/12 0:00
+DFCI_0275,9/28/10,Js7bKkUT3SvXXe1k,Case,Diagnosis Scan,9/28/10 0:00
+DFCI_0275,9/28/10,hsOt0y_QO65FCmg7,Case,Selected Pre-dx Scan,5/15/08 0:00
+DFCI_0275,9/28/10,lUpWdvFnOhMkBzLi,Case,Serial Pre-dx Scan,10/18/05 0:00
+DFCI_0275,9/28/10,5Go9LJgUlkfwVQpm,Case,Serial Pre-dx Scan,6/14/06 0:00
+DFCI_0276,12/5/08,OK-KQqDhemy4rr9K,Case,Diagnosis Scan,12/22/08 0:00
+DFCI_0276,12/5/08,zUAT-iPPnIuHOtBd,Case,Serial Pre-dx Scan,9/29/06 0:00
+DFCI_0276,12/5/08,2qstBf8wFdqFYpyn,Case,Selected Pre-dx Scan,3/3/06 0:00
+DFCI_0276,12/5/08,99qg78sS5EUCmCGW,Case,Serial Pre-dx Scan,8/1/08 0:00
+DFCI_0277,11/24/09,,Case,Selected Pre-dx Scan,5/29/08 0:00
+DFCI_0277,11/24/09,QDCRvEleZ_OhJuqI,Case,Serial Pre-dx Scan,8/2/07 0:00
+DFCI_0277,11/24/09,YbdLdtmg1aKGnlue,Case,Serial Pre-dx Scan,10/14/07 0:00
+DFCI_0277,11/24/09,tq3keQez-u7ThN5r,Case,Serial Pre-dx Scan,8/12/07 0:00
+DFCI_0277,11/24/09,QAkSpDx_bIa_8-vh,Case,Diagnosis Scan,11/24/09 0:00
+DFCI_0278,7/18/12,,Case,Diagnosis Scan,7/20/12 0:00
+DFCI_0278,7/18/12,qnefqFinQnfploJG,Case,Selected Pre-dx Scan,6/25/08 0:00
+DFCI_0278,7/18/12,C2HtZqsh5oX7iMH2,Case,Serial Pre-dx Scan,5/26/12 0:00
+DFCI_0279,5/29/08,e_m11GVfR9UjGWRQ,Case,Serial Pre-dx Scan,1/30/07 0:00
+DFCI_0279,5/29/08,4K0xBCfZ42NQqAgz,Case,Diagnosis Scan,5/24/08 0:00
+DFCI_0279,5/29/08,fQ1W_xkplZ9B7UYr,Case,Selected Pre-dx Scan,1/17/07 0:00
+DFCI_0280,3/26/08,nOprpHkjWGgub48R,Case,Diagnosis Scan,3/25/08 0:00
+DFCI_0280,3/26/08,Affz2JxwkYLsvUCQ,Case,Selected Pre-dx Scan,4/16/06 0:00
+DFCI_0280,3/26/08,REmWMp3yfi_G9qZN,Case,Serial Pre-dx Scan,8/5/06 0:00
+DFCI_0280,3/26/08,U9A_0B2C2jAY3zm8,Case,Serial Pre-dx Scan,6/11/06 0:00
+DFCI_0280,3/26/08,vv2LzKsjKMpSGhrH,Case,Serial Pre-dx Scan,3/6/08 0:00
+DFCI_0281,7/12/16,TYq9G-WEXI2CpN96,Case,Selected Pre-dx Scan,9/17/12 0:00
+DFCI_0281,7/12/16,5v5iDtz5z_sq2I2H,Case,Diagnosis Scan,7/9/16 0:00
+DFCI_0281,7/12/16,pJIoouBzNNtxGYjY,Case,Serial Pre-dx Scan,1/22/15 0:00
+DFCI_0282,9/22/17,DiZh6HO5QSyCnSd_,Case,Selected Pre-dx Scan,12/19/12 0:00
+DFCI_0282,9/22/17,ub_6zWcwqXvrU0mJ,Case,Serial Pre-dx Scan,7/2/17 0:00
+DFCI_0282,9/22/17,lG8OuZ5XlrF_-IuF,Case,Diagnosis Scan,9/1/17 0:00
+DFCI_0283,3/6/18,qYhWFVXVB3VozDwP,Case,Serial Pre-dx Scan,2/18/18 0:00
+DFCI_0283,3/6/18,Bgxo53Res9hQ_rp8,Case,Diagnosis Scan,3/1/18 0:00
+DFCI_0283,3/6/18,e0afok5xXu8fhBMH,Case,Selected Pre-dx Scan,2/27/15 0:00
+DFCI_0284,1/20/09,,Case,Selected Pre-dx Scan,5/18/07 0:00
+DFCI_0284,1/20/09,zEQYnQaXTM6omHoJ,Case,Serial Pre-dx Scan,5/17/06 0:00
+DFCI_0284,1/20/09,a3Wc3AsboNEtZpE6,Case,Diagnosis Scan,1/22/09 0:00
+DFCI_0285,6/26/08,,Case,Serial Pre-dx Scan,4/1/08 0:00
+DFCI_0285,6/26/08,fQdXIHu7weH-0CCJ,Case,Diagnosis Scan,7/11/08 0:00
+DFCI_0285,6/26/08,AiqyuhhEoLkSJJ7A,Case,Selected Pre-dx Scan,8/10/06 0:00
+DFCI_0286,2/10/12,3-5rBDfyMph3W-G7,Case,Selected Pre-dx Scan,9/7/10 0:00
+DFCI_0286,2/10/12,sYiI-LRa2-d-Sbee,Case,Diagnosis Scan,2/8/12 0:00
+DFCI_0286,2/10/12,#NAME?,Case,Serial Pre-dx Scan,1/31/11 0:00
+DFCI_0286,2/10/12,CTcGLsnXiVthxepw,Case,Serial Pre-dx Scan,4/25/11 0:00
+DFCI_0287,5/18/16,F8Kirgg4hyWtST-L,Case,Diagnosis Scan,5/5/16 0:00
+DFCI_0287,5/18/16,QGEo-Axk4wHQXHj-,Case,Serial Pre-dx Scan,4/24/13 0:00
+DFCI_0287,5/18/16,vcydN8CZAdFMmTIV,Case,Selected Pre-dx Scan,10/15/15 0:00
+DFCI_0288,8/15/18,c8AyTE4vHGqxRwc3,Case,Diagnosis Scan,7/20/18 0:00
+DFCI_0288,8/15/18,zrSmz0lSL3FUGMw9,Case,Selected Pre-dx Scan,4/24/13 0:00
+DFCI_0289,5/18/18,,Case,Diagnosis Scan,5/12/18 0:00
+DFCI_0289,5/18/18,FKPYs1RpjcBCIPcM,Case,Selected Pre-dx Scan,7/25/13 0:00
+DFCI_0289,5/18/18,5GrNc63um3GJc1Yp,Case,Serial Pre-dx Scan,6/30/17 0:00
+DFCI_0289,5/18/18,rA1NVPUXdm_1YfSG,Case,Serial Pre-dx Scan,8/11/17 0:00
+DFCI_0290,1/12/09,,Case,Serial Pre-dx Scan,8/13/06 0:00
+DFCI_0290,1/12/09,9kFWgH70A4_NSm-L,Case,Diagnosis Scan,12/16/08 0:00
+DFCI_0290,1/12/09,HthhSTLxPKX-D59T,Case,Serial Pre-dx Scan,2/26/08 0:00
+DFCI_0290,1/12/09,nzJPxVgqN_O8uI9m,Case,Selected Pre-dx Scan,9/19/07 0:00
+DFCI_0290,1/12/09,b-AXtCVCTmXY0M_3,Case,Serial Pre-dx Scan,10/2/06 0:00
+DFCI_0291,4/11/18,,Case,Selected Pre-dx Scan,7/30/13 0:00
+DFCI_0291,4/11/18,6WtB-m2UwWBgs2Xz,Case,Diagnosis Scan,3/30/18 0:00
+DFCI_0291,4/11/18,r4HUXxQA_1r1X4B7,Case,Serial Pre-dx Scan,2/6/16 0:00
+DFCI_0292,6/13/14,oofxwPRabzfiRWc7,Case,Serial Pre-dx Scan,7/17/12 0:00
+DFCI_0292,6/13/14,QJNTnB1AXoaD15TR,Case,Selected Pre-dx Scan,9/18/12 0:00
+DFCI_0292,6/13/14,L-sx23g3xAzlReGm,Case,Diagnosis Scan,7/9/14 0:00
+DFCI_0293,4/7/11,,Case,Selected Pre-dx Scan,10/9/07 0:00
+DFCI_0293,4/7/11,rmTfM73-RYxAE1lU,Case,Serial Pre-dx Scan,1/15/09 0:00
+DFCI_0293,4/7/11,eJ71S4zUmVnluoJX,Case,Serial Pre-dx Scan,11/22/08 0:00
+DFCI_0293,4/7/11,2TVM5UID8gwTuHKP,Case,Diagnosis Scan,4/8/11 0:00
+DFCI_0294,7/7/15,,Case,Serial Pre-dx Scan,4/4/11 0:00
+DFCI_0294,7/7/15,ps0QLaYBOLggrTS9,Case,Serial Pre-dx Scan,1/7/14 0:00
+DFCI_0294,7/7/15,JcRzDJP89xOiHA3n,Case,Selected Pre-dx Scan,6/24/11 0:00
+DFCI_0294,7/7/15,zVpXRLOiDnHWOs4Q,Case,Serial Pre-dx Scan,4/29/11 0:00
+DFCI_0294,7/7/15,nhVO_STuK9o_6pi9,Case,Diagnosis Scan,6/29/15 0:00
+DFCI_0295,5/3/11,9eFjtmsQj57OmrvB,Case,Serial Pre-dx Scan,4/7/10 0:00
+DFCI_0295,5/3/11,K9xgHHkoZw6hmM13,Case,Selected Pre-dx Scan,12/1/10 0:00
+DFCI_0295,5/3/11,Ith04QbYOf8RiT1X,Case,Serial Pre-dx Scan,1/4/11 0:00
+DFCI_0295,5/3/11,gq2lcUJg3hbVqgDQ,Case,Diagnosis Scan,4/13/11 0:00
+DFCI_0295,5/3/11,GYXCT0XFqWb9FXZJ,Case,Serial Pre-dx Scan,11/29/10 0:00
+DFCI_0296,9/18/14,6Fl-ruPRuKdvqkAG,Case,Serial Pre-dx Scan,1/19/12 0:00
+DFCI_0296,9/18/14,uc6kKTdDuLED1c_l,Case,Selected Pre-dx Scan,7/15/12 0:00
+DFCI_0296,9/18/14,uCikNwQ01pDDOh2b,Case,Serial Pre-dx Scan,1/17/12 0:00
+DFCI_0296,9/18/14,g39qqDqx-pkdrLwa,Case,Diagnosis Scan,9/10/14 0:00
+DFCI_0297,9/27/12,,Case,Diagnosis Scan,9/13/12 0:00
+DFCI_0297,9/27/12,tjqp9KHjDLD0rJt0,Case,Selected Pre-dx Scan,2/10/11 0:00
+DFCI_0297,9/27/12,zLbH2cp9riDPIH6N,Case,Serial Pre-dx Scan,2/22/08 0:00
+DFCI_0298,8/14/18,0fm55eRPPW-hm3I7,Case,Diagnosis Scan,6/21/18 0:00
+DFCI_0298,8/14/18,ksAg0iEKsOa2n0sA,Case,Serial Pre-dx Scan,9/19/16 0:00
+DFCI_0298,8/14/18,,Case,Selected Pre-dx Scan,1/28/14 0:00
+DFCI_0298,8/14/18,2jq8DdkgOhCWqA7e,Case,Serial Pre-dx Scan,8/24/15 0:00
+DFCI_0298,8/14/18,CoSzrQj5PloyZ8HZ,Case,Serial Pre-dx Scan,7/29/14 0:00
+DFCI_0299,10/5/15,wm9dBWg3aSXH-cF3,Case,Selected Pre-dx Scan,12/10/12 0:00
+DFCI_0299,10/5/15,e1Qh8afI8HEsX1t_,Case,Diagnosis Scan,6/27/15 0:00
+DFCI_0300,8/30/17,_t48XD1q57NWkY5m,Case,Diagnosis Scan,8/4/17 0:00
+DFCI_0300,8/30/17,WmYKl42IOM26Ep_M,Case,Selected Pre-dx Scan,1/4/14 0:00
+DFCI_0301,12/15/05,tV4GR1J_HhLlXRIH,Case,Selected Pre-dx Scan,1/20/05 0:00
+DFCI_0301,12/15/05,MVvJ2rhP37-xlpTA,Case,Diagnosis Scan,12/13/05 0:00
+DFCI_0302,4/16/07,9Dfwn1lIGkbfO8BC,Case,Selected Pre-dx Scan,5/10/05 0:00
+DFCI_0302,4/16/07,ueSaHyMNdy0AJuCG,Case,Serial Pre-dx Scan,7/11/06 0:00
+DFCI_0302,4/16/07,kdVi3lW6dUZVCzRW,Case,Diagnosis Scan,4/15/07 0:00
+DFCI_0302,4/16/07,0JIwGJSL9cpftvbE,Case,Serial Pre-dx Scan,6/1/06 0:00
+DFCI_0302,4/16/07,zpHf7pxfJ4yQdhTj,Case,Serial Pre-dx Scan,7/10/06 0:00
+DFCI_0303,9/22/10,,Case,Serial Pre-dx Scan,1/26/10 0:00
+DFCI_0303,9/22/10,krA96F8oC3tvaX2f,Case,Serial Pre-dx Scan,6/2/09 0:00
+DFCI_0303,9/22/10,UpFL2ogcGLfm-FRx,Case,Selected Pre-dx Scan,11/24/09 0:00
+DFCI_0303,9/22/10,fOkNJb6MZrDOCnVe,Case,Serial Pre-dx Scan,8/10/09 0:00
+DFCI_0303,9/22/10,g2FYwLDQJ7GARmYE,Case,Diagnosis Scan,9/12/10 0:00
+DFCI_0304,10/30/09,3kCIFJZU3hlYxSUS,Case,Diagnosis Scan,10/14/09 0:00
+DFCI_0304,10/30/09,byfNOuMMkHR3V8eM,Case,Serial Pre-dx Scan,6/23/06 0:00
+DFCI_0304,10/30/09,A3F0HVAmQ4aUOeyW,Case,Selected Pre-dx Scan,6/3/05 0:00
+DFCI_0305,10/23/15,,Case,Selected Pre-dx Scan,4/10/15 0:00
+DFCI_0305,10/23/15,IzjEjehKFQA3S2Hy,Case,Serial Pre-dx Scan,8/21/15 0:00
+DFCI_0305,10/23/15,3RRzQnRiUqd6aHMY,Case,Serial Pre-dx Scan,6/9/15 0:00
+DFCI_0305,10/23/15,0SQSexBpk-4P7qns,Case,Diagnosis Scan,9/21/15 0:00
+DFCI_0306,1/19/18,,Case,Serial Pre-dx Scan,3/4/13 0:00
+DFCI_0306,1/19/18,4QDRrjOMl2fj9UNp,Case,Serial Pre-dx Scan,2/6/13 0:00
+DFCI_0306,1/19/18,W0lQ-AVgsWW21n8j,Case,Serial Pre-dx Scan,11/10/14 0:00
+DFCI_0306,1/19/18,U8fDDAw3uslzzEn9,Case,Selected Pre-dx Scan,8/20/16 0:00
+DFCI_0306,1/19/18,_tFBivbpkrnGjF-W,Case,Diagnosis Scan,1/9/18 0:00
+DFCI_0307,9/9/12,VgqlMfisIqcJDwtY,Case,Diagnosis Scan,9/5/12 0:00
+DFCI_0307,9/9/12,0jbOglSPQfJp2AlC,Case,Serial Pre-dx Scan,8/30/11 0:00
+DFCI_0307,9/9/12,_J6xLEjIsJdqggqd,Case,Selected Pre-dx Scan,11/10/11 0:00
+DFCI_0310,3/26/10,,Case,Selected Pre-dx Scan,8/23/07 0:00
+DFCI_0310,3/26/10,,Case,Diagnosis Scan,3/16/10 0:00
+DFCI_0310,3/26/10,dBjth7Sqc_80WK0M,Case,Serial Pre-dx Scan,9/6/06 0:00
+DFCI_0310,3/26/10,78uXZ1GzLVENceR6,Case,Serial Pre-dx Scan,8/26/06 0:00
+DFCI_0310,3/26/10,8scX0oWZ3RxkyV10,Case,Serial Pre-dx Scan,9/23/08 0:00
+DFCI_0311,6/7/06,0rWsVG_5FzB4Ckwr,Case,Selected Pre-dx Scan,3/29/06 0:00
+DFCI_0311,6/7/06,y1md73f3VJyh5pJs,Case,Diagnosis Scan,5/25/06 0:00
+DFCI_0311,6/7/06,DKgJc8txrlThG1TJ,Case,Serial Pre-dx Scan,4/7/06 0:00
+DFCI_0313,7/2/09,wpbg2TOaehaDH7WE,Case,Serial Pre-dx Scan,11/24/08 0:00
+DFCI_0313,7/2/09,VSTJp9HVYPYFO2XR,Case,Selected Pre-dx Scan,9/23/08 0:00
+DFCI_0313,7/2/09,SpvMAUqH6VkZv6Kw,Case,Serial Pre-dx Scan,8/24/08 0:00
+DFCI_0313,7/2/09,SBxG77FVdC41765V,Case,Serial Pre-dx Scan,8/21/08 0:00
+DFCI_0313,7/2/09,VqsogHb29lHYJ8Wd,Case,Diagnosis Scan,6/24/09 0:00
+DFCI_0314,3/6/12,TFg9CHCJNyzOZjAg,Case,Selected Pre-dx Scan,6/1/09 0:00
+DFCI_0314,3/6/12,lxpgffWPeCQzdrIo,Case,Diagnosis Scan,2/24/12 0:00
+DFCI_0314,3/6/12,GxINULBmDs7B_404,Case,Serial Pre-dx Scan,8/19/07 0:00
+DFCI_0315,3/11/08,A3QfTtH_gEcRRElX,Case,Diagnosis Scan,3/12/08 0:00
+DFCI_0315,3/11/08,bLm7jQSUMpWO4GsD,Case,Selected Pre-dx Scan,6/1/07 0:00
+DFCI_0316,5/14/13,23jlota0V6-QPYEN,Case,Selected Pre-dx Scan,3/24/11 0:00
+DFCI_0316,5/14/13,rirUdrxrD2wn1CzT,Case,Serial Pre-dx Scan,2/9/10 0:00
+DFCI_0316,5/14/13,37ErGmFEdU6IccKQ,Case,Serial Pre-dx Scan,12/10/08 0:00
+DFCI_0316,5/14/13,YxrEbrwWdUE1XDWG,Case,Diagnosis Scan,5/8/13 0:00
+DFCI_0317,2/5/09,6rhp6Swf3sgctRVv,Case,Selected Pre-dx Scan,8/30/05 0:00
+DFCI_0317,2/5/09,fl0WelU8B5BEGOwo,Case,Serial Pre-dx Scan,1/23/08 0:00
+DFCI_0317,2/5/09,Tb3WmR9hf2EVNV97,Case,Diagnosis Scan,1/13/09 0:00
+DFCI_0318,5/11/17,xk6rawY9K_jSffdT,Case,Serial Pre-dx Scan,11/15/16 0:00
+DFCI_0318,5/11/17,SsT_jkoxwWhyOCJW,Case,Selected Pre-dx Scan,8/15/16 0:00
+DFCI_0318,5/11/17,6KwrPoXBKXqKTruQ,Case,Diagnosis Scan,5/2/17 0:00
+DFCI_0319,8/14/15,nxrMf-DiZ-kf8TKe,Case,Diagnosis Scan,7/29/15 0:00
+DFCI_0319,8/14/15,KDYmhq_NnInuqScV,Case,Serial Pre-dx Scan,7/5/15 0:00
+DFCI_0319,8/14/15,LfJXrAhUsqe2SvfJ,Case,Selected Pre-dx Scan,1/5/15 0:00
+DFCI_0320,4/7/10,jXuJoGJaq3m0_1xX,Case,Diagnosis Scan,4/15/10 0:00
+DFCI_0320,4/7/10,eGSaB2UzZsflnEDq,Case,Serial Pre-dx Scan,5/28/09 0:00
+DFCI_0320,4/7/10,taUUioeoe_Zr7EsV,Case,Serial Pre-dx Scan,8/13/09 0:00
+DFCI_0320,4/7/10,AeAsBkwDpT49mI2_,Case,Selected Pre-dx Scan,6/6/07 0:00
+DFCI_0321,4/28/18,,Case,Selected Pre-dx Scan,5/5/13 0:00
+DFCI_0321,4/28/18,sOjad6Ri5Yz2fwxL,Case,Diagnosis Scan,4/21/18 0:00
+DFCI_0322,9/30/16,Dt7tacDzxSE6_qJt,Case,Diagnosis Scan,8/2/16 0:00
+DFCI_0322,9/30/16,Ch0M_e4XK74OC5OR,Case,Selected Pre-dx Scan,11/12/14 0:00
+DFCI_0322,9/30/16,b3zNfW1GNbLX_YMF,Case,Serial Pre-dx Scan,11/13/13 0:00
+DFCI_0322,9/30/16,2GARW9DczTApaobN,Case,Serial Pre-dx Scan,6/5/13 0:00
+DFCI_0322,9/30/16,Ad1KDGkiksymHqjF,Case,Serial Pre-dx Scan,11/28/12 0:00
+DFCI_0323,12/2/16,BSd86oys9O9ZRL5_,Case,Diagnosis Scan,11/10/16 0:00
+DFCI_0323,12/2/16,AYe4UpyQ9s26P2dz,Case,Serial Pre-dx Scan,8/21/16 0:00
+DFCI_0323,12/2/16,5-q8v4TngUYSFRQV,Case,Selected Pre-dx Scan,7/29/16 0:00
+DFCI_0324,12/12/12,S2LuX4gRSQDSSKRv,Case,Serial Pre-dx Scan,6/6/10 0:00
+DFCI_0324,12/12/12,1EFnySACsUjBwV8l,Case,Selected Pre-dx Scan,2/5/10 0:00
+DFCI_0324,12/12/12,2W4Bqf8_hO0NcKkZ,Case,Diagnosis Scan,10/31/12 0:00
+DFCI_0325,5/2/14,tdgVgWb67UPGLVp8,Case,Serial Pre-dx Scan,6/10/10 0:00
+DFCI_0325,5/2/14,lleQGHwhxSMzlq4J,Case,Selected Pre-dx Scan,11/24/10 0:00
+DFCI_0325,5/2/14,wC4dGC3zPVZYrL4M,Case,Diagnosis Scan,5/1/14 0:00
+DFCI_0326,7/1/15,9pa1Bf488jnMR0tg,Case,Diagnosis Scan,6/25/15 0:00
+DFCI_0326,7/1/15,TT_pQpfzx1CyRWZm,Case,Selected Pre-dx Scan,6/13/14 0:00
+DFCI_0327,3/8/18,DPRAlmdhsYhnCUlm,Case,Diagnosis Scan,3/23/18 0:00
+DFCI_0327,3/8/18,kMDr_vfQrEFw4_9o,Case,Selected Pre-dx Scan,12/20/17 0:00
+DFCI_0328,10/5/11,A58I8-pqARZbzSxt,Case,Selected Pre-dx Scan,6/28/11 0:00
+DFCI_0328,10/5/11,foDc0qe_lweEL2Zi,Case,Serial Pre-dx Scan,6/24/11 0:00
+DFCI_0328,10/5/11,uGzS3uxnZN-bd1sM,Case,Diagnosis Scan,10/5/11 0:00
+DFCI_0328,10/5/11,ndav3clsoIEwxVAQ,Case,Serial Pre-dx Scan,7/14/11 0:00
+DFCI_0329,11/18/11,ZpbbqjE2Zk9m3Vnp,Case,Selected Pre-dx Scan,11/11/09 0:00
+DFCI_0329,11/18/11,65ADZi60Sip8IeSM,Case,Diagnosis Scan,11/12/11 0:00
+DFCI_0330,5/3/11,lmnJT4btGhR0wTOJ,Case,Selected Pre-dx Scan,4/27/10 0:00
+DFCI_0330,5/3/11,5KMw1UZIdIRj8cTZ,Case,Diagnosis Scan,5/17/11 0:00
+DFCI_0330,5/3/11,iuJstClAli7xhb0M,Case,Serial Pre-dx Scan,1/2/07 0:00
+DFCI_0330,5/3/11,ix2iZ2C--Kpier1L,Case,Serial Pre-dx Scan,10/5/06 0:00
+DFCI_0330,5/3/11,PlK8INajuErx_-rX,Case,Serial Pre-dx Scan,5/9/06 0:00
+DFCI_0331,1/10/17,4Ym6AGSQG3Kym6-K,Case,Diagnosis Scan,12/28/16 0:00
+DFCI_0331,1/10/17,mt5Ibt_wS5dAD46c,Case,Selected Pre-dx Scan,4/19/12 0:00
+DFCI_0332,7/31/13,dww8IiEA8vy3MtYi,Case,Selected Pre-dx Scan,9/16/12 0:00
+DFCI_0332,7/31/13,capl7dDAKeZNMJk_,Case,Serial Pre-dx Scan,5/2/10 0:00
+DFCI_0332,7/31/13,1I7D0ZA_lWuLMmUF,Case,Diagnosis Scan,7/26/13 0:00
+DFCI_0333,9/26/12,CYpa1uTyY88lVsat,Case,Diagnosis Scan,8/29/12 0:00
+DFCI_0333,9/26/12,5EJgtAmP5oVvEof9,Case,Selected Pre-dx Scan,10/28/11 0:00
+DFCI_0334,2/24/17,VCTPDI4vt232ZHD1,Case,Serial Pre-dx Scan,8/19/16 0:00
+DFCI_0334,2/24/17,bV7ceRe01pNrIcZ1,Case,Diagnosis Scan,3/9/17 0:00
+DFCI_0334,2/24/17,SnVIJJImGSyWris7,Case,Serial Pre-dx Scan,12/9/16 0:00
+DFCI_0334,2/24/17,qomN9SxVu1RQ_VJj,Case,Selected Pre-dx Scan,10/19/16 0:00
+DFCI_0334,2/24/17,A6GnKEENELM2RAAE,Case,Serial Pre-dx Scan,11/30/16 0:00
+DFCI_0336,4/30/13,sEg6AiRUYwSu63Ou,Case,Diagnosis Scan,4/24/13 0:00
+DFCI_0336,4/30/13,WJ3cBDPB0gKh24Ta,Case,Serial Pre-dx Scan,3/15/13 0:00
+DFCI_0336,4/30/13,9k6AgTJEN6QT6qto,Case,Selected Pre-dx Scan,1/28/13 0:00
+DFCI_0337,12/22/14,,Case,Diagnosis Scan,9/2/14 0:00
+DFCI_0337,12/22/14,_NcjEXCS3tYsHasA,Case,Selected Pre-dx Scan,11/29/12 0:00
+DFCI_0337,12/22/14,fi86j5xrzLRMY07u,Case,Serial Pre-dx Scan,3/21/11 0:00
+DFCI_0338,2/4/13,Kh9d4IJmUtmCYMD2,Case,Serial Pre-dx Scan,12/11/12 0:00
+DFCI_0338,2/4/13,BrtXn2YPNDNWbL5-,Case,Diagnosis Scan,1/29/13 0:00
+DFCI_0338,2/4/13,vIG5GZvpCwXzaqle,Case,Selected Pre-dx Scan,11/6/12 0:00
+DFCI_0339,7/31/14,,Case,Diagnosis Scan,7/25/14 0:00
+DFCI_0339,7/31/14,9kRWIaSO2TOGJ96F,Case,Serial Pre-dx Scan,9/25/11 0:00
+DFCI_0339,7/31/14,hMfowQc95Il3s9gR,Case,Selected Pre-dx Scan,11/7/12 0:00
+DFCI_0339,7/31/14,KAeacMr-3jMNwnJ1,Case,Serial Pre-dx Scan,4/28/14 0:00
+DFCI_0339,7/31/14,QPbo6QI_zkHKxkFq,Case,Serial Pre-dx Scan,9/29/11 0:00
+DFCI_0341,6/24/15,AeE35-MSdSgHo6p5,Case,Selected Pre-dx Scan,7/5/11 0:00
+DFCI_0341,6/24/15,i5XTVUU5buDxJo1D,Case,Diagnosis Scan,6/19/15 0:00
+DFCI_0342,3/28/16,,Case,Selected Pre-dx Scan,4/7/14 0:00
+DFCI_0342,3/28/16,ztY4Uo9dq4Y9emTk,Case,Diagnosis Scan,3/26/16 0:00
+DFCI_0343,7/31/15,5EkjBECspI-SPcNM,Case,Serial Pre-dx Scan,8/12/13 0:00
+DFCI_0343,7/31/15,3WJULboYia7hD_Fi,Case,Selected Pre-dx Scan,8/20/12 0:00
+DFCI_0343,7/31/15,5mF-It-RXZNyl6ol,Case,Diagnosis Scan,7/12/15 0:00
+DFCI_0344,12/29/14,Vi4BsHWg56xyHTUA,Case,Serial Pre-dx Scan,10/1/08 0:00
+DFCI_0344,12/29/14,SAn2RGTqs9O2aOgu,Case,Diagnosis Scan,12/26/14 0:00
+DFCI_0344,12/29/14,nXZmu0FURv3dpm9c,Case,Serial Pre-dx Scan,11/16/10 0:00
+DFCI_0344,12/29/14,"1e544d47f1fd4bc4    VGJo0TYKKsiXN4fb
+1e544d47f1fd4bc4    VGJo0TYKKsiXN4fb
+Name: RetrievedImageUID_updated, dtype: object",Case,Serial Pre-dx Scan,1/23/13 0:00
+DFCI_0344,12/29/14,"1e544d47f1fd4bc4    VGJo0TYKKsiXN4fb
+1e544d47f1fd4bc4    VGJo0TYKKsiXN4fb
+Name: RetrievedImageUID_updated, dtype: object",Case,Selected Pre-dx Scan,1/26/13 0:00
+DFCI_0345,3/2/16,2oubf1nLWsDdQUH4,Case,Selected Pre-dx Scan,10/26/15 0:00
+DFCI_0345,3/2/16,8UXvSmVjpLsclv1j,Case,Diagnosis Scan,2/1/16 0:00
+DFCI_0346,12/20/16,GFECs5xiItTZtzUB,Case,Selected Pre-dx Scan,7/28/15 0:00
+DFCI_0346,12/20/16,X5UDVALYBtf1V7M6,Case,Diagnosis Scan,12/12/16 0:00
+DFCI_0346,12/20/16,vvGsfqNrWdD7-Ig1,Case,Serial Pre-dx Scan,10/30/15 0:00
+DFCI_0347,,WDDvghhiOZMP_w17,Control,Control,11/27/12 0:00
+DFCI_0348,,aqJt8G2M7hITR-h0,Control,Control,4/13/12 0:00
+DFCI_0349,,r1__gWiWL5TVN2Sa,Control,Control,8/4/12 0:00
+DFCI_0350,,IT4QhD8XCLuD2yzu,Control,Control,3/20/14 0:00
+DFCI_0351,,oAS25IS4QuQ6qAem,Control,Control,9/16/14 0:00
+DFCI_0352,,Ed6X7biwZ_ZDgPKp,Control,Control,11/23/12 0:00
+DFCI_0353,,W4IDdlDPu0BzIWm2,Control,Control,4/2/09 0:00
+DFCI_0354,,USW_CY4es7Pxnbbs,Control,Control,12/21/12 0:00
+DFCI_0355,,o5VaENdBIkJHdLFm,Control,Control,10/22/14 0:00
+DFCI_0356,,DgyvHXdOKEIabJdC,Control,Control,6/19/13 0:00
+DFCI_0357,,gZHvx3Rjkxp9Jyl5,Control,Control,1/20/12 0:00
+DFCI_0358,,xczXY4ek6TXI5CDX,Control,Control,11/22/11 0:00
+DFCI_0359,,4dEE9oCtmEJCxAg0,Control,Control,9/12/14 0:00
+DFCI_0360,,hTKicIlKDVIBX_t3,Control,Control,6/11/14 0:00
+DFCI_0361,,XMAs3UKicyqZ0zYI,Control,Control,7/17/15 0:00
+DFCI_0362,,tioEjTpVbIuFYmt8,Control,Control,4/4/12 0:00
+DFCI_0363,,bCAtGn23Bx6LFr7H,Control,Control,4/1/14 0:00
+DFCI_0364,,QjhpBy5s6qIqGnvo,Control,Control,3/8/10 0:00
+DFCI_0365,,S-kReOAZR1lsy9Di,Control,Control,8/23/12 0:00
+DFCI_0366,,eoTgRhPdToucE8VG,Control,Control,7/3/13 0:00
+DFCI_0368,,KfmTH9nTpJ-aU-9Q,Control,Control,8/12/14 0:00
+DFCI_0369,,acc4f7981a2b6ce6,Control,Control,9/14/11 0:00
+DFCI_0370,,7Ef4mTXKgYZwcXLo,Control,Control,5/2/15 0:00
+DFCI_0372,,of0DgVDh77EQl78v,Control,Control,11/19/13 0:00
+DFCI_0373,,kjFufbKDsGd4xnhB,Control,Control,5/28/13 0:00
+DFCI_0374,,nL59ROCrw0pbR8VI,Control,Control,11/29/10 0:00
+DFCI_0375,,bacbb563381210ce,Control,Control,6/23/09 0:00
+DFCI_0376,,192d49d81ac16ab2,Control,Control,11/2/10 0:00
+DFCI_0377,,MtyTPTrhf_H6F6eK,Control,Control,1/4/16 0:00
+DFCI_0378,,m7q4zzigWmcnK5wk,Control,Control,8/3/13 0:00
+DFCI_0379,,0a34496d022c4a3f,Control,Control,5/3/08 0:00
+DFCI_0380,,39mMN0pWHw2GVHdM,Control,Control,12/9/14 0:00
+DFCI_0381,,hM7K21kWybQAIbsj,Control,Control,2/16/15 0:00
+DFCI_0382,,CmDH23LBWBkkNXQG,Control,Control,2/12/13 0:00
+DFCI_0383,,NuikFIal_dYBVhCF,Control,Control,5/10/10 0:00
+DFCI_0384,,36mVkS9BKKUOOijx,Control,Control,9/4/15 0:00
+DFCI_0385,,lj_uoNuvW56dWnuU,Control,Control,4/2/13 0:00
+DFCI_0386,,ec059340baa99dbb,Control,Control,11/22/09 0:00
+DFCI_0387,,ejJW5cXjXsgiXpKd,Control,Control,4/29/15 0:00
+DFCI_0389,,UF7L-UrUFT6cxoEG,Control,Control,9/9/12 0:00
+DFCI_0390,,LeHq7bUBZIAzb85H,Control,Control,7/3/13 0:00
+DFCI_0392,,Da8A6py6PRbE8ATb,Control,Control,3/27/14 0:00
+DFCI_0395,,bodyhGHswjJiTfUY,Control,Control,1/31/13 0:00
+DFCI_0396,,AduPjcbZ_XsunIS7,Control,Control,3/12/13 0:00
+DFCI_0397,,aSKaVCFlg8MRjxOA,Control,Control,11/1/11 0:00
+DFCI_0399,,947d9021d3f89304,Control,Control,9/16/14 0:00
+DFCI_0400,,194e46fb87c9f021,Control,Control,6/10/10 0:00
+DFCI_0401,,ivsQsa7grsBBojaY,Control,Control,1/5/14 0:00
+DFCI_0402,,A9bTz_F9Vgdu8Oa2,Control,Control,1/1/16 0:00
+DFCI_0404,,abee4de8edd926e9,Control,Control,8/25/14 0:00
+DFCI_0405,,UcmDtp-5WzyX__qf,Control,Control,8/25/14 0:00
+DFCI_0406,,2ec98c8f0343d851,Control,Control,2/25/13 0:00
+DFCI_0407,,vhCEBB3svCzdFfku,Control,Control,3/27/12 0:00
+DFCI_0408,,PCzibvMR5_Gs3aT0,Control,Control,7/7/15 0:00
+DFCI_0409,,VbxqV-F9J1aAhR8m,Control,Control,1/14/10 0:00
+DFCI_0410,,475d2c34d04aea87,Control,Control,9/10/14 0:00
+DFCI_0411,,1eddbee33e90bd73,Control,Control,8/26/10 0:00
+DFCI_0412,,7NSfkNHiGoz7Hl6b,Control,Control,8/12/14 0:00
+DFCI_0413,,7527d780b2e5b29b,Control,Control,12/20/05 0:00
+DFCI_0414,,82ab00cfc0b6c44f,Control,Control,3/23/15 0:00
+DFCI_0416,,7ab0704e61364907,Control,Control,10/9/13 0:00
+DFCI_0417,,e497e8b04c77603e,Control,Control,1/18/11 0:00
+DFCI_0418,,orHhv5X_xHuOXspu,Control,Control,6/6/06 0:00
+DFCI_0419,,qv7R2bpGPKgStcp_,Control,Control,8/28/06 0:00
+DFCI_0420,,f26dfe23e65844ac,Control,Control,3/27/13 0:00
+DFCI_0421,,4fcde46061a529e5,Control,Control,12/5/14 0:00
+DFCI_0422,,2Bj-E-CaKmX47XtO,Control,Control,1/3/12 0:00
+DFCI_0423,,PulqSF2-KT1Fe-IE,Control,Control,11/26/15 0:00
+DFCI_0424,,9ae184da8f350728,Control,Control,10/19/11 0:00
+DFCI_0425,,Qh_HPhGekT8akXlF,Control,Control,11/12/15 0:00
+DFCI_0426,,pj5Fy3jazdQjb0YB,Control,Control,10/18/13 0:00
+DFCI_0428,,b7b38c11ca5d4d98,Control,Control,9/7/07 0:00
+DFCI_0429,,cde7f800a304973d,Control,Control,3/29/13 0:00
+DFCI_0430,,vBsMbQUbpvfvL7Wv,Control,Control,2/14/14 0:00
+DFCI_0431,,aEFrwT6_ptcfvYAe,Control,Control,4/10/07 0:00
+DFCI_0432,,,Control,Control,4/28/14 0:00
+DFCI_0433,,uxbD5FTB7MyckxvZ,Control,Control,1/2/16 0:00
+DFCI_0434,,UQ2uM4sgcOtzpEFf,Control,Control,12/28/12 0:00
+DFCI_0435,,0e1c0ca689f782b4,Control,Control,4/9/15 0:00
+DFCI_0436,,2AMenVFX-zVZuAbH,Control,Control,5/31/12 0:00
+DFCI_0437,,4e72f3d04c321d4b,Control,Control,11/21/13 0:00
+DFCI_0438,,OorFZZyYHT3obJFc,Control,Control,4/9/07 0:00
+DFCI_0439,,6b34215b038e055a,Control,Control,6/12/11 0:00
+DFCI_0440,,NhSLon7fNx82mDeW,Control,Control,4/14/14 0:00
+DFCI_0441,,13215cf2f88beec3,Control,Control,2/28/14 0:00
+DFCI_0442,,KzekVz7x14nUMpjA,Control,Control,5/7/06 0:00
+DFCI_0443,,70de2fb9c3722bf0,Control,Control,10/19/12 0:00
+DFCI_0444,,16oRc7QwR5dVC2zx,Control,Control,5/1/14 0:00
+DFCI_0445,,HsfqryJeZ0p_cASX,Control,Control,8/19/12 0:00
+DFCI_0446,,37bca932caa888fc,Control,Control,5/30/14 0:00
+DFCI_0447,,IXR3nf2n6Q9SLLi4,Control,Control,4/29/15 0:00
+DFCI_0448,,gP6wI48XLxv2IWzJ,Control,Control,5/16/13 0:00
+DFCI_0449,,sTKfZ9ODZUpknfWN,Control,Control,10/23/14 0:00
+DFCI_0450,,02a7046be5a3aeb0,Control,Control,4/29/15 0:00
+DFCI_0451,,YBQ9FGbwSiVHnmhb,Control,Control,2/22/08 0:00
+DFCI_0452,,47ed14597fd67453,Control,Control,4/10/14 0:00
+DFCI_0453,,a170d2956e8229df,Control,Control,9/10/14 0:00
+DFCI_0454,,2LpX6wuZ-p639Xsb,Control,Control,4/1/11 0:00
+DFCI_0455,,Ls9NffGsk5X3_pWb,Control,Control,11/27/13 0:00
+DFCI_0456,,jbjEHqhw9O3wF3s7,Control,Control,12/27/05 0:00
+DFCI_0457,,keNz665F4J7D6usf,Control,Control,4/12/10 0:00
+DFCI_0458,,2rDwyo_z_l6_ILNX,Control,Control,11/13/13 0:00
+DFCI_0459,,kmvk65AQ-n-hvw4M,Control,Control,9/16/06 0:00
+DFCI_0460,,pAljK87WoWjPHuXy,Control,Control,8/16/11 0:00
+DFCI_0461,,ZeUPDxpMTLniCfG_,Control,Control,2/1/15 0:00
+DFCI_0464,,2oR07LGmQzmwTVp8,Control,Control,11/23/12 0:00
+DFCI_0465,,pR1CK_sNsNABkynG,Control,Control,2/23/09 0:00
+DFCI_0466,,kt_O2ATBFpiobSJH,Control,Control,6/27/08 0:00
+DFCI_0467,,GZScIKNkS8XB58wo,Control,Control,7/18/14 0:00
+DFCI_0468,,AuBN7xNX-S3OC_Y7,Control,Control,7/31/14 0:00
+DFCI_0469,,J9vIqXb8MOt1yqtO,Control,Control,10/1/15 0:00
+DFCI_0470,,oL2N880KBNQegXMX,Control,Control,4/30/12 0:00
+DFCI_0471,,JerdhkMMCtZ4p_Jf,Control,Control,12/5/11 0:00
+DFCI_0472,,F1lMuFUXjWUrD5l6,Control,Control,6/5/11 0:00
+DFCI_0474,,Wb3HdMHoDAqi53JN,Control,Control,6/18/08 0:00
+DFCI_0475,,GKM1oUFb9GLn-HdI,Control,Control,4/3/13 0:00
+DFCI_0476,,tObS-huwQRLkaPp8,Control,Control,4/20/11 0:00
+DFCI_0477,,LUNkVZYY6o4GV526,Control,Control,1/23/13 0:00
+DFCI_0478,,Js0WnE9zkNLUucDm,Control,Control,10/24/15 0:00
+DFCI_0479,,aOTy1F598szAlR3R,Control,Control,3/16/12 0:00
+DFCI_0480,,4lO63pW7Qj7b-X8q,Control,Control,1/5/15 0:00
+DFCI_0481,,97iBnlTry8l7y02T,Control,Control,12/28/14 0:00
+DFCI_0483,,,Control,Control,11/23/10 0:00
+DFCI_0484,,K54pSjtMPOn4b2pM,Control,Control,6/5/13 0:00
+DFCI_0486,,iCvAHzFW57SN-I0r,Control,Control,6/1/07 0:00
+DFCI_0487,,rZJ6IDw1_Kmp1IV7,Control,Control,7/19/10 0:00
+DFCI_0488,,Ljvm9rId4o5BTam9,Control,Control,2/13/15 0:00
+DFCI_0489,,U5lobm7vxd7vEpAy,Control,Control,10/7/13 0:00
+DFCI_0490,,FpnUKmt-0eM7JgWK,Control,Control,1/9/09 0:00
+DFCI_0491,,,Control,Control,7/7/09 0:00
+DFCI_0492,,2z1NeqoJ1jsrCdR1,Control,Control,8/1/12 0:00
+DFCI_0493,,awfeIj-yau2UWD7A,Control,Control,12/16/11 0:00
+DFCI_0494,,_bx_7vDqpbDQcSjq,Control,Control,5/3/15 0:00
+DFCI_0495,,FM_yPNtwKDaFVK_H,Control,Control,9/4/13 0:00
+DFCI_0497,,7POBLSNO1hVYVxYR,Control,Control,5/11/11 0:00
+DFCI_0498,,du6UDzaUsQf3S40Q,Control,Control,1/24/13 0:00
+DFCI_0499,,HlHl9-cLuaniU1Cv,Control,Control,3/18/15 0:00
+DFCI_0500,,,Control,Control,6/15/08 0:00
+DFCI_0501,,0r0NIsY-oXL2N2z1,Control,Control,8/29/07 0:00
+DFCI_0502,,i3FeIaowZ5h28he0,Control,Control,10/4/14 0:00
+DFCI_0503,,i9i_0dDEQdM_9wmD,Control,Control,9/20/13 0:00
+DFCI_0504,,WVZHLfjSM4mLWPQ-,Control,Control,11/30/11 0:00
+DFCI_0505,,cZw62w2Wx7YTbyIy,Control,Control,10/19/13 0:00
+DFCI_0506,,po7zG6R2oNxRScJ9,Control,Control,5/25/07 0:00
+DFCI_0507,,HONXmQo4jVNoqEtE,Control,Control,10/11/07 0:00
+DFCI_0509,,kLjRLW_F-dwBvb-9,Control,Control,6/16/15 0:00
+DFCI_0510,,#NAME?,Control,Control,11/16/13 0:00
+DFCI_0511,,768740b092327746,Control,Control,2/20/15 0:00
+DFCI_0512,,wWtsZvT3iYCWwAQf,Control,Control,3/30/15 0:00
+DFCI_0513,,8zolN3ivKKZLsisO,Control,Control,3/29/11 0:00
+DFCI_0514,,eU5H3LKuV6WiHWJT,Control,Control,7/27/05 0:00
+DFCI_0515,,yBDPXxik7dsMDyx7,Control,Control,1/21/16 0:00
+DFCI_0516,,NBsFYMn5syONKr6b,Control,Control,2/22/13 0:00
+DFCI_0517,,84588d42a379ec88,Control,Control,10/29/07 0:00
+DFCI_0518,,MHd2jLOVkLzMGtxl,Control,Control,10/2/07 0:00
+DFCI_0519,,BqywsM2oFEI80CoL,Control,Control,5/1/15 0:00
+DFCI_0520,,cr7xOpOKUvR6T0pV,Control,Control,7/11/13 0:00
+DFCI_0521,,s-NuIid1TYYwhml9,Control,Control,2/12/09 0:00
+DFCI_0522,,ep29r1JaAe_qs-Sq,Control,Control,4/14/09 0:00
+DFCI_0523,,d4wlbndqsMlTuWqB,Control,Control,12/13/06 0:00
+DFCI_0524,,nUhz6l56NSPr5OJY,Control,Control,3/5/13 0:00
+DFCI_0525,,icw_00lYgxt5ZpSP,Control,Control,6/11/06 0:00
+DFCI_0526,,U0sdlI3aUETFO1HC,Control,Control,4/11/11 0:00
+DFCI_0527,,73a9c6697d4f9a51,Control,Control,11/11/09 0:00
+DFCI_0528,,a9f906c5770ea4ec,Control,Control,1/15/08 0:00
+DFCI_0529,,jsPizcburaCMwrxb,Control,Control,3/25/16 0:00
+DFCI_0530,,1300ef2ee01ee159,Control,Control,1/9/15 0:00
+DFCI_0531,,89e44d7dc311f291,Control,Control,1/28/08 0:00
+DFCI_0532,,gVhUNCVh45zOf435,Control,Control,3/5/13 0:00
+DFCI_0533,,XeN2s1vaCWBhT3mx,Control,Control,8/20/10 0:00
+DFCI_0534,,XtTHjtzarHRL8wsB,Control,Control,12/24/14 0:00
+DFCI_0535,,MgzvXAZDsIY03rDq,Control,Control,5/30/14 0:00
+DFCI_0536,,728b85ff7d0f29bc,Control,Control,12/14/12 0:00
+DFCI_0537,,ZFdN2dULyvAU5LJc,Control,Control,12/4/14 0:00
+DFCI_0538,,5855200bc45784cb,Control,Control,8/14/14 0:00
+DFCI_0539,,gE7y2cLPGAZEA5Pl,Control,Control,3/19/14 0:00
+DFCI_0540,,4xmMYg263jdYYV6g,Control,Control,5/29/14 0:00
+DFCI_0541,,nJR9oe5V44q4-OVl,Control,Control,8/5/08 0:00
+DFCI_0543,,#NAME?,Control,Control,6/9/15 0:00
+DFCI_0544,,3qdyChEkFA_ZKDB_,Control,Control,11/18/09 0:00
+DFCI_0545,,Es15mLcbVbdqb4ol,Control,Control,3/16/14 0:00
+DFCI_0546,,w7ErqzNwyyGcPbEI,Control,Control,9/17/15 0:00
+DFCI_0547,,SLqT2qbhzTLNq1HZ,Control,Control,10/22/05 0:00
+DFCI_0548,,phDFTuBtZ7UjDEhR,Control,Control,1/26/10 0:00
+DFCI_0550,,vvmUJNHQSpoe9CyU,Control,Control,3/29/07 0:00
+DFCI_0552,,g6HZqFqJTQMAuw-w,Control,Control,3/26/14 0:00
+DFCI_0553,,sTlvjUr8uNfayhez,Control,Control,4/12/07 0:00
+DFCI_0554,,jL3z0G9qqu-A4rlL,Control,Control,9/5/14 0:00
+DFCI_0555,,46BphtrJ4qFXl6a4,Control,Control,1/24/13 0:00
+DFCI_0556,,yEAknPQyR6Ne5Y5h,Control,Control,7/25/12 0:00
+DFCI_0557,,VJWw6xvcFhjwhDIv,Control,Control,11/25/13 0:00
+DFCI_0558,,DODajFhPPdw1fNTE,Control,Control,3/4/08 0:00
+DFCI_0560,,LPr9NaQKCXttMvu-,Control,Control,2/10/11 0:00
+DFCI_0561,,8zbi1l66nOcvQC1Y,Control,Control,8/30/12 0:00
+DFCI_0562,,hEqTB0GbJntk1hjn,Control,Control,4/11/13 0:00
+DFCI_0563,,xRA-rJ49IN3yxD8A,Control,Control,11/15/13 0:00
+DFCI_0564,,v-28PC8J3KMv9yr5,Control,Control,6/6/13 0:00
+DFCI_0565,,FGogxL_YxPEcx3T0,Control,Control,4/16/13 0:00
+DFCI_0566,,9a508de9bbfa5a17,Control,Control,4/11/12 0:00
+DFCI_0567,,2c5KsygYHiDX9p_N,Control,Control,6/8/13 0:00
+DFCI_0568,,PZ3rvqCMIL7RM0dY,Control,Control,9/9/08 0:00
+DFCI_0569,,nY9O-nJ0Q_3HFKoY,Control,Control,6/20/14 0:00
+DFCI_0570,,jCyIu2VjJ7ngFb6U,Control,Control,12/4/12 0:00
+DFCI_0572,,KU6IzcYxsF2ipZu9,Control,Control,4/28/15 0:00
+DFCI_0573,,Bh35lFF4HXsDfJ1x,Control,Control,7/8/06 0:00
+DFCI_0574,,RJrVD_VvNPiKovFr,Control,Control,1/17/14 0:00
+DFCI_0575,,eSVZnBiA2QKG2VKj,Control,Control,4/11/14 0:00
+DFCI_0576,,aGIs0_t4kQRlmnb4,Control,Control,6/7/13 0:00
+DFCI_0577,,iTTEN-kZ75KF-Fgl,Control,Control,9/13/04 0:00
+DFCI_0578,,zf_YzgvmYoMVhPwv,Control,Control,5/16/14 0:00
+DFCI_0579,,skdD96GMkgYAmGgS,Control,Control,12/8/05 0:00
+DFCI_0580,,RN-WxWnQciSuNDIU,Control,Control,4/6/11 0:00
+DFCI_0585,,z1gHmudrFz8dHzqK,Control,Control,8/5/13 0:00
+DFCI_0587,,SSMUpBq_u8P2jEVH,Control,Control,10/15/15 0:00
+DFCI_0588,,Ycdh4RFt_eU0btaR,Control,Control,1/18/12 0:00
+DFCI_0589,,srBwuCkjybAo8T9q,Control,Control,7/20/14 0:00
+DFCI_0590,,ZyZE0TXd7ciVsYo8,Control,Control,1/28/13 0:00
+DFCI_0591,,CdknY1EN45CTRF2P,Control,Control,8/24/11 0:00
+DFCI_0592,,z9JStwJVEg6YEay7,Control,Control,11/4/08 0:00
+DFCI_0593,,iOkQqplykiKZVqoN,Control,Control,4/22/14 0:00
+DFCI_0594,,G2UnjkEHsDBSFeea,Control,Control,8/22/15 0:00
+DFCI_0595,,T263ATCiaf6O46Ob,Control,Control,1/18/06 0:00
+DFCI_0596,,BLZ6xfGb_7JgXJLh,Control,Control,7/13/06 0:00
+DFCI_0597,,urPqP3k9RU1cXKn0,Control,Control,6/14/14 0:00
+DFCI_0598,,vgLEjKh_K3Afd0dt,Control,Control,4/22/15 0:00
+DFCI_0599,,VY_ve41MGUOylQ-M,Control,Control,7/17/08 0:00
+DFCI_0600,,UWqSn3CgahsKli37,Control,Control,2/10/14 0:00
+DFCI_0601,,Wy6IXGeMyTyqS8D_,Control,Control,12/18/12 0:00
+DFCI_0602,,vPBMQOzYcGXxsN_A,Control,Control,2/7/10 0:00
+DFCI_0603,,xJ7ogb6EJA5NWuzI,Control,Control,12/1/13 0:00
+DFCI_0604,,8WqE99dOS4JkERix,Control,Control,10/31/13 0:00
+DFCI_0605,,Yz3tAIoeweLxtMsK,Control,Control,3/12/15 0:00
+DFCI_0606,,xlp3joy45XFGh3y3,Control,Control,9/23/08 0:00
+DFCI_0608,,tORTutJHns4mv7Kk,Control,Control,3/21/09 0:00
+DFCI_0609,,0MxNAnj22IWgovjP,Control,Control,1/28/06 0:00
+DFCI_0610,,YNnK3ognNd0wmk7s,Control,Control,5/24/12 0:00
+DFCI_0611,,NNMuHNAREbGM6wp2,Control,Control,4/26/11 0:00
+DFCI_0612,,PdBtEFqnHksvqr45,Control,Control,3/4/11 0:00
+DFCI_0613,,c4oSg0xwgf8d-fZ8,Control,Control,7/30/15 0:00
+DFCI_0614,,yQ7kP6VeyQiPSTFD,Control,Control,9/29/09 0:00
+DFCI_0615,,F5U9VDIOHLqJmhiS,Control,Control,11/24/15 0:00
+DFCI_0616,,TQ_5zTvFpOX59lWq,Control,Control,7/9/14 0:00
+DFCI_0617,,bTNhrl1UEwpKq4wp,Control,Control,7/31/13 0:00
+DFCI_0618,,gpEu1QoNhqnfVQkF,Control,Control,7/19/10 0:00
+DFCI_0619,,xbB2L5DnetDT-CZ_,Control,Control,1/23/14 0:00
+DFCI_0620,,qUpQVLsL6xSxmMk4,Control,Control,3/7/14 0:00
+DFCI_0621,,YDhhSzrYAmoj3q3r,Control,Control,1/7/13 0:00
+DFCI_0623,,WIWUwAa92fZ0CMIH,Control,Control,9/18/11 0:00
+DFCI_0624,,RwLZAzFgQgYKbeOX,Control,Control,11/28/05 0:00
+DFCI_0626,,20VAebaYlLXOnbD6,Control,Control,3/22/16 0:00
+DFCI_0629,,Jy-Hb7lu08Ib0OTh,Control,Control,2/1/14 0:00
+DFCI_0630,,rruDrX3zd7Z16wFQ,Control,Control,12/22/15 0:00
+DFCI_0631,,qEBKVmON5L124LiG,Control,Control,7/20/12 0:00
+DFCI_0632,,m3Rg2LmdidRYlSh2,Control,Control,6/29/14 0:00
+DFCI_0633,,GekNmE1_V9MgkT6w,Control,Control,5/1/15 0:00
+DFCI_0634,,SVFOitgM0MRFDEu0,Control,Control,5/14/14 0:00
+DFCI_0635,,jNSqvC8m6lqbgG1W,Control,Control,5/21/13 0:00
+DFCI_0636,,rxeQgXAcJD62Hu_1,Control,Control,10/2/14 0:00
+DFCI_0637,,sNqjRqn7AbU9tOj1,Control,Control,4/7/13 0:00
+DFCI_0639,,rqenxkMRI6mbVrYi,Control,Control,6/27/08 0:00
+DFCI_0640,,srzv6oPlstOb8C69,Control,Control,7/22/12 0:00
+DFCI_0641,,0lHNGqOGxiPxb9Ua,Control,Control,6/9/07 0:00
+DFCI_0644,,32osDh8xCCvk0z_9,Control,Control,10/3/14 0:00
+DFCI_0645,,It6cgojcNVipkEWB,Control,Control,10/23/11 0:00
+DFCI_0646,,QsIO9FycM47TyJHd,Control,Control,10/30/12 0:00
+DFCI_0647,,pQKJXM8vcd5AHTY0,Control,Control,4/7/06 0:00
+DFCI_0648,,VoVzJTNjeIFICLeT,Control,Control,11/19/10 0:00
+DFCI_0649,,hsxEXLAbNKHaCPsa,Control,Control,12/26/06 0:00
+DFCI_0650,,JpYJQwj4BUlBXPaE,Control,Control,7/25/14 0:00
+DFCI_0652,,v2XX6Anu02mon_7x,Control,Control,10/7/10 0:00
+DFCI_0653,,5mk0277t6yx3kjZq,Control,Control,6/28/14 0:00
+DFCI_0654,,GvdnzXa-qFVjj7fD,Control,Control,8/15/08 0:00
+DFCI_0655,,Y2BgyJLmShiWz8NP,Control,Control,2/5/07 0:00
+DFCI_0657,,SDrYM0fpdBU8HNYX,Control,Control,1/5/07 0:00
+DFCI_0660,,B-DPvc72gfee3DJv,Control,Control,7/31/10 0:00
+DFCI_0661,,XczCtHTdEpIlFAro,Control,Control,5/4/05 0:00
+DFCI_0662,,ugUy4xAtrak4wSxg,Control,Control,3/12/14 0:00
+DFCI_0663,,oYb_NOyBnWu44cLt,Control,Control,7/22/05 0:00
+DFCI_0665,,qJ-CLW57ZBZ9e_Ze,Control,Control,2/26/07 0:00
+DFCI_0667,,O4WlcX0MUXu7htgt,Control,Control,3/11/14 0:00
+DFCI_0669,,RnjBpdxc9072daVK,Control,Control,2/22/15 0:00
+DFCI_0670,,MAsYOn4NYDqr43dT,Control,Control,8/15/15 0:00
+DFCI_0671,,A2LPlUPDv3vrxefT,Control,Control,5/26/15 0:00
+DFCI_0672,,m-n3WKTmm9HmTnkw,Control,Control,4/4/11 0:00
+DFCI_0673,,vVueGHKHeBoUcXYb,Control,Control,1/25/07 0:00
+DFCI_0674,,45TXdlny0bnFp0za,Control,Control,3/14/13 0:00
+DFCI_0675,,UZ5BKiqRIq2Ut-x_,Control,Control,7/25/12 0:00
+DFCI_0676,,7yl8Qpj8eh_DcxVr,Control,Control,11/16/11 0:00
+DFCI_0677,,fIXzr59tClQG4lML,Control,Control,5/16/14 0:00
+DFCI_0678,,X0O8MCEoBQcEpvih,Control,Control,6/2/08 0:00
+DFCI_0679,,cOrRODu_WU8mBryJ,Control,Control,6/24/10 0:00
+DFCI_0680,,m7BcAUvXmJil5kJa,Control,Control,5/23/11 0:00
+DFCI_0681,,L0PGvO0KLV8GDLpb,Control,Control,4/8/13 0:00
+DFCI_0682,,T6EnjAWJTsQWmIkx,Control,Control,12/4/06 0:00
+DFCI_0683,,RGbar2dVglwsGgSd,Control,Control,8/5/14 0:00
+DFCI_0684,,aZz5f11dgoQrUp80,Control,Control,10/1/09 0:00
+DFCI_0686,,_sAe8ITSOYlkIFHR,Control,Control,7/15/12 0:00
+DFCI_0687,,7XopCpYN_R34QEQy,Control,Control,8/8/12 0:00
+DFCI_0688,,Wt8vxydpCa-Eg2S2,Control,Control,7/25/14 0:00
+DFCI_0689,,iviENYLPtpLwB5e7,Control,Control,10/17/14 0:00
+DFCI_0690,,zYBV4uHCA48NwXRK,Control,Control,3/16/15 0:00
+DFCI_0691,,eyLoEWRuVMyU9a0D,Control,Control,5/2/11 0:00
+DFCI_0692,,jkcQdC5MbyosHrhn,Control,Control,5/1/15 0:00
+DFCI_0693,,qTYCanCJRgrc6evm,Control,Control,1/31/11 0:00
+DFCI_0694,,zI9leNn4C_C2zi-Y,Control,Control,9/20/13 0:00
+DFCI_0695,,Y16rYVrOAoiFV7SE,Control,Control,9/26/13 0:00
+DFCI_0696,,C33oqC7RA7T8WxXF,Control,Control,1/29/13 0:00
+DFCI_0697,,FITxM2WEqBZ6U0L8,Control,Control,5/8/14 0:00
+DFCI_0698,,bA-i11QaUrQNOSQ2,Control,Control,5/7/13 0:00
+DFCI_0699,,ZZ21YsXNjxAW1wYg,Control,Control,8/15/13 0:00
+DFCI_0700,,RKl35mm8M-V1i6ad,Control,Control,9/28/12 0:00
+DFCI_0701,,R9geif9NREdt5BKV,Control,Control,10/20/07 0:00
+DFCI_0702,,EGACGUQFX9ceeCfR,Control,Control,5/11/12 0:00
+DFCI_0704,,xbVJl3-4C2kVPFeQ,Control,Control,6/15/11 0:00
+DFCI_0705,,b_Wj_-qEVGbo_9nr,Control,Control,1/31/13 0:00
+DFCI_0706,,oYJthVctA_nvY0WA,Control,Control,1/24/12 0:00
+DFCI_0707,,D2SJQjZBB0tk6RAP,Control,Control,10/19/11 0:00
+DFCI_0708,,dkoqcQMpbkasWytp,Control,Control,9/12/13 0:00
+DFCI_0709,,XVaUY_RXmTEm0Ibo,Control,Control,6/1/05 0:00
+DFCI_0711,,IHO8xaj07vBgmSPK,Control,Control,9/15/10 0:00
+DFCI_0712,,Gr05PJCEP_ZEZnl-,Control,Control,9/12/13 0:00
+DFCI_0713,,dBGV4y9M61emf52t,Control,Control,6/12/14 0:00
+DFCI_0714,,VekZyj136gYKRY0G,Control,Control,4/9/15 0:00
+DFCI_0715,,o8HVSoVUXs_GH1DY,Control,Control,11/3/08 0:00
+DFCI_0717,,TQR42PvM5_1uMQct,Control,Control,2/26/10 0:00
+DFCI_0718,,7VnToTpDon18iTUs,Control,Control,5/16/14 0:00
+DFCI_0719,,RVviJ093G7-2gnNf,Control,Control,3/3/14 0:00
+DFCI_0721,,Mqp_-bUQrnajPNgh,Control,Control,7/12/15 0:00
+DFCI_0722,,v3KvcolYXCnaS8vS,Control,Control,10/25/05 0:00
+DFCI_0723,,IXRdk2eBubJL5u8B,Control,Control,11/26/12 0:00
+DFCI_0724,,vBlgO8Ed1zRPRpAE,Control,Control,2/25/15 0:00
+DFCI_0726,,qp2PZ1e-CcDWFqyN,Control,Control,12/26/08 0:00
+DFCI_0727,,dJRuRr2EHuzhraZd,Control,Control,7/2/14 0:00
+DFCI_0728,,seneSH5od-3mvKA2,Control,Control,12/11/12 0:00
+DFCI_0730,,9kbxql_OWxCwFL1P,Control,Control,3/14/14 0:00
+DFCI_0731,,qMqI-ZBGniMk_oSx,Control,Control,10/24/07 0:00
+DFCI_0734,,8f8eXEZMG5cgDD2A,Control,Control,6/6/11 0:00
+DFCI_0735,,aVkQrICt4qXCB8k4,Control,Control,12/6/11 0:00
+DFCI_0736,,uMAs3drtDuDeUiJR,Control,Control,1/23/14 0:00
+DFCI_0737,,-Sd1iPv-6BcG3b4U,Control,Control,4/9/14 0:00
+DFCI_0738,,yUruQEGbVt0yHJlo,Control,Control,4/4/05 0:00
+DFCI_0739,,GcQskxEhdLE9omny,Control,Control,7/11/12 0:00
+DFCI_0740,,8FNpGILclIbH_-XS,Control,Control,8/31/07 0:00
+DFCI_0742,,EJOiTgIdU0YLAMU7,Control,Control,3/4/13 0:00
+DFCI_0744,,STs4XvqWkVUZUlTs,Control,Control,1/15/15 0:00
+DFCI_0745,,jsqNt_qsnxK8PAuw,Control,Control,12/20/12 0:00
+DFCI_0746,,SfIkJ3hFONH4r6Jx,Control,Control,1/13/13 0:00
+DFCI_0747,,Y9XCSh2cOtG6NZRS,Control,Control,7/28/06 0:00
+DFCI_0748,,Y7yPBjAYDegQyoYn,Control,Control,6/14/10 0:00
+DFCI_0749,,NtRRjSCjE2wv_6_e,Control,Control,10/28/09 0:00
+DFCI_0750,,mR5TrsMNiXhL9Bn3,Control,Control,1/9/13 0:00
+DFCI_0752,,AYyKGSTbNeOkQK_z,Control,Control,7/14/14 0:00
+DFCI_0754,,eBXOhZCMPqDXfOZJ,Control,Control,7/30/11 0:00
+DFCI_0755,,UXFK1xQYeqpIZMVM,Control,Control,7/30/14 0:00
+DFCI_0756,,OolkReQglrG8WXd_,Control,Control,4/17/14 0:00
+DFCI_0757,,ZsoXUSO_9obJ6tKw,Control,Control,9/18/07 0:00
+DFCI_0759,,s5-s1YUmoMs0GRZM,Control,Control,12/20/13 0:00
+DFCI_0760,,Nj27bI-khBH-soc8,Control,Control,9/24/14 0:00
+DFCI_0761,,4MV4E4n8sdXP-dSW,Control,Control,4/4/14 0:00
+DFCI_0762,,b_JhfclBZfO8RVGC,Control,Control,5/15/15 0:00
+DFCI_0763,,MJLOMUDhk3fF7Y2K,Control,Control,11/5/09 0:00
+DFCI_0764,,GIiaYtaaEb_IYvOa,Control,Control,9/12/06 0:00
+DFCI_0765,,WPmbAfNh1o0xyKUp,Control,Control,3/14/08 0:00
+DFCI_0767,,OtJdi1e3XozdhV6o,Control,Control,8/7/14 0:00
+DFCI_0769,,BHyTNbH7k78Oo_BE,Control,Control,1/28/07 0:00
+DFCI_0770,,Q3pHxP_-KmbAhKpE,Control,Control,9/4/13 0:00
+DFCI_0771,,wON62CLOl8rj4AMS,Control,Control,3/16/06 0:00
+DFCI_0772,,cHJYNbz3df7LVmxT,Control,Control,2/21/08 0:00
+DFCI_0773,,_loZ4F8Rx6oQsUeO,Control,Control,11/4/07 0:00
+DFCI_0775,,N5criIE8cS6jfO5d,Control,Control,8/7/13 0:00
+DFCI_0776,,hWu0MmzMLfcU1XpR,Control,Control,9/16/05 0:00
+DFCI_0777,,JcfpYXzO13d7eFjl,Control,Control,5/4/15 0:00
+DFCI_0778,,hrg7RWDrxJ3eJf3y,Control,Control,12/12/14 0:00
+DFCI_0780,,XahP3db6g99fJcqe,Control,Control,9/6/12 0:00
+DFCI_0781,,4Sn3gBpPBYIJf7rq,Control,Control,6/16/12 0:00
+DFCI_0782,,LU999djdERMEAzrf,Control,Control,3/31/14 0:00
+DFCI_0783,,6yg0Chru_L2XHUT5,Control,Control,8/2/06 0:00
+DFCI_0784,,lJt8JkCoEsFoXWvQ,Control,Control,10/19/09 0:00
+DFCI_0785,,Q_JukD0TJKF873aw,Control,Control,11/1/05 0:00
+DFCI_0786,,zot5aRwXsKGOfswa,Control,Control,2/12/13 0:00
+DFCI_0788,,YckKPAqP0uHt2hLs,Control,Control,10/6/15 0:00
+DFCI_0789,,ZAc8DDLREt8HXkFh,Control,Control,5/31/07 0:00
+DFCI_0790,,b7Nm6NKUXxGe6LG8,Control,Control,7/19/11 0:00
+DFCI_0791,,M-0l_YrMvDvEtfzj,Control,Control,7/21/05 0:00
+DFCI_0792,,QLoUZ3H0z2VhLT-K,Control,Control,9/28/12 0:00
+DFCI_0793,,x0XLQXN8dvzspgPU,Control,Control,10/9/14 0:00
+DFCI_0794,,g6n2oH1Y-ybEEIXu,Control,Control,12/27/05 0:00
+DFCI_0795,,PTqxwn5Bmdk93Kpc,Control,Control,2/7/12 0:00
+DFCI_0796,,YOwzpx8edL2qwTFI,Control,Control,10/15/05 0:00
+DFCI_0797,,ooGqqTEuqJqZc7ua,Control,Control,5/12/05 0:00
+DFCI_0798,,1kISJQOxsP-zTaeN,Control,Control,11/24/12 0:00
+DFCI_0799,,otsUjHgPdWeSL8as,Control,Control,11/26/13 0:00
+DFCI_0801,,LaGdGgSNTseMdUOH,Control,Control,2/16/05 0:00
+DFCI_0802,,V9B1aqUToAmu4YRU,Control,Control,5/16/13 0:00
+DFCI_0805,,09gBN3d4VytRa9hR,Control,Control,1/28/15 0:00
+DFCI_0806,,iP9SiiDmVNy5Tqfe,Control,Control,9/10/12 0:00
+DFCI_0807,,5UwAGAEOM--TJAJi,Control,Control,5/8/15 0:00
+DFCI_0808,,jg8GQ_dgAvrkuO_m,Control,Control,2/14/14 0:00
+DFCI_0809,,D8or1r5hwVxoyXNj,Control,Control,5/27/15 0:00
+DFCI_0810,,uTPKcZ2CZcB_yogy,Control,Control,1/13/15 0:00
+DFCI_0811,,0qA6Rpqgv3Mt2EEK,Control,Control,6/19/08 0:00
+DFCI_0812,,hSh7oCqC0IkA0nmt,Control,Control,10/16/14 0:00
+DFCI_0814,,q7DFP4PBUCXPrZfh,Control,Control,11/19/10 0:00
+DFCI_0815,,dKjL5ZLQXj5ouVRg,Control,Control,5/31/13 0:00
+DFCI_0816,,m53SZSl87zzHKwOC,Control,Control,9/19/06 0:00
+DFCI_0817,,luowqDkX6TA6aWRh,Control,Control,10/23/12 0:00
+DFCI_0818,,UbYepUtsSBbMt5JB,Control,Control,6/15/15 0:00
+DFCI_0820,,Ors4BEnuPob9gXFF,Control,Control,8/19/14 0:00
+DFCI_0821,,OTxLYsNXbdViHoNZ,Control,Control,11/25/11 0:00
+DFCI_0822,,B1HjCLkV9xi6kaTQ,Control,Control,7/26/11 0:00
+DFCI_0823,,CtYK3g0gNoNYqsK0,Control,Control,4/6/10 0:00
+DFCI_0824,,gntHJXvF0mVJFcyX,Control,Control,12/7/15 0:00
+DFCI_0825,,9riMJ52vVMgq9Fjp,Control,Control,6/4/14 0:00
+DFCI_0826,,tFCRq2w6ThoLImp7,Control,Control,9/30/13 0:00
+DFCI_0827,,fAuO3eFmtOM1kwdB,Control,Control,9/14/14 0:00
+DFCI_0828,,Pq1_NMIDq9wNscui,Control,Control,2/23/15 0:00
+DFCI_0829,,vBWz8y9tavpLRlup,Control,Control,12/19/09 0:00
+DFCI_0830,,9MsGPJiNZ_yt0iS_,Control,Control,6/11/07 0:00
+DFCI_0833,,xnkdSZhTvXk-dw-G,Control,Control,4/9/15 0:00
+DFCI_0834,,fTJZm8a0sURmJIuD,Control,Control,4/3/15 0:00
+DFCI_0835,,c_V5oLoX14yluyqT,Control,Control,12/3/12 0:00
+DFCI_0836,,RbP5zhm8_wMXzeZs,Control,Control,11/11/11 0:00
+DFCI_0837,,ZOmqbtT9MOG2e-Px,Control,Control,5/18/13 0:00
+DFCI_0838,,ThL9VMsmhjysrMcS,Control,Control,5/4/12 0:00
+DFCI_0839,,GrjQLlhTXYXGWsV1,Control,Control,11/7/13 0:00
+DFCI_0840,,LDQdiWPT3JGUsgTV,Control,Control,4/2/10 0:00
+DFCI_0841,,MAyoJnFp8B4InW1O,Control,Control,8/13/15 0:00
+DFCI_0842,,gjAgUNKa_KyrFCER,Control,Control,2/15/10 0:00
+DFCI_0843,,1-EazutxSyVbMHSQ,Control,Control,6/7/13 0:00
+DFCI_0844,,74OcMT4RsdlyzesT,Control,Control,1/16/15 0:00
+DFCI_0845,,aVopO57L7Q5AyoK_,Control,Control,2/5/13 0:00
+DFCI_0846,,ym6WpYdrg76Cm8-a,Control,Control,3/24/14 0:00
+DFCI_0848,,w_7rgioD_ZHy8qh9,Control,Control,12/30/10 0:00
+DFCI_0850,,SSlU6-UTc1DRSHx8,Control,Control,5/16/13 0:00
+DFCI_0851,,chmEkyISNLAxmFaM,Control,Control,7/21/13 0:00
+DFCI_0852,,sff2SFlWR1KwzDls,Control,Control,2/22/10 0:00
+DFCI_0853,,NZCnT2oF_pvrnL7K,Control,Control,12/5/14 0:00
+DFCI_0854,,MrJjOiXpSLTXr1tF,Control,Control,5/13/13 0:00
+DFCI_0856,,djiDcSS2sENzx2oP,Control,Control,1/9/16 0:00
+DFCI_0857,,JbLwxoVnoUjlKO7G,Control,Control,12/17/13 0:00
+DFCI_0858,,ErkzL6dHz8lf5kGu,Control,Control,5/7/05 0:00
+DFCI_0860,,F3haAWz8r7euy22q,Control,Control,10/29/13 0:00
+DFCI_0861,,kTiYpBTuGPvvDaoA,Control,Control,8/12/10 0:00
+DFCI_0862,,6xiqO864mtvOLPFg,Control,Control,6/11/14 0:00
+DFCI_0863,,nJBckMFSTZtUANw5,Control,Control,2/9/12 0:00
+DFCI_0864,,pk_3N_i7O2wqPOoI,Control,Control,8/24/11 0:00
+DFCI_0865,,wASJ7cPhSJINF8bR,Control,Control,4/18/14 0:00
+DFCI_0866,,RmnLPv5lqetWKkhF,Control,Control,6/27/07 0:00
+DFCI_0867,,BxuXWsFQk0kjlcJJ,Control,Control,3/9/12 0:00
+DFCI_0868,,781WpOVD1ycuwNO3,Control,Control,6/2/11 0:00
+DFCI_0869,,7FC9PcfItSPyttnA,Control,Control,7/10/12 0:00
+DFCI_0870,,d2wib5vsX1cnbGq3,Control,Control,8/12/07 0:00
+DFCI_0871,,DMl95OGNTU8no5Z_,Control,Control,2/22/15 0:00
+DFCI_0872,,JTGCYJQoDMFfMaho,Control,Control,6/20/08 0:00
+DFCI_0873,,GH0fiL0jQRWsN2Df,Control,Control,1/8/15 0:00
+DFCI_0874,,skp8MLHN-0IY8pLY,Control,Control,6/2/06 0:00
+DFCI_0875,,TP2VzY_9sGs7H32R,Control,Control,1/1/15 0:00
+DFCI_0876,,L5ZPKc2bZ6FJC8WG,Control,Control,2/9/09 0:00
+DFCI_0877,,iQcMMIbDlnrglGms,Control,Control,11/20/13 0:00
+DFCI_0878,,iR1FEHuCya619CKT,Control,Control,1/21/08 0:00
+DFCI_0879,,gRTx371Dpgb520-4,Control,Control,3/17/15 0:00
+DFCI_0880,,EB57tAAMqaJnlnOS,Control,Control,3/20/15 0:00
+DFCI_0883,,p1AkRKOhA2H7lZVG,Control,Control,10/14/14 0:00
+DFCI_0884,,4xIDrcJcHndzMVFZ,Control,Control,6/30/09 0:00
+DFCI_0887,,iTC-nQdEDVcifqhn,Control,Control,11/6/07 0:00
+DFCI_0888,,w0PREL27rFa7T1IT,Control,Control,12/28/11 0:00
+DFCI_0889,,Dp5Uija2LKHGpnAN,Control,Control,3/7/13 0:00
+DFCI_0890,,_xMDm-yPpFOAXmRy,Control,Control,7/5/11 0:00
+DFCI_0891,,dAJI5T5vSBG1xkoy,Control,Control,12/19/14 0:00
+DFCI_0892,,W9tpr0rrxkE9lB1r,Control,Control,9/15/15 0:00
+DFCI_0893,,GThJs40JTkHLh10v,Control,Control,4/2/12 0:00
+DFCI_0894,,eW_2qZUWJI8zJxnL,Control,Control,11/22/13 0:00
+DFCI_0895,,zk09PNA-3ECEGXnz,Control,Control,2/20/05 0:00
+DFCI_0896,,VNvWORennw75EsOM,Control,Control,4/6/05 0:00
+DFCI_0898,,AgsUSuOrqYtUTfAq,Control,Control,5/12/15 0:00
+DFCI_0899,,ZJyEh4hLT18g-awV,Control,Control,5/22/14 0:00
+DFCI_0901,,lTXegnXRPBHATSj1,Control,Control,9/15/09 0:00
+DFCI_0903,,MIyRAjkiTSJ6waCm,Control,Control,5/23/11 0:00
+DFCI_0904,,uT-wJMyWsQFauJho,Control,Control,10/21/08 0:00
+DFCI_0905,,T15dZQNT2S7KXqb3,Control,Control,12/10/09 0:00
+DFCI_0908,,mofihxjFF1NZ-Kte,Control,Control,11/18/09 0:00
+DFCI_0909,,d-_0_ZXjzrYIa8J7,Control,Control,7/20/13 0:00
+DFCI_0910,,NpAIbrj9HAy0H9Qm,Control,Control,8/14/11 0:00
+DFCI_0911,,4WShjMam6DKQXJLm,Control,Control,5/21/06 0:00
+DFCI_0912,,HteTH3rWyhLv2KvF,Control,Control,4/30/13 0:00
+DFCI_0913,,_VTnrHpevo0_zYqP,Control,Control,3/27/08 0:00
+DFCI_0914,,suqHb4LqAMv7WsZx,Control,Control,1/30/12 0:00
+DFCI_0915,,h_h4PDwtw9zT2zJv,Control,Control,7/31/14 0:00
+DFCI_0917,,oc9MQ0to3AENfaSM,Control,Control,3/15/15 0:00
+DFCI_0918,,OzTZO3GlSf3QC09k,Control,Control,6/14/13 0:00
+DFCI_0919,,rvFbqfvzgu5TAKPb,Control,Control,8/17/06 0:00
+DFCI_0920,,_7gyMOoRbINqt2EE,Control,Control,1/10/11 0:00
+DFCI_0921,,G4-UCZYSvG9i6w5N,Control,Control,7/6/06 0:00
+DFCI_0922,,NDxTFgCdw2C6oKFw,Control,Control,8/29/14 0:00
+DFCI_0923,,lvjCVFe5yJ6xh8tv,Control,Control,2/14/14 0:00
+DFCI_0924,,YtuLY4UGdpxkpmwe,Control,Control,12/14/13 0:00
+DFCI_0925,,Xfi56st4kQo4izRo,Control,Control,12/16/15 0:00
+DFCI_0926,,r424wnA6DKkk4PGI,Control,Control,9/26/14 0:00
+DFCI_0927,,8qb7XcpEtCk-c5R0,Control,Control,1/3/14 0:00
+DFCI_0928,,O2_6Z9sSndSqpD0g,Control,Control,9/14/07 0:00
+DFCI_0929,,N40IKx04gbAsmiqL,Control,Control,2/24/06 0:00
+DFCI_0930,,fh9Kxs9tl4JeW-xa,Control,Control,11/21/15 0:00
+DFCI_0931,,o6jX05-7rpF1MDC1,Control,Control,6/14/11 0:00
+DFCI_0932,,pAuD6O-OJyurRlJP,Control,Control,5/27/15 0:00
+DFCI_0933,,mO-cXtRoCMIsM9Th,Control,Control,3/18/16 0:00
+DFCI_0934,,ifVNXwYGYv9PCtHL,Control,Control,10/6/14 0:00
+DFCI_0936,,YLb0449SZXmoXzfh,Control,Control,8/17/06 0:00
+DFCI_0937,,mCLtgf8ATgGKZFpk,Control,Control,10/16/09 0:00
+DFCI_0939,,Ts6rdFYpNn4w0Ofg,Control,Control,1/15/07 0:00
+DFCI_0940,,qFvrQwi8_yqQnOOR,Control,Control,6/14/14 0:00
+DFCI_0941,,fFkdDIePMYt2DfLy,Control,Control,8/6/05 0:00
+DFCI_0942,,VEFW8A96rk10E1lp,Control,Control,3/14/14 0:00
+DFCI_0943,,Tr6pru_YVkAn50m8,Control,Control,10/24/13 0:00
+DFCI_0947,,BvOoUQymx5LaF2Kr,Control,Control,5/25/06 0:00
+DFCI_0948,,bBckQdYUais0gayV,Control,Control,11/19/13 0:00
+DFCI_0949,,H1_29jIAFwBd38RP,Control,Control,4/22/09 0:00
+DFCI_0950,,epXzOCyxxiP5Ko6_,Control,Control,1/3/12 0:00
+DFCI_0951,,naWUfJlPyZY0SvuY,Control,Control,4/18/05 0:00
+DFCI_0952,,eJSDaNGafRfUiHj3,Control,Control,5/21/14 0:00
+DFCI_0954,,O6q41QB13e7OviQs,Control,Control,1/22/16 0:00
+DFCI_0955,,MQfUELPjo75WShj2,Control,Control,7/6/12 0:00
+DFCI_0956,,SiH_EaaJdSkdS2eQ,Control,Control,7/21/14 0:00
+DFCI_0958,,p7VnmoPXuBhYeUvk,Control,Control,5/1/13 0:00
+DFCI_0959,,Y9jOlDSI6lZXVL4n,Control,Control,7/23/14 0:00
+DFCI_0960,,vltIvPrupX8ioATG,Control,Control,5/15/09 0:00
+DFCI_0961,,IpTDxSkakfTlEqFD,Control,Control,7/9/10 0:00
+DFCI_0964,,dHoVjJwxDp8EDfRc,Control,Control,4/11/13 0:00
+DFCI_0965,,YqJ1G8w6DO44WA3b,Control,Control,11/29/11 0:00
+DFCI_0966,,WKv9qBma74Ll0SX4,Control,Control,7/28/11 0:00
+DFCI_0967,,ekGR6yOa4IPmBvVW,Control,Control,10/3/13 0:00
+DFCI_0968,,a0knZDHJReKP5TNF,Control,Control,7/26/07 0:00
+DFCI_0969,,BZ11eVQe-7Yqa8bk,Control,Control,12/1/14 0:00
+DFCI_0970,,sElkNJ0lWiKOhhOQ,Control,Control,10/15/13 0:00
+DFCI_0971,,M6T9p1ima56ExxRD,Control,Control,1/28/14 0:00
+DFCI_0972,,753RfbromJiI2sUK,Control,Control,4/14/09 0:00
+DFCI_0973,,FsyrH_ja5JfXAoiK,Control,Control,1/10/11 0:00
+DFCI_0974,,SK7beC9QPFQLRSTz,Control,Control,9/4/13 0:00
+DFCI_0976,,VFMmc82EUHXpZE-C,Control,Control,9/10/12 0:00
+DFCI_0977,,EseIBXEt_hHzG2bo,Control,Control,3/17/14 0:00
+DFCI_0978,,nAw4ELvYrZgG_xll,Control,Control,11/3/14 0:00
+DFCI_0979,,ATY18Oa_tTvW904m,Control,Control,8/23/12 0:00
+DFCI_0980,,m0x5VFLAOCCNIrbr,Control,Control,4/15/08 0:00
+DFCI_0981,,mG1UYic6p_kvepew,Control,Control,5/16/12 0:00
+DFCI_0982,,kbUO1Rc94_CLdN2-,Control,Control,7/26/05 0:00
+DFCI_0984,,KaexzrqPjIso_4F5,Control,Control,8/28/13 0:00
+DFCI_0985,,J_w1n3odhB_v2GFd,Control,Control,8/22/13 0:00
+DFCI_0987,,SbqETB_XIYGBfdTZ,Control,Control,9/8/10 0:00
+DFCI_0988,,VFBCMBYnYW_sEiXg,Control,Control,11/25/14 0:00
+DFCI_0991,,InXhKaTyQ6Dg0cl-,Control,Control,6/19/09 0:00
+DFCI_0993,,,Control,Control,10/4/06 0:00
+DFCI_0994,,CWG6XOaA-DWSUW9V,Control,Control,6/22/15 0:00
+DFCI_0995,,bjEZsIWUOFn8x61p,Control,Control,4/4/06 0:00
+DFCI_0996,,yjBx6lnB6vywszew,Control,Control,4/16/08 0:00
+DFCI_0997,,LBLrxui9689liMkC,Control,Control,11/19/13 0:00
+DFCI_0999,,9h8ZxsIGQQpJ_wax,Control,Control,1/23/08 0:00
+DFCI_1000,,UnpccGcZK8O_5Ip3,Control,Control,12/12/08 0:00
+DFCI_1001,,gES05hB1A5H3hg_a,Control,Control,6/27/14 0:00
+DFCI_1002,,ZmlgXA-PBXQYy09p,Control,Control,5/30/14 0:00
+DFCI_1003,,vM_R0Ib2rs3bmfxC,Control,Control,3/25/16 0:00
+DFCI_1004,,XyB0ddd-oLOoPYLF,Control,Control,3/14/07 0:00
+DFCI_1005,,724X4t_PfZu2Jqqz,Control,Control,11/15/10 0:00
+DFCI_1006,,F4Qg8YBV7qy3lnvg,Control,Control,10/15/13 0:00
+DFCI_1007,,RFs9SJW2FXSlNTTy,Control,Control,4/17/15 0:00
+DFCI_1008,,JwMFyamSBtOEcWwO,Control,Control,4/23/14 0:00
+DFCI_1009,,GQW5-xm2y8UJBX1i,Control,Control,10/10/13 0:00
+DFCI_1010,,YFosUvzOe_4S6WjY,Control,Control,11/25/14 0:00
+DFCI_1011,,97KEEsWkF2hS3sgB,Control,Control,12/22/10 0:00
+DFCI_1012,,tcorGlO5anwMynbs,Control,Control,7/9/09 0:00
+DFCI_1013,,zjtaQxd5gY3lOQ5E,Control,Control,3/2/11 0:00
+DFCI_1014,,CXp8rj_mkShbnH8h,Control,Control,5/10/07 0:00
+DFCI_1015,,y3fhgMkktu6ustuj,Control,Control,2/19/09 0:00
+DFCI_1016,,WHd0G-MtuE9W5F_n,Control,Control,9/25/07 0:00
+DFCI_1017,,gCvr3BI7Ycvl5zFM,Control,Control,10/11/13 0:00
+DFCI_1018,,7Lpa-UU4elfcniVy,Control,Control,10/14/07 0:00
+DFCI_1020,,lSf0tpmHlXw9HNvt,Control,Control,1/26/12 0:00
+DFCI_1021,,0iIVVeijpJldto3E,Control,Control,2/19/15 0:00
+DFCI_1023,,zVMSvg4iCX0Jqnzh,Control,Control,4/25/15 0:00
+DFCI_1024,,msJmem1eebUMM8qi,Control,Control,2/3/07 0:00
+DFCI_1025,,Vn1h2N3ZG5rh1JVS,Control,Control,5/10/06 0:00
+DFCI_1026,,gQgWKVANnmlzFCP6,Control,Control,12/2/10 0:00
+DFCI_1028,,GyHrW19agYAlgV4_,Control,Control,10/26/14 0:00
+DFCI_1029,,ERe240WP4NIdiQCZ,Control,Control,12/2/13 0:00
+DFCI_1030,,EsudZk9xyg1ginGk,Control,Control,6/6/08 0:00
+DFCI_1031,,UT6j_Ns9Z8-f7DB0,Control,Control,7/17/14 0:00
+DFCI_1032,,4nQrZakwUa6OZFF4,Control,Control,10/7/09 0:00
+DFCI_1033,,VlWrEdDwHMT9cN5Q,Control,Control,11/8/12 0:00
+DFCI_1034,,LhIPJk1Mh_slUgZQ,Control,Control,12/10/15 0:00
+DFCI_1035,,lcX-zLsXtBMGd8O8,Control,Control,9/20/06 0:00
+DFCI_1037,,rAtGhPYOQ-Fu53nV,Control,Control,10/7/14 0:00
+DFCI_1038,,o5ZUxmIjXmJi_YdC,Control,Control,3/29/11 0:00
+DFCI_1039,,uHJ-6li2jNGy5iMq,Control,Control,9/15/08 0:00
+DFCI_1040,,de6iZMstcNd-XCoR,Control,Control,9/8/10 0:00
+DFCI_1041,,o2jerCOs4Fvhrmug,Control,Control,10/26/05 0:00
+DFCI_1042,,L4v-MukoT4A-95U2,Control,Control,4/8/09 0:00
+DFCI_1045,,g923QHxK_6SOhERj,Control,Control,2/3/07 0:00
+DFCI_1046,,TpjEaE6oXuYk4ehT,Control,Control,7/13/06 0:00
+DFCI_1047,,jsIzUzilBjOjqH6C,Control,Control,5/28/15 0:00
+DFCI_1048,,TbDsErjKAYTvugxA,Control,Control,12/15/14 0:00
+DFCI_1050,,lLG79NQTsDrwVQdT,Control,Control,8/6/08 0:00
+DFCI_1051,,ztS3R9eO27aNpiAU,Control,Control,12/22/15 0:00
+DFCI_1053,,_9ICRzQeZBnSVCoe,Control,Control,12/9/10 0:00
+DFCI_1054,,WKkoBC79KQVoIlfO,Control,Control,4/6/11 0:00
+DFCI_1055,,DioFQIRzxxiQ3HIL,Control,Control,4/17/07 0:00
+DFCI_1056,,GOXOPPgMuLMtyhqo,Control,Control,11/30/13 0:00
+DFCI_1058,,-12qa_kZmlnEYmjR,Control,Control,3/2/12 0:00
+DFCI_1059,,1HkAs-oXkXuLObb2,Control,Control,5/14/12 0:00
+DFCI_1060,,Pj5-royfcAvG7gzF,Control,Control,10/27/08 0:00
+DFCI_1061,,bOs4moqHXsIzQUZ5,Control,Control,11/24/08 0:00
+DFCI_1062,,RdLgFZwaYQdwU-2r,Control,Control,3/14/14 0:00
+DFCI_1063,,7_2p_oZsq9e2BSfJ,Control,Control,1/4/14 0:00
+DFCI_1064,,iN8nbTr1c0r1kZk5,Control,Control,8/11/07 0:00
+DFCI_1065,,iKHGIOleto7PDCuH,Control,Control,8/15/12 0:00
+DFCI_1066,,uYWXyzsk8X7uFeIb,Control,Control,7/18/14 0:00
+DFCI_1067,,wTkJWlNsoJanM826,Control,Control,6/13/07 0:00
+DFCI_1068,,,Control,Control,1/13/14 0:00
+DFCI_1069,,0Vj9x0KzJzJkYwY_,Control,Control,12/19/04 0:00
+DFCI_1070,,V-Cusm7LAFKqvAsH,Control,Control,3/21/14 0:00
+DFCI_1071,,N62qQmlI6B6OtZQN,Control,Control,6/3/14 0:00
+DFCI_1072,,FZGRNS9EKkaDrW26,Control,Control,3/31/15 0:00
+DFCI_1073,,HLGcHgyTwvSDV5SO,Control,Control,9/23/11 0:00
+DFCI_1074,,7vO7c-Y_-Kzq31uz,Control,Control,6/8/11 0:00
+DFCI_1075,,jxm1KGIFo8t5xvzd,Control,Control,8/30/14 0:00
+DFCI_1076,,vJOU1VOTqMpZAfrG,Control,Control,10/22/13 0:00
+DFCI_1077,,bVyBSBU5sBPLV1D4,Control,Control,7/12/07 0:00
+DFCI_1078,,ZL5Uaz3WNL18cjX8,Control,Control,3/31/09 0:00
+DFCI_1079,,kd1tSK0PkFYCTlke,Control,Control,2/19/08 0:00
+DFCI_1080,,IBFaJJpyLqn7ZcHJ,Control,Control,11/18/13 0:00
+DFCI_1081,,_6sAtude5M6h0Esg,Control,Control,1/31/08 0:00
+DFCI_1082,,6-8vERLx4zXQNlle,Control,Control,5/13/11 0:00
+DFCI_1083,,UIs4qdgBPH3GwiJM,Control,Control,8/19/07 0:00
+DFCI_1084,,oncn7FGRc3J9uq3S,Control,Control,4/13/15 0:00
+DFCI_1085,,snXbmYMp_BIK_cIP,Control,Control,6/8/15 0:00
+DFCI_1086,,qDjRZG_YhjXagAmV,Control,Control,6/6/08 0:00
+DFCI_1087,,L8cbXLwe03y-lzrC,Control,Control,4/29/10 0:00
+DFCI_1089,,bQEx7VSfcMEnkLfh,Control,Control,4/24/14 0:00
+DFCI_1090,,eWraLGPjlrlgUsQH,Control,Control,4/21/14 0:00
+DFCI_1092,,Mu7MbOM3cX_Ho4f-,Control,Control,5/6/14 0:00
+DFCI_1093,,,Control,Control,7/12/12 0:00
+DFCI_1094,,RUmYDe5Nxb7U0pwK,Control,Control,6/5/11 0:00
+DFCI_1095,,XRks_HsECUPgHVZa,Control,Control,10/19/13 0:00
+DFCI_1096,,ld7ccsUZ_JnZ1kpx,Control,Control,8/13/08 0:00
+DFCI_1097,,ZZi1-KSGZjEQGrNs,Control,Control,6/2/12 0:00
+DFCI_1099,,qNRzdoTV6BLDvrrk,Control,Control,5/5/13 0:00
+DFCI_1100,,HSwHLof-DWc2UqOg,Control,Control,3/1/07 0:00
+DFCI_1101,,ejYxpj8QhMo2eKhI,Control,Control,2/27/15 0:00
+DFCI_1102,,9ymTSQa2lkYon4gs,Control,Control,11/1/07 0:00
+DFCI_1104,,rdmO4bxZvoyYOA2O,Control,Control,10/8/12 0:00
+DFCI_1105,,yHblPu-5xGTEyc5d,Control,Control,4/25/15 0:00
+DFCI_1106,,bbfDvW5CaEh42uwJ,Control,Control,2/19/05 0:00
+DFCI_1107,,bWkTOI7MM0grDCAQ,Control,Control,7/31/10 0:00
+DFCI_1108,,8YPFQMG4hj8WPvoI,Control,Control,12/28/06 0:00
+DFCI_1109,,epoACDP_YJolZoWr,Control,Control,12/29/11 0:00
+DFCI_1110,,kS8DIM8NHXE-_Cme,Control,Control,5/13/14 0:00
+DFCI_1111,,9cxD0Doid5Gggieo,Control,Control,9/12/14 0:00
+DFCI_1112,,L2YmDwj9dyH0I3Vx,Control,Control,2/10/05 0:00
+DFCI_1113,,,Control,Control,11/27/10 0:00
+DFCI_1114,,67kmsIR-SZrscN4I,Control,Control,12/27/06 0:00
+DFCI_1115,,edA2CmgoqxCi2eJS,Control,Control,9/15/06 0:00
+DFCI_1116,,kQiYpL9WViH6brxq,Control,Control,9/19/13 0:00
+DFCI_1117,,LCT75afKaAKN0t4s,Control,Control,9/22/09 0:00
+DFCI_1118,,Yw-riujazCknKYeQ,Control,Control,1/16/16 0:00
+DFCI_1119,,pIB_-oQY8s3GOEF-,Control,Control,11/29/13 0:00
+DFCI_1121,,TumFumy_DheR3dF_,Control,Control,5/5/08 0:00
+DFCI_1122,,35bjLsVUdcm1mvN-,Control,Control,2/11/15 0:00
+DFCI_1123,,DMQP1xp5Se_g-UiI,Control,Control,10/27/14 0:00
+DFCI_1124,,IRNsqZu15dT3PN4o,Control,Control,6/26/15 0:00
+DFCI_1125,,KR0sdiFmE2KiWez6,Control,Control,1/3/06 0:00
+DFCI_1126,,hEETb9l2Et7w50t1,Control,Control,3/7/14 0:00
+DFCI_1127,,Imn9VwEezMsXgXvE,Control,Control,3/24/14 0:00
+DFCI_1128,,_K6_geQ9gAKnpaz1,Control,Control,8/19/14 0:00
+DFCI_1129,,s0cBhBQFA-zY9RJv,Control,Control,8/8/11 0:00
+DFCI_1130,,sQfu9BDtVNaQ3e4W,Control,Control,5/1/11 0:00
+DFCI_1131,,Rck7fovft6cHd_mL,Control,Control,3/27/13 0:00
+DFCI_1132,,BKm_hQV6K3FaNytN,Control,Control,10/21/14 0:00
+DFCI_1133,,w7t2Is84BtNVUvG1,Control,Control,10/27/05 0:00
+DFCI_1134,,ewoAbu3nkWvFF-Rj,Control,Control,8/14/14 0:00
+DFCI_1135,,#NAME?,Control,Control,10/6/11 0:00
+DFCI_1136,,PVC-Ty2zOq0d-Hqi,Control,Control,6/18/12 0:00
+DFCI_1137,,2CRUndSkYnakH33q,Control,Control,2/5/15 0:00
+DFCI_1138,,lI3lDu0FEBKDxiDm,Control,Control,4/8/10 0:00
+DFCI_1139,,dzUVjt1myFH-2qz9,Control,Control,2/3/05 0:00
+DFCI_1140,,c_B7LQ0sNoxRLlLf,Control,Control,9/4/14 0:00
+DFCI_1141,,l6FNYrT4rlNxChsm,Control,Control,4/7/14 0:00
+DFCI_1142,,VZUDJI4CNPk9RYGj,Control,Control,12/30/08 0:00
+DFCI_1143,,oLlKK9awInl3AHcT,Control,Control,3/26/10 0:00
+DFCI_1145,,P79f1Li-9nRo4VqX,Control,Control,10/10/07 0:00
+DFCI_1146,,Q_9mW3I4GHxNXZ8Q,Control,Control,5/27/09 0:00
+DFCI_1147,,_MKLs6_f_gq1sLOI,Control,Control,4/6/11 0:00
+DFCI_1148,,NiFkEPtohyQOaVgz,Control,Control,3/30/11 0:00
+DFCI_1149,,c73OCCgp9BX4pRZv,Control,Control,4/11/13 0:00
+DFCI_1150,,bhm-nySS9Ldpp7oi,Control,Control,5/8/12 0:00
+DFCI_1151,,XbzkMfiHONQE-WQn,Control,Control,9/30/12 0:00
+DFCI_1152,,YTqIBS8gfXqxY58w,Control,Control,6/22/14 0:00
+DFCI_1153,,8h8iAMXU0qWOmgOB,Control,Control,12/21/04 0:00
+DFCI_1154,,B-g8pc7Qt_cQpzlg,Control,Control,4/8/14 0:00
+DFCI_1155,,rBlgWdPEIj-dTFJt,Control,Control,10/20/05 0:00
+DFCI_1157,,#NAME?,Control,Control,10/8/13 0:00
+DFCI_1158,,tOH4vAeLbK2NHLB4,Control,Control,3/12/09 0:00
+DFCI_1159,,GQlSkeAvtaCRqy5D,Control,Control,2/13/15 0:00
+DFCI_1161,,1yhwhyb0cIe5sAs7,Control,Control,5/9/12 0:00
+DFCI_1162,,O8Ler3Oe9Zy1f8L7,Control,Control,1/30/10 0:00
+DFCI_1163,,9c8YqasCV4suTs5f,Control,Control,12/28/06 0:00
+DFCI_1164,,r6zpLKwkOEBEhWIK,Control,Control,3/5/12 0:00
+DFCI_1165,,1A8UTgrWl_kGZktC,Control,Control,8/8/14 0:00
+DFCI_1166,,V1XDnf-_LFCfg9JH,Control,Control,3/20/15 0:00
+DFCI_1168,,VcZ5VJW-nIaVZsMl,Control,Control,11/6/13 0:00
+DFCI_1169,,7sH4d0s-KDUlzkzM,Control,Control,6/30/11 0:00
+DFCI_1171,,nWlgKL5K7M-prW3i,Control,Control,10/24/07 0:00
+DFCI_1172,,dgrUqgaYL_beZGob,Control,Control,10/1/13 0:00
+DFCI_1173,,d8y5zdU7HUsfNkP7,Control,Control,1/30/15 0:00
+DFCI_1174,,ienqywjHABZD-vT3,Control,Control,4/20/15 0:00
+DFCI_1175,,swkJTEX-UeB1ULFC,Control,Control,7/15/11 0:00
+DFCI_1177,,MhVaw_EtS8JLH69P,Control,Control,9/9/14 0:00
+DFCI_1178,,tz5W3-P0lIFg-Dp_,Control,Control,4/30/08 0:00
+DFCI_1179,,SK6xTKRxw7dTkN2u,Control,Control,5/10/13 0:00
+DFCI_1180,,fT97IUZibxxLDy1P,Control,Control,6/5/07 0:00
+DFCI_1181,,Nv9WobHNl3cxpxoC,Control,Control,6/5/14 0:00
+DFCI_1184,,i0biS-IaJWBAii6U,Control,Control,4/27/12 0:00
+DFCI_1185,,pbJ_LkQDuC-du4qD,Control,Control,3/7/12 0:00
+DFCI_1186,,7Ans8taqcU7lKdmy,Control,Control,1/17/08 0:00
+DFCI_1187,,IsGPQg5I_--7vKIE,Control,Control,11/23/09 0:00
+DFCI_1188,,a81hCid8moCbHwzB,Control,Control,2/15/06 0:00
+DFCI_1189,,rGJBfHBAV5hvFKsz,Control,Control,7/31/14 0:00
+DFCI_1190,,jPQAAyPrKrnqg_Je,Control,Control,9/28/06 0:00
+DFCI_1192,,a5Kku3ZgOQ09x3NP,Control,Control,11/2/11 0:00
+DFCI_1193,,S9nDZItzGqyLo4aW,Control,Control,8/2/11 0:00
+DFCI_1194,,ayp4nJoyAMOceII9,Control,Control,5/30/15 0:00
+DFCI_1195,,pdMQERYiOXm0HVVA,Control,Control,12/5/12 0:00
+DFCI_1196,,XJg1cKI0W2K0UgFU,Control,Control,2/23/15 0:00
+DFCI_1197,,RLpDr9xwDYGiIXbf,Control,Control,3/5/15 0:00
+DFCI_1198,,bPNzIy2OjfJkXkPU,Control,Control,11/10/07 0:00
+DFCI_1199,,KmZTAkd2fIcxBe_z,Control,Control,12/24/09 0:00
+DFCI_1200,,13I2W2dFlXHMLl_m,Control,Control,2/15/12 0:00
+DFCI_1201,,NjD4eeIXJnwacZI8,Control,Control,10/30/12 0:00
+DFCI_1202,,aAHdLdg5EXgg-v8d,Control,Control,6/5/15 0:00
+DFCI_1203,,SF9IOotYWqs0yTb9,Control,Control,12/16/13 0:00
+DFCI_1204,,EaIrCxUuUeqLGI5y,Control,Control,4/25/14 0:00
+DFCI_1207,,I3hJYK26keFSrOBd,Control,Control,7/7/06 0:00
+DFCI_1208,,Muk8rgTRNb3Tr49Z,Control,Control,1/8/15 0:00
+DFCI_1209,,GV-qSigjI4MADueb,Control,Control,9/17/14 0:00
+DFCI_1210,,HWNqwzMGc2zMJPh7,Control,Control,2/24/16 0:00
+DFCI_1211,,UGSRQ9xJwACjERKV,Control,Control,6/5/08 0:00
+DFCI_1212,,E8pqezBhJmUV5kyS,Control,Control,4/7/14 0:00
+DFCI_1213,,D1SrVrg6o-_3cAUr,Control,Control,4/17/09 0:00
+DFCI_1214,,gtCUAYRGoB2jdMUA,Control,Control,3/30/12 0:00
+DFCI_1215,,zrDo6Adt1bOzPAQ4,Control,Control,6/1/12 0:00
+DFCI_1216,,NKrR1oOmgME5iIRE,Control,Control,9/23/13 0:00
+DFCI_1217,,dYqYUa2srdxrOgdb,Control,Control,1/16/13 0:00
+DFCI_1218,,AN3luPuun2QAj4qo,Control,Control,5/13/13 0:00
+DFCI_1219,,iupadWhx82bvPas7,Control,Control,7/25/13 0:00
+DFCI_1220,,xkZayHqeKaheliNV,Control,Control,2/5/15 0:00
+DFCI_1222,,bY40ORZhKRILrDaR,Control,Control,4/20/09 0:00
+DFCI_1223,,j4wGH2vsD1Xv64cz,Control,Control,5/2/08 0:00
+DFCI_1224,,R7Xbqb6aikm-GR7v,Control,Control,1/25/11 0:00
+DFCI_1225,,cMogItw-xTA1VaSS,Control,Control,3/10/13 0:00
+DFCI_1226,,tgwXcbfMcKVyapcs,Control,Control,10/28/09 0:00
+DFCI_1227,,h5Iws9cSllubEY-Y,Control,Control,8/1/07 0:00
+DFCI_1229,,Mx65eSqzE59xfioz,Control,Control,3/15/08 0:00
+DFCI_1230,,QCfG2dApyeo9_Ywj,Control,Control,4/27/14 0:00
+DFCI_1231,,BcwGVNRSifkligbV,Control,Control,8/11/13 0:00
+DFCI_1232,,RzyoX7bVRvSmrVBb,Control,Control,9/10/04 0:00
+DFCI_1233,,qpzHbpxHRMsbaFZX,Control,Control,8/8/14 0:00
+DFCI_1234,,_ntzkuNU8hsEi7CY,Control,Control,3/30/12 0:00
+DFCI_1235,,aNSZ9LwBfz1RO0_l,Control,Control,6/20/07 0:00
+DFCI_1236,,QCDeX9o4646b-xXi,Control,Control,3/1/16 0:00
+DFCI_1237,,O1PRBzw6QSJ3RjJa,Control,Control,6/5/12 0:00
+DFCI_1238,,b9i3DSQ30Nspud-N,Control,Control,12/11/14 0:00
+DFCI_1239,,,Control,Control,4/12/15 0:00
+DFCI_1240,,-vpUsrjwUMM4kqu-,Control,Control,8/9/05 0:00
+DFCI_1242,,JquW6G-d17EM-sgG,Control,Control,3/30/15 0:00
+DFCI_1243,,9-dZGDu7MTprYBjF,Control,Control,9/11/13 0:00
+DFCI_1244,,KErkbEuM7O8r6jyv,Control,Control,1/18/13 0:00
+DFCI_1245,,6Uo_Hw_NzADJvlIA,Control,Control,1/12/15 0:00
+DFCI_1246,,GYy0qxlo6WnkWFJW,Control,Control,3/10/15 0:00
+DFCI_1247,,rzgKd9rdfXIMB-3Z,Control,Control,12/26/08 0:00
+DFCI_1248,,DKF42xgozkRpQib6,Control,Control,2/26/14 0:00
+DFCI_1249,,_BoZK3LgVilronf0,Control,Control,9/24/12 0:00
+DFCI_1250,,pGkdsCD1DRS1ipN0,Control,Control,12/29/11 0:00
+DFCI_1251,,ALeEbjJ1Xc4haqpB,Control,Control,3/19/13 0:00
+DFCI_1252,,SXE2NS0_N_3s5vkU,Control,Control,4/1/13 0:00
+DFCI_1253,,Trzj6BUv3uajQqPC,Control,Control,12/31/12 0:00
+DFCI_1254,,EuQ6K-KEWGYdG-WL,Control,Control,10/12/14 0:00
+DFCI_1255,,8ljHnCiM_eT-3Zuh,Control,Control,9/18/15 0:00
+DFCI_1256,,0Cr58N3noS7vwrGT,Control,Control,1/31/14 0:00
+DFCI_1257,,cC6TUj2fR-yH0AcM,Control,Control,1/15/08 0:00
+DFCI_1258,,wxpdpNtc019-Ev9X,Control,Control,6/20/14 0:00
+DFCI_1259,,Nl-wXqsIj8wAtoK2,Control,Control,1/29/13 0:00
+DFCI_1260,,ATBnJ3bG4BAVMphT,Control,Control,5/11/15 0:00
+DFCI_1261,,WziieoN-u6nVdUhi,Control,Control,5/17/11 0:00
+DFCI_1262,,bK4zncpn8Rpz1MSW,Control,Control,6/28/13 0:00
+DFCI_1263,,dKLsKPuijhAFsBWh,Control,Control,11/4/11 0:00
+DFCI_1264,,R5S8knFNLCCipfoz,Control,Control,2/13/14 0:00
+DFCI_1265,,_mwQPoLeU6U5Bd5C,Control,Control,4/13/11 0:00
+DFCI_1267,,O2DK6cXOp9nNOil8,Control,Control,9/30/11 0:00
+DFCI_1268,,GDFJuYiabJljiOHV,Control,Control,11/20/15 0:00
+DFCI_1269,,jqntE85Dbi2OWHZl,Control,Control,5/5/15 0:00
+DFCI_1270,,-c-vqd8BnBgAQQJH,Control,Control,7/17/09 0:00
+DFCI_1271,,cjRi013QyqPyQU6c,Control,Control,11/1/12 0:00
+DFCI_1272,,9pCprSDPy3xzJMzr,Control,Control,7/16/10 0:00
+DFCI_1273,,9aSrXCyibVuqtGFZ,Control,Control,6/10/08 0:00
+DFCI_1274,,V1uYaD-am4uKCwFT,Control,Control,7/24/13 0:00
+DFCI_1275,,APWoxNY9BmT-fXTX,Control,Control,11/19/13 0:00
+DFCI_1276,,RS-P_tIy-1wgBpWg,Control,Control,1/23/13 0:00
+DFCI_1277,,FoS4F1F2SRWZvHmj,Control,Control,11/8/12 0:00
+DFCI_1278,,CpXdPMQ33YEOBxQ1,Control,Control,1/18/13 0:00
+DFCI_1279,,B-ZMaIrxJ7g0VdG3,Control,Control,6/14/06 0:00
+DFCI_1280,,9Dzvwku6wWnYytuQ,Control,Control,3/21/12 0:00
+DFCI_1281,,xSZIYtACewZPYTuB,Control,Control,12/4/06 0:00
+DFCI_1282,,1igeGmwynMh32W7_,Control,Control,5/23/14 0:00
+DFCI_1283,,kAuLejXb9CsO9leI,Control,Control,6/8/10 0:00
+DFCI_1284,,t853lnXIeXxsYMOs,Control,Control,10/4/15 0:00
+DFCI_1285,,laBW6OxTMWYh_1Hu,Control,Control,3/23/07 0:00
+DFCI_1286,,Dryx3YswfRvmL5Pe,Control,Control,3/2/16 0:00
+DFCI_1287,,9ad1FbEfpCbfP7G4,Control,Control,5/24/07 0:00
+DFCI_1288,,vOt8F42c-yYi48Uq,Control,Control,2/2/10 0:00
+DFCI_1289,,9rZQL6Q8x9ndPbr0,Control,Control,12/3/12 0:00
+DFCI_1290,,t9840HIsL0lP5F9w,Control,Control,10/23/11 0:00
+DFCI_1291,,BNuRwEocjPepbx1Y,Control,Control,7/15/11 0:00
+DFCI_1292,,RGylMzm-jQEJJwLL,Control,Control,5/27/12 0:00
+DFCI_1293,,IfXIM-Gnzwubd9cF,Control,Control,12/9/14 0:00
+DFCI_1294,,GkwhFNSXXrQE-dIh,Control,Control,5/1/14 0:00
+DFCI_1295,,J8qkx3BLCUk42Tuh,Control,Control,4/10/14 0:00
+DFCI_1296,,GVa-pjgqYXVTVot-,Control,Control,7/17/12 0:00
+DFCI_1297,,4baCh5xVfhPHQAVH,Control,Control,11/15/11 0:00
+DFCI_1298,,O49Wk2IyM_1jciMV,Control,Control,9/1/05 0:00
+DFCI_1299,,pvT23sm-faYpAUuy,Control,Control,3/15/13 0:00
+DFCI_1300,,jG9ortblT3zvhJee,Control,Control,5/6/13 0:00
+DFCI_1301,,xqkUR_Wt8gx5HflO,Control,Control,8/17/05 0:00
+DFCI_1302,,m45FySWtfW4duA4X,Control,Control,5/28/13 0:00
+DFCI_1303,,Jb0Mo0ijxSKcstpx,Control,Control,10/3/13 0:00
+DFCI_1304,,t2R-wRrOaAFgz7Xo,Control,Control,9/28/04 0:00
+DFCI_1306,,kddVew1j-xYYksjv,Control,Control,2/18/12 0:00
+DFCI_1307,,QgadmYjpGTvdU1Yg,Control,Control,12/10/13 0:00
+DFCI_1309,,eoqQJT_iMaRjWoMA,Control,Control,4/16/12 0:00
+DFCI_1310,,DbxXme5QQvTmcsEP,Control,Control,3/23/14 0:00
+DFCI_1312,,EXpYtT6lZFXagPPP,Control,Control,4/19/12 0:00
+DFCI_1314,,4Kcru_MlUUEgmT3m,Control,Control,8/8/06 0:00
+DFCI_1315,,E8d9STt0iTVKKk03,Control,Control,2/23/06 0:00
+DFCI_1316,,Fmz0AB-JtR4swcC-,Control,Control,9/15/07 0:00
+DFCI_1317,,bocz1IHYAZjbtoca,Control,Control,9/29/09 0:00
+DFCI_1318,,fEpKfy2WYejJS4PX,Control,Control,5/12/15 0:00
+DFCI_1319,,LwsjWp2B9vVUznzS,Control,Control,7/22/14 0:00
+DFCI_1322,,XB56sswE47bnDmc6,Control,Control,12/9/10 0:00
+DFCI_1324,,h4P3hmxDfu3DOyEO,Control,Control,12/4/14 0:00
+DFCI_1325,,#NAME?,Control,Control,3/20/06 0:00
+DFCI_1326,,E47Hnvyk8TnAxvtu,Control,Control,11/18/13 0:00
+DFCI_1327,,dRMLZbbUUXFr-f8S,Control,Control,4/8/15 0:00
+DFCI_1328,,SCn-vuhB4_Gfbjq8,Control,Control,11/16/13 0:00
+DFCI_1330,,QRZJV7Pa2OMthXmD,Control,Control,2/14/09 0:00
+DFCI_1331,,6DNk1NDeaw02ptee,Control,Control,8/2/08 0:00
+DFCI_1332,,QqTP5xPJJtzKPptd,Control,Control,7/31/12 0:00
+DFCI_1333,,cgVIlck47T8J3sVa,Control,Control,10/16/07 0:00
+DFCI_1334,,LTazIjI1bIH_J_x5,Control,Control,2/18/10 0:00
+DFCI_1335,,psWmnHxlh4xTTJr2,Control,Control,1/9/12 0:00
+DFCI_1336,,Pu4R-BG37HCeTmfa,Control,Control,1/12/15 0:00
+DFCI_1338,,t5HvG8r0K04Ad-Jn,Control,Control,2/15/15 0:00
+DFCI_1339,,8PmW-9qlK_s5cH0G,Control,Control,3/13/15 0:00
+DFCI_1340,,MXMv-r-U1qpiHofx,Control,Control,8/24/11 0:00
+DFCI_1341,,frs7sr3PkiR-xKT4,Control,Control,8/29/07 0:00
+DFCI_1342,,8QAsnpDECEGd_534,Control,Control,6/13/14 0:00
+DFCI_1344,,OBYc53KIwB_2tXqY,Control,Control,2/6/08 0:00
+DFCI_1345,,XGBAidmzbHqnqzrI,Control,Control,11/15/10 0:00
+DFCI_1346,,mWuogqAD38sFtryl,Control,Control,12/23/13 0:00
+DFCI_1347,,RaQbcf1kHF6yvEfG,Control,Control,6/30/09 0:00
+DFCI_1348,,-Da-6HQkGc2aLbWc,Control,Control,8/2/11 0:00
+DFCI_1349,,xhZwy7_d8dBmY-Ym,Control,Control,8/4/09 0:00
+DFCI_1350,,3ZpKOP0cFsB8PNt4,Control,Control,11/29/13 0:00
+DFCI_1351,,RT9rqf8Zrihy5Woi,Control,Control,5/1/07 0:00
+DFCI_1352,,1trdPdIolI1Q2sf-,Control,Control,5/12/08 0:00
+DFCI_1353,,qZOrXtIzK5vMXXGt,Control,Control,12/30/11 0:00
+DFCI_1354,,mo_UOcTvrqfvyjAw,Control,Control,5/1/08 0:00
+DFCI_1355,,QgHJG7Zj55i9n88w,Control,Control,5/1/14 0:00
+DFCI_1356,,j-M34vonKwsKaKyL,Control,Control,7/3/13 0:00
+DFCI_1357,,02ByFB6UvXO3h0xc,Control,Control,11/23/12 0:00
+DFCI_1358,,Bf6c1laeAbsbz_KC,Control,Control,8/2/06 0:00
+DFCI_1359,,1UqhEZdtgjl5L4Y9,Control,Control,6/18/08 0:00
+DFCI_1360,,wMHFJWypWVrbQYuo,Control,Control,3/13/14 0:00
+DFCI_1361,,Y9FX538TQhh890FB,Control,Control,2/27/14 0:00
+DFCI_1362,,FYcNw65T59W3mQRm,Control,Control,8/3/12 0:00
+DFCI_1364,,V9q6nfVv5FLXuU-9,Control,Control,8/30/06 0:00
+DFCI_1365,,7fYJinyxH5dJMJqk,Control,Control,12/12/14 0:00
+DFCI_1366,,GYaVYkg5DfFi_KhQ,Control,Control,4/25/12 0:00
+DFCI_1367,,F7qpqxA0a38MGCHi,Control,Control,10/1/13 0:00
+DFCI_1369,,32CRmgXon787kfDl,Control,Control,10/26/15 0:00
+DFCI_1371,,gydFfumjXPwT9Sr3,Control,Control,12/8/10 0:00
+DFCI_1374,,N-GaCC4WaUDgNFAs,Control,Control,1/26/15 0:00
+DFCI_1375,,DVBIm6fpzSExzLVr,Control,Control,2/4/09 0:00
+DFCI_1377,,X0E7WPypH_dpKg8-,Control,Control,3/20/13 0:00
+DFCI_1378,,JJhUYmLS9E25XVWd,Control,Control,1/25/12 0:00
+DFCI_1379,,fedV5V4AUXPzt4tH,Control,Control,4/25/12 0:00
+DFCI_1380,,Ba-q7_Vczo2rJiwW,Control,Control,12/29/14 0:00
+DFCI_1381,,u_4IkdMP8a7f2WV0,Control,Control,9/14/10 0:00
+DFCI_1382,,4rD5UdQwNqAf2oJB,Control,Control,1/28/15 0:00
+DFCI_1383,,1U1YMs-fiDy8LSQD,Control,Control,3/16/09 0:00
+DFCI_1384,,hnMe4EAkbdFPlwz4,Control,Control,5/6/10 0:00
+DFCI_1385,,SDVlHW6oYPcxuLt-,Control,Control,11/16/14 0:00
+DFCI_1386,,2J8bxpT4FiNKENsJ,Control,Control,4/22/05 0:00
+DFCI_1400,,OHBraJlsqJcJ1wUq,Control,Control,7/18/15 0:00
+DFCI_1448,,FQgAhCiCikyQYKqF,Control,Control,2/25/11 0:00
+DFCI_1449,,ymMBJeUhHxs4lw1q,Control,Control,5/1/15 0:00
+DFCI_1451,,fUsFsrHmg1XGQDtg,Control,Control,5/30/11 0:00
+DFCI_1452,,pD_-M58drj6-6cRs,Control,Control,10/8/12 0:00

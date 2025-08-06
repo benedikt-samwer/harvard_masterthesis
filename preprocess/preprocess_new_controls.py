@@ -195,13 +195,13 @@ def preprocess_controls(
 
 # === Example usage ===
 if __name__ == "__main__":
-    TXT_PATH    = "/home/benedikt/Bens_IRP/txt_files/ct_seg_pairs.txt"
-    OUTPUT      = "/home/benedikt/Bens_IRP/data_archive/Loads_of_new_controls"
+    TXT_PATH    = "/home/benedikt/Bens_IRP/txt_files/old_txts/ct_seg_pairs.txt"
+    OUTPUT      = "/home/benedikt/Bens_IRP/new_controls/loads_of_new_controls"
     SPACING     = (0.8, 0.8, 2.0)
     SHAPE       = (192, 128, 64)
     LABEL       = 1
     MARGIN      = 2
-    LIMIT       = 1000   # or None to process all
+    LIMIT       = 5000   # or None to process all
 
     preprocess_controls(
         txt_file=TXT_PATH,

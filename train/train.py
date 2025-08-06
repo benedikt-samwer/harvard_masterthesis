@@ -379,8 +379,9 @@ all_case_dirs = [
 ]
 
 
-control_txt = "/home/benedikt/Bens_IRP/txt_files/txt_tests/train_control.txt"
-allowed_case_txts = ["/home/benedikt/Bens_IRP/txt_files/txt_tests/train_ids.txt"]
+control_txt = "/home/benedikt/Bens_IRP/txt_files/all_controls.txt"
+allowed_case_txts = ["/home/benedikt/Bens_IRP/txt_files/dx_new_without_predx.txt", 
+                     "/home/benedikt/Bens_IRP/txt_files/dx_without_predx.txt"]
 
 filtered_case_paths = filter_case_paths(all_case_dirs, allowed_case_txts)
 filtered_control_paths = load_control_paths_from_txt(control_txt)
@@ -550,5 +551,5 @@ for epoch in range(1, n_epochs + 1):
     print(f" → Training   — loss: {epoch_loss:.4f}, acc: {epoch_acc:.4f}")
     scheduler.step(test_loss)
 
-torch.save(model.state_dict(), "saved_models/3d_resnet_txt_tests_mixed.pth")
+torch.save(model.state_dict(), "saved_models/3d_resnet_no_new_controls.pth")
 
