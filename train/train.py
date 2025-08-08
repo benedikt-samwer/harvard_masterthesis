@@ -15,6 +15,7 @@ from pathlib import Path
 from torch.utils.data import ConcatDataset, Subset
 from sklearn.model_selection import train_test_split
 import sys
+import random
 
 # Model definition (unchanged)
 class SEBlock(nn.Module):
@@ -209,7 +210,7 @@ class PancreasDataset(Dataset):
 
         # Label detection
         fname = path.name
-        if fname.startswith("Case__") or fname.startswith("case___"):
+        if fname.startswith("Case__") or fname.startswith("case__"):
             y = 1
         else:
             y = 0
@@ -230,44 +231,7 @@ from pathlib import Path
 import re
 from pathlib import Path
 
-# def filter_case_paths(case_dirs, allowed_txts):
-#     """
-#     case_dirs: list of dx/dx_new directories
-#     allowed_txts: list of txt files containing allowed patient IDs
-#     """
-#     # load allowed IDs
-#     allowed_ids = set()
-#     for txt in allowed_txts:
-#         with open(txt) as f:
-#             for line in f:
-#                 allowed_ids.add(line.strip())
 
-#     all_case_files = []
-#     filtered_paths = []
-
-#     for d in case_dirs:
-#         all_case_files.extend(Path(d).glob("*.npy"))
-#         for f in Path(d).glob("*.npy"):
-#             name = f.name
-
-#             if name.startswith("Case__"):  # dx_new
-#                 pid = name.split("__", 1)[-1].split("_")[0]
-
-#             elif name.startswith("case___"):  # dx
-#                 stem = f.stem  # "case___t48XD1q57NWkY5m_01436"
-#                 pid = stem.replace("case___", "", 1)
-#                 pid = re.sub(r'_\d{5}$', '', pid)  # remove last _xxxxx
-
-#             else:
-#                 continue
-
-#             if pid in allowed_ids:
-#                 filtered_paths.append(f)
-
-#     print(f"📊 Initial case files: {len(all_case_files)}")
-#     print(f"✅ Filtered {len(filtered_paths)} case files from {len(allowed_ids)} allowed patients")
-
-#     return filtered_paths
 
 import re
 from pathlib import Path
@@ -339,14 +303,18 @@ def load_control_paths_from_txt(txt_file):
     return paths
 
 
+seed = 41
+random.seed(seed); np.random.seed(seed); torch.manual_seed(seed); torch.cuda.manual_seed_all(seed)
+
+
 # Training setup
 device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
 
 model = KorfiatisPancreasNet().to(device)
 
-criterion = nn.BCEWithLogitsLoss()
 
-optimizer = optim.Adam(model.parameters(), lr=2e-3)
+
+optimizer = optim.Adam(model.parameters(), lr=4e-3)
 
 scheduler = optim.lr_scheduler.ReduceLROnPlateau(
     optimizer, 
@@ -357,89 +325,125 @@ scheduler = optim.lr_scheduler.ReduceLROnPlateau(
 
 
 
-
-# control_dir  = "/home/benedikt/Bens_IRP/preprocess/binary_stacked/controls_new"
-
-# allowed_txts = [
-#     "/home/benedikt/Bens_IRP/txt_files/txt_tests/train_ids.txt"#,
-#    # "/home/benedikt/Bens_IRP/txt_files/dx_without_predx.txt"
-# ]
-# filtered_case_paths = filter_case_paths(all_case_dirs, allowed_txts)
-
-# case_ds = PancreasDataset(filtered_case_paths, transform=None)  # assuming your Dataset supports explicit paths
-
-# control_ds = PancreasDataset(control_dir, transform=None)
-
-# train_ds = ConcatDataset([case_ds, control_ds])
-# train_ds.paths = case_ds.paths + control_ds.paths
-
 all_case_dirs = [
     "/home/benedikt/Bens_IRP/preprocess/binary_stacked/dx_new",
     "/home/benedikt/Bens_IRP/preprocess/binary_stacked/dx",
 ]
 
 
-control_txt = "/home/benedikt/Bens_IRP/txt_files/all_controls.txt"
-allowed_case_txts = ["/home/benedikt/Bens_IRP/txt_files/dx_new_without_predx.txt", 
-                     "/home/benedikt/Bens_IRP/txt_files/dx_without_predx.txt"]
+control_txt = "/home/benedikt/Bens_IRP/txt_files/txt_tests/train_control.txt"
+allowed_case_txts = ["/home/benedikt/Bens_IRP/txt_files/txt_tests/train_ids.txt"]
 
+
+
+# ---------------- CLEAN START (after defining all_case_dirs, control_txt, allowed_case_txts) ----------------
 filtered_case_paths = filter_case_paths(all_case_dirs, allowed_case_txts)
 filtered_control_paths = load_control_paths_from_txt(control_txt)
 
-case_ds    = PancreasDataset(filtered_case_paths, transform=None)
-control_ds = PancreasDataset(filtered_control_paths, transform=None)
+print(f"Trainable case files (without predx patients): {len(filtered_case_paths)}")
+print(f"All control files available: {len(filtered_control_paths)}")
 
-train_ds = ConcatDataset([case_ds, control_ds])
-train_ds.paths = case_ds.paths + control_ds.paths
+# --- NEW VALIDATION SPLIT ---
+import random, re
+random.seed(41)
+
+dx_with_predx_txt = "/home/benedikt/Bens_IRP/txt_files/txt_tests/test_ids.txt"
+
+VAL_CASE_PATIENT_LIMIT = 150      # e.g., 150 or None
+VAL_CONTROL_MULTIPLIER = 1         # controls per *file* in val; tweak if you want
+
+# helper: extract patient id (same as in filter_case_paths)
+def extract_pid_from_fname(path):
+    name = path.name
+    if name.startswith("Case__"):
+        return name.split("__",1)[1].split("_",1)[0]
+    elif name.startswith("case__"):
+        stem = path.stem.replace("case__","",1)
+        return re.sub(r'_\d{5}$', "", stem)
+    return None
+
+# 1) Build val cases from dx_with_predx
+val_case_all_paths = filter_case_paths(all_case_dirs, [dx_with_predx_txt])
+
+pid2files = {}
+for p in val_case_all_paths:
+    pid = extract_pid_from_fname(p)
+    if pid is None: 
+        continue
+    pid2files.setdefault(pid, []).append(p)
+
+val_pids = list(pid2files.keys())
+if VAL_CASE_PATIENT_LIMIT is not None:
+    VAL_CASE_PATIENT_LIMIT = min(VAL_CASE_PATIENT_LIMIT, len(val_pids))
+    random.shuffle(val_pids)
+    val_pids = val_pids[:VAL_CASE_PATIENT_LIMIT]
+
+# Choose how many files per *case patient* to include in validation
+VAL_FILES_PER_CASE_PATIENT = 1   # set None to use all files per patient
+
+# Make val_case_paths with per-patient cap
+val_case_paths = []
+for pid in val_pids:
+    files = pid2files[pid]
+    random.shuffle(files)
+    if VAL_FILES_PER_CASE_PATIENT is None:
+        val_case_paths.extend(files)
+    else:
+        val_case_paths.extend(files[:VAL_FILES_PER_CASE_PATIENT])
+
+print(f"Val case patients: {len(val_pids)} | Val case files: {len(val_case_paths)}")
+
+# Sample validation controls *per patient count*, not per file count
+num_val_controls = min(len(filtered_control_paths),
+                       len(val_pids) * VAL_CONTROL_MULTIPLIER)
+val_control_paths = random.sample(filtered_control_paths, k=num_val_controls)
+print(f"Val control files: {len(val_control_paths)}")
+
+# 3) Train sets
+train_case_paths    = filtered_case_paths
+train_control_paths = [p for p in filtered_control_paths if p not in val_control_paths]
+
+# Re-create criterion with class weighting (pos_weight = neg/pos)
+pos = max(1, len(train_case_paths))
+neg = max(1, len(train_control_paths))
+pos_w = torch.tensor([neg / pos], device=device, dtype=torch.float32)
+criterion = nn.BCEWithLogitsLoss(pos_weight=pos_w)
+print(f"Using BCEWithLogitsLoss(pos_weight={pos_w.item():.3f})")
 
 
+# --- Sanity: no patient overlap between train-cases and val-cases
+def pids_from_paths(paths): 
+    return {extract_pid_from_fname(p) for p in paths if extract_pid_from_fname(p) is not None}
+assert pids_from_paths(train_case_paths).isdisjoint(pids_from_paths(val_case_paths)), \
+    "Leakage: some patients appear in both train and val!"
 
-# 4) Count how many of each
-num_cases    = len(case_ds)
-num_controls = len(control_ds)
-print(f"Number of cases: {num_cases}, Number of controls: {num_controls}")
-print(f"Total samples: {len(train_ds)}")
+print(f"Train cases: {len(train_case_paths)} | Train controls: {len(train_control_paths)}")
+print(f" Val  cases: {len(val_case_paths)} |  Val  controls: {len(val_control_paths)}")
 
-# 5) Build your stratification labels
-all_indices = list(range(len(train_ds)))
-all_labels  = [1] * len(case_ds) + [0] * len(control_ds)  # 1=Case, 0=Control
+# 4) Datasets (augment train only)
+train_case_ds    = PancreasDataset(train_case_paths, transform=transform)
+train_control_ds = PancreasDataset(train_control_paths, transform=transform)
+val_case_ds      = PancreasDataset(val_case_paths,   transform=None)
+val_control_ds   = PancreasDataset(val_control_paths, transform=None)
 
-# 6) Split
-train_idx, test_idx = train_test_split(
-    all_indices,
-    test_size=0.2,
-    stratify=all_labels,
-    random_state=41
-)
+train_ds = ConcatDataset([train_case_ds, train_control_ds])
+val_ds   = ConcatDataset([val_case_ds,   val_control_ds])
 
-train_subset = Subset(train_ds, train_idx)
-test_subset  = Subset(train_ds, test_idx)
+print(f"[TRAIN] total: {len(train_ds)}")
+print(f"[VAL]   total: {len(val_ds)}")
 
-# DataLoaders
-train_loader = DataLoader(train_subset, batch_size=4, shuffle=True, num_workers=0, pin_memory=True, drop_last=True)
-test_loader = DataLoader(test_subset, batch_size=4, shuffle=False, num_workers=0, pin_memory=True, drop_last=True)
-
-# build the actual file-paths for each subset
-train_paths = [ train_ds.paths[i] for i in train_idx ]
-test_paths  = [ train_ds.paths[i] for i in test_idx  ]
-
-# count cases vs controls
-train_cases    = sum(all_labels[i] == 1 for i in train_idx)
-train_controls = sum(all_labels[i] == 0 for i in train_idx)
-
-test_cases     = sum(all_labels[i] == 1 for i in test_idx)
-test_controls  = sum(all_labels[i] == 0 for i in test_idx)
-
-
-print(f"Train cases: {train_cases}, Train controls: {train_controls}")
-print(f"Test  cases: {test_cases}, Test  controls: {test_controls}")
-
-
-# Verify data shape
+# 5) Loaders
+BATCH_SIZE = 8  # bump later if VRAM allows
+train_loader = DataLoader(train_ds, batch_size=BATCH_SIZE, shuffle=True,
+                          num_workers=4, pin_memory=True, drop_last=True)
+val_loader   = DataLoader(val_ds,   batch_size=BATCH_SIZE, shuffle=False,
+                          num_workers=4, pin_memory=True, drop_last=False)
+val_criterion = nn.BCEWithLogitsLoss()
+# 6) Quick sanity check of a batch
 x, y = next(iter(train_loader))
-print(x.shape)   # Should be: torch.Size([batch_size, 2, D, H, W])
-print(x.dtype)   # Should be torch.float32
-print(x.min(), x.max())  # Check it’s normalized ~[0,1]
+print(x.shape, x.dtype, x.min().item(), x.max().item())
+# ---------------- END CLEAN BLOCK ----------------
+
 
 scaler = torch.amp.GradScaler('cuda')
 torch.backends.cudnn.benchmark = True
@@ -449,28 +453,22 @@ train_losses = []
 val_losses = []
 train_accuracies = []
 val_accuracies = []
-use_tqdm = False
+use_tqdm = True
 
 for epoch in range(1, n_epochs + 1):
     model.train()
     running_loss = 0.0
     running_acc = 0
 
-    pbar = tqdm(
-        train_loader,
-        desc=f"Epoch {epoch}/{n_epochs}",
-        unit="batch",
-        leave=False,
-        disable=not use_tqdm,
-        miniters=10,  # redraw only every 10 batches
-        )
+    pbar = tqdm(train_loader, desc=f"Epoch {epoch}/{n_epochs}", unit="batch",
+                leave=False, disable=not use_tqdm, miniters=10)
+
     for batch_idx, (x, y) in enumerate(pbar):
         try:
             x = x.to(device, non_blocking=True)
             y = y.to(device, non_blocking=True)
 
             optimizer.zero_grad()
-
             with torch.amp.autocast('cuda'):
                 logits = model(x)
                 loss = criterion(logits, y.unsqueeze(1))
@@ -481,53 +479,46 @@ for epoch in range(1, n_epochs + 1):
 
             preds = (logits > 0).long().squeeze(1)
             running_loss += loss.item() * y.size(0)
-            running_acc += (preds == y.long()).sum().item()
+            running_acc  += (preds == y.long()).sum().item()
 
             avg_loss = running_loss / ((batch_idx + 1) * train_loader.batch_size)
-            avg_acc = running_acc / ((batch_idx + 1) * train_loader.batch_size)
-            current_lr = optimizer.param_groups[0]['lr']
-            pbar.set_postfix(loss=f"{avg_loss:.4f}", acc=f"{avg_acc:.3f}", lr=f"{current_lr:.6f}")
-
-            if batch_idx % 10 == 0:
-                pbar.set_postfix(
-                    loss=f"{avg_loss:.4f}",
-                    acc =f"{avg_acc:.3f}",
-                    lr  =f"{current_lr:.6f}"
-                )
-                pbar.refresh()
+            avg_acc  = running_acc  / ((batch_idx + 1) * train_loader.batch_size)
+            pbar.set_postfix(loss=f"{avg_loss:.4f}", acc=f"{avg_acc:.3f}",
+                             lr=f"{optimizer.param_groups[0]['lr']:.6f}")
 
         except RuntimeError as e:
             print(f"Error at batch {batch_idx}: {e}")
             continue
 
-    test_loss = 0.0
-    test_acc = 0
-
+    # --- validation ---
+    val_loss = 0.0
+    val_acc  = 0
+    model.eval()
     with torch.no_grad():
-        for x, y in test_loader:
+        for x, y in val_loader:
             x, y = x.to(device, non_blocking=True), y.to(device, non_blocking=True)
             with torch.amp.autocast('cuda'):
                 logits = model(x)
-                loss = criterion(logits, y.unsqueeze(1))
+                #loss = criterion(logits, y.unsqueeze(1))
+                loss = val_criterion(logits, y.unsqueeze(1))
 
             preds = (logits > 0).long().squeeze(1)
-            test_loss += loss.item() * y.size(0)
-            test_acc += (preds == y.long()).sum().item()
+            val_loss += loss.item() * y.size(0)
+            val_acc  += (preds == y.long()).sum().item()
 
-    test_loss /= len(test_subset)
-    test_acc /= len(test_subset)
-
-    n_train_samples = len(train_subset)
-    epoch_acc  = running_acc / n_train_samples
+    n_train_samples = len(train_ds)
+    n_val_samples   = len(val_ds)
     epoch_loss = running_loss / n_train_samples
-    train_losses.append(epoch_loss)
-    train_accuracies.append(epoch_acc)
-    val_losses.append(test_loss)
-    val_accuracies.append(test_acc)
-    print(f" → Epoch {epoch} summary — loss: {epoch_loss:.4f}, acc: {epoch_acc:.4f}")
+    epoch_acc  = running_acc  / n_train_samples
+    val_loss   = val_loss     / n_val_samples
+    val_acc    = val_acc      / n_val_samples
 
-    # Live plot
+    train_losses.append(epoch_loss); train_accuracies.append(epoch_acc)
+    val_losses.append(val_loss);     val_accuracies.append(val_acc)
+
+    print(f" → Epoch {epoch} summary — loss: {epoch_loss:.4f}, acc: {epoch_acc:.4f}")
     clear_output(wait=True)
+
     fig, axes = plt.subplots(1, 2, figsize=(12, 5))
 
     axes[0].plot(train_losses, label='Train Loss')
@@ -541,15 +532,14 @@ for epoch in range(1, n_epochs + 1):
     axes[1].legend()
 
     if epoch % 10 == 0 or epoch == n_epochs or epoch == 1:
-        os.makedirs("training_images", exist_ok=True)
-        fig.savefig(f"training_images/epoch_{epoch}_loss_acc.png", bbox_inches='tight')
+        os.makedirs("training_images/mixed_2", exist_ok=True)
+        fig.savefig(f"training_images/mixed_2/epoch_{epoch}_loss_acc.png", bbox_inches='tight')
 
     plt.show()
     plt.close(fig)
-
-    print(f" → Validation — loss: {test_loss:.4f}, acc: {test_acc:.4f}")
+    # (plotting block stays the same, using val_* instead of test_*)
+    print(f" → Validation — loss: {val_loss:.4f}, acc: {val_acc:.4f}")
     print(f" → Training   — loss: {epoch_loss:.4f}, acc: {epoch_acc:.4f}")
-    scheduler.step(test_loss)
+    scheduler.step(val_loss)
 
-torch.save(model.state_dict(), "saved_models/3d_resnet_no_new_controls.pth")
-
+torch.save(model.state_dict(), "saved_models/3d_resnet_mixed_2.pth")
