@@ -931,13 +931,14 @@ scheduler = optim.lr_scheduler.ReduceLROnPlateau(
 
 
 all_case_dirs = [
-    "/home/benedikt/Bens_IRP/preprocess/binary_stacked/dx_new",
-    "/home/benedikt/Bens_IRP/preprocess/binary_stacked/dx",
+    "/home/jupyter/dataset/additional_datasets/binary_stacked_05/dx_new",
+    "/home/jupyter/dataset/additional_datasets/binary_stacked_05/dx",
 ]
 
 
-control_txt = "/home/benedikt/Bens_IRP/txt_files/all_new_controls.txt"
+control_txt = "/home/benedikt/Bens_IRP/txt_files/all_controls_05.txt"
 allowed_case_txts = ["/home/benedikt/Bens_IRP/txt_files/dx_without_predx.txt", 
+                     "/home/benedikt/Bens_IRP/txt_files/dx_with_predx.txt",
                      "/home/benedikt/Bens_IRP/txt_files/dx_new_without_predx.txt"]
 
 filtered_case_paths = filter_case_paths(all_case_dirs, allowed_case_txts)
@@ -946,20 +947,32 @@ filtered_control_paths = load_control_paths_from_txt(control_txt)
 case_ds    = PancreasDataset(filtered_case_paths, transform=transform)
 control_ds = PancreasDataset(filtered_control_paths, transform=transform)
 
-train_ds = ConcatDataset([case_ds, control_ds])
-train_ds.paths = case_ds.paths + control_ds.paths
+num_cases = len(case_ds)
+if len(control_ds) >= num_cases:
+    selected_control_indices = list(range(num_cases))  # first N controls
+    control_subset = Subset(control_ds, selected_control_indices)
+    # Build the selected control paths explicitly, since Subset won't carry .paths
+    control_paths_selected = [control_ds.paths[i] for i in selected_control_indices]
+else:
+    # fewer controls than cases — proceed with all controls
+    control_subset = control_ds
+    control_paths_selected = list(control_ds.paths)
+
+
+train_ds = ConcatDataset([case_ds, control_subset])
+train_ds.paths = list(case_ds.paths) + control_paths_selected
 
 
 
 # 4) Count how many of each
 num_cases    = len(case_ds)
-num_controls = len(control_ds)
-print(f"Number of cases: {num_cases}, Number of controls: {num_controls}")
+num_controls = len(control_paths_selected)
+print(f"Number of cases used: {num_cases}, Number of controls used: {num_controls}")
 print(f"Total samples: {len(train_ds)}")
 
 # 5) Build your stratification labels
 all_indices = list(range(len(train_ds)))
-all_labels  = [1] * len(case_ds) + [0] * len(control_ds)  # 1=Case, 0=Control
+all_labels  = [1] * len(case_ds) + [0] * len(control_paths_selected)  # 1=Case, 0=Control
 
 # 6) Split
 train_idx, test_idx = train_test_split(
@@ -968,6 +981,17 @@ train_idx, test_idx = train_test_split(
     stratify=all_labels,
     random_state=41
 )
+
+# Extract file paths from test subset
+test_paths = [train_ds.paths[i] for i in test_idx]
+
+# Save to TXT
+val_txt_path = "/home/benedikt/Bens_IRP/txt_files/validation_files_train2.txt"
+with open(val_txt_path, "w") as f:
+    for path in test_paths:
+        f.write(str(path) + "\n") 
+
+print(f"Validation file list saved to {val_txt_path}")
 
 train_subset = Subset(train_ds, train_idx)
 test_subset  = Subset(train_ds, test_idx)
@@ -1005,7 +1029,8 @@ train_losses = []
 val_losses = []
 train_accuracies = []
 val_accuracies = []
-use_tqdm = True
+use_tqdm = False
+model_name = "3d_resnet_no_new_controls_all_old_dx_05"
 
 for epoch in range(1, n_epochs + 1):
     model.train()
@@ -1059,16 +1084,17 @@ for epoch in range(1, n_epochs + 1):
     test_loss = 0.0
     test_acc = 0
 
-    with torch.no_grad():
+    model.eval()
+    with torch.no_grad(), torch.amp.autocast('cuda'):
         for x, y in test_loader:
             x, y = x.to(device, non_blocking=True), y.to(device, non_blocking=True)
-            with torch.amp.autocast('cuda'):
-                logits = model(x)
-                loss = criterion(logits, y.unsqueeze(1))
+            logits = model(x)
+            loss = criterion(logits, y.unsqueeze(1))
 
-            preds = (logits > 0).long().squeeze(1)
+            preds = (logits > 0).long().squeeze(1)  # or (logits.sigmoid() > 0.5)
             test_loss += loss.item() * y.size(0)
             test_acc += (preds == y.long()).sum().item()
+    model.train()
 
     test_loss /= len(test_subset)
     test_acc /= len(test_subset)
@@ -1096,9 +1122,10 @@ for epoch in range(1, n_epochs + 1):
     axes[1].set(xlabel='Epoch', ylabel='Accuracy', title='Accuracy over Epochs')
     axes[1].legend()
 
+
     if epoch % 10 == 0 or epoch == n_epochs or epoch == 1:
-        os.makedirs("training_images/all_new_controls_3", exist_ok=True)
-        fig.savefig(f"training_images/all_new_controls_3/epoch_{epoch}_loss_acc.png", bbox_inches='tight')
+        os.makedirs(f"training_images/{model_name}", exist_ok=True)
+        fig.savefig(f"training_images/{model_name}/epoch_{epoch}_loss_acc.png", bbox_inches='tight')
 
     plt.show()
     plt.close(fig)
@@ -1107,4 +1134,4 @@ for epoch in range(1, n_epochs + 1):
     print(f" → Training   — loss: {epoch_loss:.4f}, acc: {epoch_acc:.4f}")
     scheduler.step(test_loss)
 
-torch.save(model.state_dict(), "saved_models/3d_resnet_all_new_controls_3.pth")
+torch.save(model.state_dict(), f"saved_models/{model_name}.pth")

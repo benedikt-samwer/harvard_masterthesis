@@ -106,8 +106,8 @@ def preprocess_controls(
     Dumps npy files into controls/ under output_folder.
     """
     # build output dirs
-    binary_root = os.path.join(output_folder, "binary_stacked", "controls_new")
-    voxels_root = os.path.join(output_folder, "voxels_stacked", "controls_new")
+    binary_root = os.path.join(output_folder, "binary_stacked_025", "controls_new")
+    voxels_root = os.path.join(output_folder, "voxels_stacked_025", "controls_new")
     os.makedirs(binary_root, exist_ok=True)
     os.makedirs(voxels_root, exist_ok=True)
 
@@ -181,8 +181,6 @@ def preprocess_controls(
         np.save(out_bin, merged_binary)
         # np.save(out_vox, merged_voxel)
 
-        count += 1
-
     # histogram
     plt.hist(pad_fracs, bins=20)
     plt.xlabel("Padding fraction")
@@ -196,12 +194,12 @@ def preprocess_controls(
 # === Example usage ===
 if __name__ == "__main__":
     TXT_PATH    = "/home/benedikt/Bens_IRP/txt_files/old_txts/ct_seg_pairs.txt"
-    OUTPUT      = "/home/benedikt/Bens_IRP/new_controls/loads_of_new_controls"
-    SPACING     = (0.8, 0.8, 2.0)
+    OUTPUT      = "/home/jupyter/dataset/additional_datasets"
+    SPACING     = (0.8, 0.8, 2.5)
     SHAPE       = (192, 128, 64)
     LABEL       = 1
-    MARGIN      = 2
-    LIMIT       = 5000   # or None to process all
+    MARGIN      = 1
+    LIMIT       = 1500   # or None to process all
 
     preprocess_controls(
         txt_file=TXT_PATH,

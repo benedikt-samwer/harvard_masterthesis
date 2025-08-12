@@ -208,33 +208,33 @@ def preprocess(
     return pad_fracs
 
 
-if __name__ == "__main__":
-    CT_ROOT   = "/home/jupyter/dataset/pdac_datasets/deid_datasets/ai_pipeline_results/dcm2nifti/pre_diagnosis_scans"
-    SEG_ROOT  = "/home/benedikt/Bens_IRP/ct_segmentation/new_pre_dx_segmentations"
-    OUTPUT    = "/home/benedikt/Bens_IRP/preprocess"
-    OUTPUT_STATUS = "pre_dx_new"  # e.g. "dx_new" or "pre_dx_new"
-    SPACING   = (0.8, 0.8, 2.0)
-    SHAPE     = (192, 128, 64)
+# if __name__ == "__main__":
+#     CT_ROOT   = "/home/jupyter/dataset/pdac_datasets/deid_datasets/ai_pipeline_results/dcm2nifti/pre_diagnosis_scans"
+#     SEG_ROOT  = "/home/benedikt/Bens_IRP/ct_segmentation/new_pre_dx_segmentations"
+#     OUTPUT    = "/home/jupyter/dataset/additional_datasets"
+#     OUTPUT_STATUS = "pre_dx_new"  # e.g. "dx_new" or "pre_dx_new"
+#     SPACING   = (0.8, 0.8, 2.5)
+#     SHAPE     = (192, 128, 64)
 
-    preprocess(
-        ct_root=CT_ROOT,
-        seg_root=SEG_ROOT,
-        output_folder=OUTPUT,
-        output_status=OUTPUT_STATUS,
-        target_spacing=SPACING,
-        target_shape=SHAPE,
-        pancreas_label=1,
-        margin=2,
-        limit=None,
-        merge_tumor=True
-    )
+#     preprocess(
+#         ct_root=CT_ROOT,
+#         seg_root=SEG_ROOT,
+#         output_folder=OUTPUT,
+#         output_status=OUTPUT_STATUS,
+#         target_spacing=SPACING,
+#         target_shape=SHAPE,
+#         pancreas_label=1,
+#         margin=1,
+#         limit=None,
+#         merge_tumor=True
+#     )
 
 
-    CT_ROOT   = "/home/jupyter/dataset/pdac_datasets/deid_datasets/ai_pipeline_results/dcm2nifti/at_diagnosis_scans"
-    SEG_ROOT  = "/home/benedikt/Bens_IRP/ct_segmentation/new_dx_segmentations"
-    OUTPUT    = "/home/benedikt/Bens_IRP/preprocess"
+    CT_ROOT   = "/home/benedikt/Bens_IRP/preprocess/binary_stacked/archive/old_dx"#/home/jupyter/dataset/pdac_datasets/deid_datasets/ai_pipeline_results/dcm2nifti/at_diagnosis_scans"
+    SEG_ROOT  = "/home/benedikt/Bens_IRP/preprocess/binary_stacked/archive/old_dx_segmentations" #"/home/benedikt/Bens_IRP/ct_segmentation/new_dx_segmentations"
+    OUTPUT    = "/home/benedikt/Bens_IRP/preprocess/binary_stacked/archive"
     OUTPUT_STATUS = "dx_new"  # e.g. "dx_new" or "pre_dx_new"
-    SPACING   = (0.8, 0.8, 2.0)
+    SPACING   = (0.8, 0.8, 2)
     SHAPE     = (192, 128, 64)
 
     preprocess(
@@ -245,7 +245,7 @@ if __name__ == "__main__":
         target_spacing=SPACING,
         target_shape=SHAPE,
         pancreas_label=1,
-        margin=2,
+        margin=1,
         limit=None,
         merge_tumor=True
     )

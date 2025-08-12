@@ -104,8 +104,8 @@ def preprocess(
     # build paths
     nifti_folder = os.path.join(root_folder, "nifti_files")
     seg_folder   = os.path.join(root_folder, "segmentation_files")
-    binary_root  = os.path.join(output_folder, "binary_stacked")
-    voxels_root  = os.path.join(output_folder, "voxels_stacked")
+    binary_root  = os.path.join(output_folder, "binary_stacked_025")
+    voxels_root  = os.path.join(output_folder, "voxels_stacked_025")
 
     # create output subdirs
     for root in (binary_root, voxels_root):
@@ -151,9 +151,9 @@ def preprocess(
         ct_np  = sitk.GetArrayFromImage(ct_sitk).transpose(2,1,0)
         seg_np = sitk.GetArrayFromImage(seg_sitk).transpose(2,1,0)
 
-        # if you want to fold tumor‐label (2) into pancreas (1):
-        if merge_tumor:  
-            seg_np[seg_np == 2] = pancreas_label  # fold tumor into pancreas
+        # # if you want to fold tumor‐label (2) into pancreas (1):
+        # if merge_tumor:  
+        #     seg_np[seg_np == 2] = pancreas_label  # fold tumor into pancreas
 
         # crop to pancreas bbox
         bbox    = extract_bounding_box(seg_np, label=pancreas_label, margin=margin)
@@ -204,6 +204,9 @@ def preprocess(
 
         count += 1
 
+
+
+
     # final histogram
     plt.hist(pad_fracs, bins=20)
     plt.xlabel("Padding fraction")
@@ -219,11 +222,11 @@ def preprocess(
 if __name__ == "__main__":
     ROOT        = "/home/jupyter/dataset/bc2012/image_dataset/cohorts/pre_diagnostic_cohort"
     CSV_PATH    = "/home/benedikt/Bens_IRP/preprocess/prediagnostic_data_with_case_control_and_demographics.csv"
-    OUTPUT      = "/home/benedikt/Bens_IRP/preprocess"
-    SPACING     = (0.8, 0.8, 2.0)
+    OUTPUT      = "/home/jupyter/dataset/additional_datasets"
+    SPACING     = (0.8, 0.8, 2.5)
     SHAPE       = (192, 128, 64)
     LABEL       = 1
-    MARGIN      = 2
+    MARGIN      = 1
     LIMIT       = None  # or `None` to process all
 
     preprocess(
