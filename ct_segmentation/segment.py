@@ -15,18 +15,18 @@ import logging
 base        = "/home/benedikt/Bens_IRP/ct_segmentation"
 plans_path  = os.path.join(base, "nnUNetPlans.json")
 weights_path= os.path.join(base, "checkpoint_final.pth")
-txt_file    = os.path.join(base, "pre_diagnosis_scans_paths.txt")
+txt_file    = "/home/benedikt/Bens_IRP/retrain/file_paths_U01_dx_and_selected_predx.txt"
 
 logging.basicConfig(
-    filename=os.path.join(base, 'output_unprocessed_pre_dx.log'),
+    filename=os.path.join(base, 'output_unprocessed_U01.log'),
     level=logging.INFO,
     format='%(asctime)s %(message)s'
 )
 logger = logging.getLogger()
 
 # root where all scans live, to compute relative paths
-scan_root   = "/home/jupyter/dataset/pdac_datasets/deid_datasets/ai_pipeline_results/dcm2nifti/at_diagnosis_scans"
-out_dir     = os.path.join(base, "new_pre_dx_segmentations")
+scan_root   = "/home/jupyter/dataset/bc2012/image_dataset/cohorts/pre_diagnostic_cohort/nifti_files"
+out_dir     = os.path.join(base, "new_U01_segmentations")
 
 device      = torch.device("cuda" if torch.cuda.is_available() else "cpu")
 overlap     = 0.5

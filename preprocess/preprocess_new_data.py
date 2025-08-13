@@ -132,7 +132,7 @@ def preprocess(
             ct_img  = sitk.ReadImage(ct_path)
             seg_img = sitk.ReadImage(seg_path)
             # keep both pancreas(1) & tumor(2) as mask=1
-            seg_img = sitk.BinaryThreshold(seg_img, 1, 2, 1, 0)
+            seg_img = sitk.BinaryThreshold(seg_img, 2, 2, 1, 0)
 
             # ─── RESAMPLE ───
             if not np.allclose(ct_img.GetSpacing(), target_spacing, atol=1e-3):
@@ -208,7 +208,7 @@ def preprocess(
     return pad_fracs
 
 
-# if __name__ == "__main__":
+if __name__ == "__main__":
 #     CT_ROOT   = "/home/jupyter/dataset/pdac_datasets/deid_datasets/ai_pipeline_results/dcm2nifti/pre_diagnosis_scans"
 #     SEG_ROOT  = "/home/benedikt/Bens_IRP/ct_segmentation/new_pre_dx_segmentations"
 #     OUTPUT    = "/home/jupyter/dataset/additional_datasets"
@@ -247,5 +247,5 @@ def preprocess(
         pancreas_label=1,
         margin=1,
         limit=None,
-        merge_tumor=True
+        merge_tumor=False
     )
