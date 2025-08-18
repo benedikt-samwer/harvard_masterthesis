@@ -913,32 +913,15 @@ scheduler = optim.lr_scheduler.ReduceLROnPlateau(
 
 
 
-
-# control_dir  = "/home/benedikt/Bens_IRP/preprocess/binary_stacked/controls_new"
-
-# allowed_txts = [
-#     "/home/benedikt/Bens_IRP/txt_files/txt_tests/train_ids.txt"#,
-#    # "/home/benedikt/Bens_IRP/txt_files/dx_without_predx.txt"
-# ]
-# filtered_case_paths = filter_case_paths(all_case_dirs, allowed_txts)
-
-# case_ds = PancreasDataset(filtered_case_paths, transform=None)  # assuming your Dataset supports explicit paths
-
-# control_ds = PancreasDataset(control_dir, transform=None)
-
-# train_ds = ConcatDataset([case_ds, control_ds])
-# train_ds.paths = case_ds.paths + control_ds.paths
-
-
 all_case_dirs = [
     "/home/jupyter/dataset/additional_datasets/binary_stacked_05/dx_new",
-    "/home/jupyter/dataset/additional_datasets/binary_stacked_05/dx",
+    "/home/jupyter/dataset/additional_datasets/binary_stacked_05_new_seg/dx",
 ]
 
 
-control_txt = "/home/benedikt/Bens_IRP/txt_files/all_controls_05.txt"
+control_txt = "/home/benedikt/Bens_IRP/txt_files/all_controls_05_new_seg.txt"
 allowed_case_txts = ["/home/benedikt/Bens_IRP/txt_files/dx_without_predx.txt", 
-                     "/home/benedikt/Bens_IRP/txt_files/dx_with_predx.txt",
+                     #"/home/benedikt/Bens_IRP/txt_files/dx_with_predx.txt",
                      "/home/benedikt/Bens_IRP/txt_files/dx_new_without_predx.txt"]
 
 filtered_case_paths = filter_case_paths(all_case_dirs, allowed_case_txts)
@@ -1030,7 +1013,7 @@ val_losses = []
 train_accuracies = []
 val_accuracies = []
 use_tqdm = False
-model_name = "3d_resnet_no_new_controls_all_old_dx_05"
+model_name = "3d_resnet_no_new_controls_05_new_seg_2"
 
 for epoch in range(1, n_epochs + 1):
     model.train()

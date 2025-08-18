@@ -103,9 +103,10 @@ def preprocess(
     """
     # build paths
     nifti_folder = os.path.join(root_folder, "nifti_files")
-    seg_folder   = os.path.join(root_folder, "segmentation_files")
-    binary_root  = os.path.join(output_folder, "binary_stacked_025")
-    voxels_root  = os.path.join(output_folder, "voxels_stacked_025")
+    #seg_folder   = os.path.join(root_folder, "segmentation_files")
+    seg_folder = "/home/benedikt/Bens_IRP/ct_segmentation/new_U01_segmentations"
+    binary_root  = os.path.join(output_folder, "binary_stacked_025_new_seg")
+    voxels_root  = os.path.join(output_folder, "voxels_stacked_025_new_seg")
 
     # create output subdirs
     for root in (binary_root, voxels_root):
@@ -131,15 +132,31 @@ def preprocess(
             break
 
         ct_file  = os.path.join(nifti_folder, patient_folder, f"{patient_folder}_scan.nii.gz")
-        seg_file = os.path.join(seg_folder,   patient_folder, f"{patient_folder}_segmentation.nii.gz")
+        seg_file = os.path.join(seg_folder,   patient_folder, f"{patient_folder}_scan_seg.nii.gz")
         if not os.path.exists(ct_file) or not os.path.exists(seg_file):
             print(f"Skipping {patient_folder} (missing CT or segmentation)")
+            continue
+
+                # --- Skip if already preprocessed ---
+        cohort = cohort_map[patient_folder]
+        detail = detail_map[patient_folder]
+        if cohort == "Control":
+            category = "controls"
+        elif "pre" in detail:
+            category = "pre_dx"
+        else:
+            category = "dx"
+        fname   = f"{cohort.lower()}__{patient_folder}.npy"
+        out_bin = os.path.join(binary_root, category, fname)
+        out_vox = os.path.join(voxels_root, category, fname)
+        if os.path.exists(out_bin):  # or check both: and os.path.exists(out_vox)
+            print(f"Skipping {patient_folder} (already preprocessed: {out_bin})")
             continue
 
         # read images
         ct_sitk  = sitk.ReadImage(ct_file)
         seg_sitk = sitk.ReadImage(seg_file)
-        seg_sitk = sitk.BinaryThreshold(seg_sitk, 2, 2, 1, 0)
+        seg_sitk = sitk.BinaryThreshold(seg_sitk, 1, 2, 1, 0)
 
         # resample if needed
         if not np.allclose(ct_sitk.GetSpacing(), target_spacing, atol=1e-3):
@@ -151,12 +168,16 @@ def preprocess(
         ct_np  = sitk.GetArrayFromImage(ct_sitk).transpose(2,1,0)
         seg_np = sitk.GetArrayFromImage(seg_sitk).transpose(2,1,0)
 
-        # # if you want to fold tumor‐label (2) into pancreas (1):
-        # if merge_tumor:  
-        #     seg_np[seg_np == 2] = pancreas_label  # fold tumor into pancreas
+        # if you want to fold tumor‐label (2) into pancreas (1):
+        if merge_tumor:  
+            seg_np[seg_np == 2] = pancreas_label  # fold tumor into pancreas
 
         # crop to pancreas bbox
-        bbox    = extract_bounding_box(seg_np, label=pancreas_label, margin=margin)
+        try:
+            bbox = extract_bounding_box(seg_np, label=pancreas_label, margin=margin)
+        except Exception as e:
+            print(f"Skipping {patient_folder} due to error: {e}")
+            continue
         ct_bb   = ct_np[bbox]
         seg_bb  = (seg_np[bbox] == pancreas_label).astype(np.uint8)
 
@@ -184,18 +205,18 @@ def preprocess(
         merged_binary = np.stack([ct_final, seg_resized_nn], axis=0).astype(np.float32)
         merged_voxel  = np.stack([ct_final, ct_final * seg_resized_nn], axis=0).astype(np.float32)
 
-        cohort = cohort_map[patient_folder]
-        detail = detail_map[patient_folder]
-        if cohort == "Control":
-            category = "controls"
-        elif "pre" in detail:
-            category = "pre_dx"
-        else:
-            category = "dx"
+        # cohort = cohort_map[patient_folder]
+        # detail = detail_map[patient_folder]
+        # if cohort == "Control":
+        #     category = "controls"
+        # elif "pre" in detail:
+        #     category = "pre_dx"
+        # else:
+        #     category = "dx"
 
-        fname   = f"{cohort.lower()}__{patient_folder}.npy"
-        out_bin = os.path.join(binary_root, category, fname)
-        out_vox = os.path.join(voxels_root, category, fname)
+        # fname   = f"{cohort.lower()}__{patient_folder}.npy"
+        # out_bin = os.path.join(binary_root, category, fname)
+        # out_vox = os.path.join(voxels_root, category, fname)
 
         np.save(out_bin, merged_binary)
         # np.save(out_vox, merged_voxel)
@@ -238,5 +259,5 @@ if __name__ == "__main__":
         pancreas_label=LABEL,
         margin=MARGIN,
         limit=LIMIT,
-        merge_tumor=False  # set to True if you want to merge tumor label (2) into pancreas (1)
+        merge_tumor=True  # set to True if you want to merge tumor label (2) into pancreas (1)
     )

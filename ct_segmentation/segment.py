@@ -8,25 +8,28 @@ from torch import amp
 import numpy as np
 import SimpleITK as sitk
 from scipy.ndimage import gaussian_filter
-import logging
+from datetime import datetime
+from zoneinfo import ZoneInfo
+boston_tz = ZoneInfo("America/New_York")
+#import logging
 
 
 # -------- CONFIG --------
 base        = "/home/benedikt/Bens_IRP/ct_segmentation"
 plans_path  = os.path.join(base, "nnUNetPlans.json")
 weights_path= os.path.join(base, "checkpoint_final.pth")
-txt_file    = "/home/benedikt/Bens_IRP/retrain/file_paths_U01_dx_and_selected_predx.txt"
+txt_file    = "/home/benedikt/Bens_IRP/ct_segmentation/file_paths_bc_2012_vol_to_seg.txt"
 
-logging.basicConfig(
-    filename=os.path.join(base, 'output_unprocessed_U01.log'),
-    level=logging.INFO,
-    format='%(asctime)s %(message)s'
-)
-logger = logging.getLogger()
+# logging.basicConfig(
+#     filename=os.path.join(base, 'output_unprocessed_U01.log'),
+#     level=logging.INFO,
+#     format='%(asctime)s %(message)s'
+# )
+# logger = logging.getLogger()
 
 # root where all scans live, to compute relative paths
-scan_root   = "/home/jupyter/dataset/bc2012/image_dataset/cohorts/pre_diagnostic_cohort/nifti_files"
-out_dir     = os.path.join(base, "new_U01_segmentations")
+scan_root   = "/home/jupyter/dataset/bc2012/image_dataset/cohorts/bc2012/deid_dcm2nifti"
+out_dir     = os.path.join(base, "new_bc_2012_segmentations")
 
 device      = torch.device("cuda" if torch.cuda.is_available() else "cpu")
 overlap     = 0.5
@@ -75,6 +78,7 @@ def make_gaussian_weight(patch_zyx, sigma_scale=0.25):
     return gm / gm.max()
 
 def sliding_window_batched(model, vol_np, patch_zyx, overlap, batch_size):
+    start = time.time()
     C, Z, Y, X = vol_np.shape
     pz, py, px = patch_zyx
     sz, sy, sx = [max(1, int(p*(1-overlap))) for p in patch_zyx]
@@ -94,6 +98,8 @@ def sliding_window_batched(model, vol_np, patch_zyx, overlap, batch_size):
     gw = make_gaussian_weight((pz,py,px))
 
     for i in range(0, len(coords), batch_size):
+        if time.time() - start > 200:  # hard cap for this call
+            raise TimeoutError("scan exceeded 200s")
         batch = coords[i:i+batch_size]
         patches = [vol_pad[:, z:z+pz, y:y+py, x:x+px] for (z,y,x) in batch]
         inp = torch.from_numpy(np.stack(patches)).float().to(device)  # (B,C,pz,py,px)
@@ -159,7 +165,7 @@ os.makedirs(out_dir, exist_ok=True)
 with open(txt_file) as f:
     scans = [l.strip() for l in f if l.strip()]
 #print(f"Found {len(scans)} scans to process.", flush=True)
-logger.info(f"Found {len(scans)} scans to process.")
+print(f"Found {len(scans)} scans to process.")
 for img_p in scans:
     # start timing this scan
     start_time = time.time()
@@ -183,16 +189,21 @@ for img_p in scans:
     # inference with dynamic fallback on OOM and CPU fallback if needed
     try:
         probs = sliding_window_batched(model, vol, patch_zyx, overlap, batch_size)
+    except TimeoutError as te:
+        if torch.cuda.is_available():
+            torch.cuda.empty_cache()
+        print(f"⏱️ Timeout on {os.path.basename(img_p)}: {te}. Skipping.")
+        continue
     except RuntimeError as e:
         if 'out of memory' in str(e).lower():
             torch.cuda.empty_cache()
-            logger.warning(f"⚠️  GPU OOM on {os.path.basename(img_p)}, retrying with batch_size=1")
+            print(f"⚠️  GPU OOM on {os.path.basename(img_p)}, retrying with batch_size=1")
             try:
                 probs = sliding_window_batched(model, vol, patch_zyx, overlap, 1)
             except RuntimeError as e2:
                 if 'out of memory' in str(e2).lower():
                     torch.cuda.empty_cache()
-                    logger.warning(f"⚠️  GPU OOM on batch_size=1 for {os.path.basename(img_p)}, falling back to CPU")
+                    print(f"⚠️  GPU OOM on batch_size=1 for {os.path.basename(img_p)}, falling back to CPU")
                     # run this scan on CPU
                     model_cpu = model.to('cpu')
                     probs = sliding_window_batched(model_cpu, vol, patch_zyx, overlap, 1)
@@ -216,4 +227,7 @@ for img_p in scans:
     del vol, probs, seg, seg_itk, seg_back
     torch.cuda.empty_cache()
     elapsed = time.time() - start_time
-    logger.info(f"✅ {os.path.basename(img_p)} → {out_p} (took {elapsed:.2f}s)")
+    print(
+        f"[{datetime.now(boston_tz).strftime('%Y-%m-%d %H:%M:%S')}] "
+        f"✅ {os.path.basename(img_p)} → {out_p} (took {elapsed:.2f}s)"
+    )

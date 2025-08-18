@@ -835,12 +835,8 @@ DFCI_0343,7/31/15,5mF-It-RXZNyl6ol,Case,Diagnosis Scan,7/12/15 0:00
 DFCI_0344,12/29/14,Vi4BsHWg56xyHTUA,Case,Serial Pre-dx Scan,10/1/08 0:00
 DFCI_0344,12/29/14,SAn2RGTqs9O2aOgu,Case,Diagnosis Scan,12/26/14 0:00
 DFCI_0344,12/29/14,nXZmu0FURv3dpm9c,Case,Serial Pre-dx Scan,11/16/10 0:00
-DFCI_0344,12/29/14,"1e544d47f1fd4bc4    VGJo0TYKKsiXN4fb
-1e544d47f1fd4bc4    VGJo0TYKKsiXN4fb
-Name: RetrievedImageUID_updated, dtype: object",Case,Serial Pre-dx Scan,1/23/13 0:00
-DFCI_0344,12/29/14,"1e544d47f1fd4bc4    VGJo0TYKKsiXN4fb
-1e544d47f1fd4bc4    VGJo0TYKKsiXN4fb
-Name: RetrievedImageUID_updated, dtype: object",Case,Selected Pre-dx Scan,1/26/13 0:00
+DFCI_0344,12/29/14,1e544d47f1fd4bc4,Case,Serial Pre-dx Scan,1/23/13 0:00 
+DFCI_0344,12/29/14,VGJo0TYKKsiXN4fb,Case,Selected Pre-dx Scan,1/26/13 0:00
 DFCI_0345,3/2/16,2oubf1nLWsDdQUH4,Case,Selected Pre-dx Scan,10/26/15 0:00
 DFCI_0345,3/2/16,8UXvSmVjpLsclv1j,Case,Diagnosis Scan,2/1/16 0:00
 DFCI_0346,12/20/16,GFECs5xiItTZtzUB,Case,Selected Pre-dx Scan,7/28/15 0:00

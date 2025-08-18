@@ -92,8 +92,8 @@ from tqdm import tqdm
 def preprocess_controls(
     txt_file: str,
     output_folder: str,
-    target_spacing: tuple[float,float,float],
-    target_shape: tuple[int,int,int],
+    target_spacing: tuple[float, float, float],
+    target_shape: tuple[int, int, int],
     pancreas_label: int = 1,
     margin: int = 2,
     limit: int | None = None,
@@ -101,34 +101,58 @@ def preprocess_controls(
 ) -> list[float]:
     """
     Preprocesses control CT+seg pairs from a text file.
-    Each line in txt_file should have:
-      <ct_path> <seg_path>
+    Each line in txt_file should have just:
+      <ct_path>
+    Segmentation paths are inferred automatically.
     Dumps npy files into controls/ under output_folder.
     """
     # build output dirs
-    binary_root = os.path.join(output_folder, "binary_stacked_025", "controls_new")
-    voxels_root = os.path.join(output_folder, "voxels_stacked_025", "controls_new")
+    binary_root = os.path.join(output_folder, "binary_stacked_025_new_seg", "controls_new")
+    voxels_root = os.path.join(output_folder, "voxels_stacked_025_new_seg", "controls_new")
     os.makedirs(binary_root, exist_ok=True)
     os.makedirs(voxels_root, exist_ok=True)
 
-    # read pairs
+    # read CT paths
     with open(txt_file) as f:
-        pairs = [line.strip().split() for line in f if line.strip()]
+        ct_files = [line.strip() for line in f if line.strip()]
 
     pad_fracs = []
     count = 0
 
-    for ct_file, seg_file in tqdm(pairs):
+    for ct_file in tqdm(ct_files):
         if limit is not None and count >= limit:
             break
-        if not (os.path.exists(ct_file) and os.path.exists(seg_file)):
-            print(f"Skipping {ct_file} (missing CT or segmentation)")
+        if not os.path.exists(ct_file):
+            print(f"Skipping {ct_file} (missing CT)")
+            continue
+
+        # construct seg path
+        rel_path = os.path.relpath(ct_file, "/home/jupyter/dataset/bc2012/image_dataset/cohorts/bc2012/deid_dcm2nifti")
+        seg_file = os.path.join(
+            "/home/benedikt/Bens_IRP/ct_segmentation/new_bc_2012_segmentations",
+            os.path.dirname(rel_path),
+            os.path.basename(ct_file).replace(".nii.gz", "_seg.nii.gz")
+        )
+
+        if not os.path.exists(seg_file):
+            print(f"Skipping {ct_file} (missing segmentation at {seg_file})")
+            continue
+
+        # unique name for outputs
+        patient_id = os.path.basename(ct_file).replace(".nii.gz", "")
+        fname   = f"control__{patient_id}.npy"
+        out_bin = os.path.join(binary_root, fname)
+        out_vox = os.path.join(voxels_root, fname)
+
+        # ✅ skip if already preprocessed
+        if os.path.exists(out_bin): #and os.path.exists(out_vox):
+            print(f"Skipping {patient_id} (already preprocessed: {out_bin})")
             continue
 
         # read images
         ct_sitk  = sitk.ReadImage(ct_file)
         seg_sitk = sitk.ReadImage(seg_file)
-        seg_sitk = sitk.BinaryThreshold(seg_sitk, 2, 2, 1, 0)  # keep pancreas only
+        seg_sitk = sitk.BinaryThreshold(seg_sitk, 1, 2, 1, 0)  # keep pancreas only
 
         # resample if needed
         if not np.allclose(ct_sitk.GetSpacing(), target_spacing, atol=1e-3):
@@ -144,10 +168,16 @@ def preprocess_controls(
 
         coords = np.argwhere(seg_np == pancreas_label)
         if coords.size == 0:
-            print(f"Skipping {ct_file} (no pancreas voxels found)")
+            print(f"\n Skipping {ct_file} (no pancreas voxels found)")
             continue
-
-        bbox    = extract_bounding_box(seg_np, label=pancreas_label, margin=margin)
+        
+                # crop to pancreas bbox
+        try:
+            bbox = extract_bounding_box(seg_np, label=pancreas_label, margin=margin)
+        except Exception as e:
+            print(f"\n Skipping {seg_file} due to error: {e}")
+            continue
+        # bbox    = extract_bounding_box(seg_np, label=pancreas_label, margin=margin)
         ct_bb   = ct_np[bbox]
         seg_bb  = (seg_np[bbox] == pancreas_label).astype(np.uint8)
         # compute pad fraction
@@ -170,13 +200,13 @@ def preprocess_controls(
 
         # build channels and save
         merged_binary = np.stack([ct_final, seg_resized_nn], axis=0).astype(np.float32)
-        merged_voxel  = np.stack([ct_final, ct_final * seg_resized_nn], axis=0).astype(np.float32)
+        #merged_voxel  = np.stack([ct_final, ct_final * seg_resized_nn], axis=0).astype(np.float32)
 
         # unique name based on file stem
-        patient_id = os.path.basename(ct_file).replace(".nii.gz", "")
-        fname   = f"control__{patient_id}.npy"
-        out_bin = os.path.join(binary_root, fname)
-        out_vox = os.path.join(voxels_root, fname)
+        #patient_id = os.path.basename(ct_file).replace(".nii.gz", "")
+        #fname   = f"control__{patient_id}.npy"
+        #out_bin = os.path.join(binary_root, fname)
+        # out_vox = os.path.join(voxels_root, fname)
 
         np.save(out_bin, merged_binary)
         # np.save(out_vox, merged_voxel)
@@ -193,13 +223,13 @@ def preprocess_controls(
 
 # === Example usage ===
 if __name__ == "__main__":
-    TXT_PATH    = "/home/benedikt/Bens_IRP/txt_files/old_txts/ct_seg_pairs.txt"
+    TXT_PATH    = "/home/benedikt/Bens_IRP/ct_segmentation/file_paths_bc_2012_segmented_vol.txt"
     OUTPUT      = "/home/jupyter/dataset/additional_datasets"
     SPACING     = (0.8, 0.8, 2.5)
     SHAPE       = (192, 128, 64)
     LABEL       = 1
     MARGIN      = 1
-    LIMIT       = 1500   # or None to process all
+    LIMIT       = None   # or None to process all
 
     preprocess_controls(
         txt_file=TXT_PATH,
@@ -209,5 +239,5 @@ if __name__ == "__main__":
         pancreas_label=LABEL,
         margin=MARGIN,
         limit=LIMIT,
-        merge_tumor=False  # for controls this should stay False
+        merge_tumor=True  # for controls this should stay False
     )
