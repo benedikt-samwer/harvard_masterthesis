@@ -18,7 +18,7 @@ boston_tz = ZoneInfo("America/New_York")
 base        = "/home/benedikt/Bens_IRP/ct_segmentation"
 plans_path  = os.path.join(base, "nnUNetPlans.json")
 weights_path= os.path.join(base, "checkpoint_final.pth")
-txt_file    = "/home/benedikt/Bens_IRP/ct_segmentation/file_paths_bc_2012_vol_to_seg.txt"
+txt_file    = "/home/benedikt/Bens_IRP/external_test/TCIA.txt"
 
 # logging.basicConfig(
 #     filename=os.path.join(base, 'output_unprocessed_U01.log'),
@@ -28,8 +28,8 @@ txt_file    = "/home/benedikt/Bens_IRP/ct_segmentation/file_paths_bc_2012_vol_to
 # logger = logging.getLogger()
 
 # root where all scans live, to compute relative paths
-scan_root   = "/home/jupyter/dataset/bc2012/image_dataset/cohorts/bc2012/deid_dcm2nifti"
-out_dir     = os.path.join(base, "new_bc_2012_segmentations")
+scan_root   = "/home/benedikt/Bens_IRP/external_test/TCIA"
+out_dir     = "/home/benedikt/Bens_IRP/external_test/Task07_Pancreas/TCIA_seg" #os.path.join(base, "new_bc_2012_segmentations")
 
 device      = torch.device("cuda" if torch.cuda.is_available() else "cpu")
 overlap     = 0.5

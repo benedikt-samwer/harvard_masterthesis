@@ -515,6 +515,71 @@ def test_model_on_subset_old(
     }
 
 
+import copy
+import math
+
+class SmoothedEarlyStopper:
+    """
+    Early-stop on an EMA-smoothed validation metric.
+    - alpha: EMA smoothing factor (0<alpha<=1). Lower = smoother.
+    - min_delta_rel: require >= this relative improvement to reset patience.
+    - hysteresis_rel: don't count an epoch as "bad" if we're within this band of best_ema.
+    - patience: how many truly-bad epochs to tolerate.
+    - min_epochs_before_stop: burn-in; don't stop too early.
+    - cooldown: grace epochs after an improvement where we don't increment bad count.
+    """
+    def __init__(
+        self,
+        alpha=0.30,
+        min_delta_rel=0.01,
+        hysteresis_rel=0.005,
+        patience=10,
+        min_epochs_before_stop=10,
+        cooldown=2,
+    ):
+        self.alpha = alpha
+        self.min_delta_rel = min_delta_rel
+        self.hysteresis_rel = hysteresis_rel
+        self.patience = patience
+        self.min_epochs_before_stop = min_epochs_before_stop
+        self.cooldown = cooldown
+
+        self.ema = None
+        self.best_ema = -math.inf
+        self.best_epoch = 0
+        self.best_state = None
+        self.bad_epochs = 0
+        self.cooldown_left = 0
+
+    def step(self, epoch, val_metric, model):
+        # update EMA
+        if self.ema is None:
+            self.ema = float(val_metric)
+        else:
+            self.ema = self.alpha * float(val_metric) + (1 - self.alpha) * self.ema
+
+        improved = self.ema > self.best_ema * (1.0 + self.min_delta_rel)
+        near_best = self.ema >= self.best_ema * (1.0 - self.hysteresis_rel)
+
+        if improved:
+            self.best_ema = self.ema
+            self.best_epoch = epoch
+            self.best_state = copy.deepcopy(model.state_dict())
+            self.bad_epochs = 0
+            self.cooldown_left = self.cooldown
+        else:
+            if epoch >= self.min_epochs_before_stop:
+                if not near_best:
+                    if self.cooldown_left > 0:
+                        self.cooldown_left -= 1
+                    else:
+                        self.bad_epochs += 1
+
+        should_stop = (self.bad_epochs >= self.patience) and (epoch >= self.min_epochs_before_stop)
+        return should_stop
+
+
+
 # Training setup
 device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
 
@@ -616,7 +681,7 @@ def run_training(
         shuffle=True,
         num_workers=max(4, num_workers),   # try 8 if you have the cores
         pin_memory=True,
-        drop_last=True,
+        drop_last=False,
         persistent_workers=True,
         prefetch_factor=4,
     )
@@ -661,6 +726,16 @@ def run_training(
             return light_transform
         # coin flip per-epoch to bias the stream; you can also flip per-batch
         return heavy_transform if rng.random() < heavy_mix_prob else light_transform
+
+
+    stopper = SmoothedEarlyStopper(
+        alpha=0.30,              # smooth out zick-zack
+        min_delta_rel=0.01,      # need ≥1% relative improvement to reset patience
+        hysteresis_rel=0.005,    # ±0.5% band so tiny dips don't count as "bad"
+        patience=10,
+        min_epochs_before_stop=max(10, n_epochs // 5),
+        cooldown=2,
+    )
 
     for epoch in range(1, n_epochs + 1):
         current_tf = choose_transform(epoch)
@@ -759,12 +834,24 @@ def run_training(
 
         print(f" → Validation — loss: {test_loss:.4f}, acc: {test_acc:.4f}")
         print(f" → Training   — loss: {epoch_loss:.4f}, acc: {epoch_acc:.4f}")
+        if stopper.step(epoch, test_acc, model):
+            print(f"Early stopping at epoch {epoch} "
+                f"(best smoothed val_acc={stopper.best_ema:.4f} @ {stopper.best_epoch}).")
+            break
+
         scheduler.step(test_loss)
 
-    # Save weights
-    saved_model_path = f"final_models/{model_name}.pth"
+    # # Save weights
+    # saved_model_path = f"final_models/{model_name}.pth"
+    # os.makedirs(os.path.dirname(saved_model_path), exist_ok=True)
+    # torch.save(model.state_dict(), saved_model_path)
+
+    saved_model_path = f"final_models/{model_name}_best.pth"
     os.makedirs(os.path.dirname(saved_model_path), exist_ok=True)
-    torch.save(model.state_dict(), saved_model_path)
+    if stopper.best_state is not None:
+        torch.save(stopper.best_state, saved_model_path)
+    else:
+        torch.save(model.state_dict(), saved_model_path)
 
     history = {
         "train_losses": train_losses,
@@ -797,8 +884,8 @@ def run_training(
 #     model_name="3d_resnet_no_new_controls_2",
 #     # optional overrides:
 #     batch_size=4,
-#     num_workers=2,
-#     test_size=0.2,
+#     num_workers=8,
+#     test_size=0.1,
 #     random_state=41,
 #     n_epochs=180,
 #     use_tqdm=True,
@@ -816,8 +903,8 @@ history, model_path = run_training(
         # "/home/benedikt/Bens_IRP/txt_files/dx_with_predx.txt",
         "/home/benedikt/Bens_IRP/txt_files/dx_new_without_predx.txt",
     ],
-    control_txt="/home/benedikt/Bens_IRP/txt_files/all_new_controls_025_new_seg.txt",
-    model_name="3d_resnet_all_new_controls_2",
+    control_txt="/home/benedikt/Bens_IRP/txt_files/all_new_controls_025_new_seg_train.txt",
+    model_name="3d_resnet_all_new_controls_2_II",
     # optional overrides:
     batch_size=4,
     num_workers=8,

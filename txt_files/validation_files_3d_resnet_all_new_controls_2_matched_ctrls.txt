@@ -1,0 +1,6 @@
+/home/jupyter/dataset/additional_datasets/binary_stacked_025_new_seg/controls_new/control__1.2.840.113619.2.284.3.3078891045.794.1355139403.15.npy
+/home/jupyter/dataset/additional_datasets/binary_stacked_025_new_seg/dx/case__VeC8P-aEqjqOSmnF_23458.npy
+/home/jupyter/dataset/additional_datasets/binary_stacked_025_new_seg/dx/case__Ps6ZmKTOR8xXg7-c_74324.npy
+/home/jupyter/dataset/additional_datasets/binary_stacked_025_new_seg/controls_new/control__1.2.826.0.1.3680043.6.20635.1557.20120207110210.464.11304.npy
+/home/jupyter/dataset/additional_datasets/binary_stacked_025_new_seg/dx/case__8M5KfUi0pkv_W5o8_30170.npy
+/home/jupyter/dataset/additional_datasets/binary_stacked_025_new_seg/controls_new/control__1.2.840.113619.2.55.3.3078891813.939.1355832292.789.npy

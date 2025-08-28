@@ -71,16 +71,7 @@ def window_and_normalize(ct, center=75, width=250):
     clipped = np.clip(ct, min_hu, max_hu)
     return (clipped - min_hu) / (max_hu - min_hu)
 
-def resize_or_pad(volume, target_shape, is_label=False):
-    factors = [t/s for s,t in zip(volume.shape, target_shape)]
-    order   = 0 if is_label else 1
-    vol_z   = scipy.ndimage.zoom(volume, zoom=factors, order=order)
-    out = np.zeros(target_shape, dtype=vol_z.dtype)
-    mins = [min(vol_z.shape[i], target_shape[i]) for i in range(3)]
-    src_slices = tuple(slice(0, m) for m in mins)
-    dst_slices = tuple(slice(0, m) for m in mins)
-    out[dst_slices] = vol_z[src_slices]
-    return out
+
 
 # === Main preprocessing function ===
 def preprocess(
@@ -91,9 +82,8 @@ def preprocess(
     target_spacing: tuple[float,float,float],
     target_shape: tuple[int,int,int],
     pancreas_label: int = 1,
-    margin: int = 2,
+    margin: int = 1,
     limit: int | None = None,
-    merge_tumor: bool = False
 ) -> list[float]:
     """
     Walk seg_root for *_scan_seg.nii.gz masks, pair each with the matching
@@ -102,10 +92,10 @@ def preprocess(
         output_folder/{binary_stacked,voxels_stacked}/dx_new/Case__*.npy
     """
     # set up single-output dirs
-    bin_dir = os.path.join(output_folder, "binary_stacked", output_status)
-    vox_dir = os.path.join(output_folder, "voxels_stacked", output_status)
+    bin_dir = os.path.join(output_folder, "binary_stacked_025_new_seg", output_status)
+    # vox_dir = os.path.join(output_folder, "voxels_stacked", output_status)
     os.makedirs(bin_dir, exist_ok=True)
-    os.makedirs(vox_dir, exist_ok=True)
+    # os.makedirs(vox_dir, exist_ok=True)
 
     pad_fracs = []
     count     = 0
@@ -132,7 +122,7 @@ def preprocess(
             ct_img  = sitk.ReadImage(ct_path)
             seg_img = sitk.ReadImage(seg_path)
             # keep both pancreas(1) & tumor(2) as mask=1
-            seg_img = sitk.BinaryThreshold(seg_img, 2, 2, 1, 0)
+            seg_img = sitk.BinaryThreshold(seg_img, 1, 2, 1, 0)
 
             # ─── RESAMPLE ───
             if not np.allclose(ct_img.GetSpacing(), target_spacing, atol=1e-3):
@@ -143,9 +133,6 @@ def preprocess(
             ct_np  = sitk.GetArrayFromImage(ct_img).transpose(2,1,0)
             seg_np = sitk.GetArrayFromImage(seg_img).transpose(2,1,0)
 
-            # optional: fold tumor→pancreas if you really only want label==1
-            if merge_tumor:
-                seg_np[seg_np == 2] = pancreas_label
 
             # skip empty masks
             if not np.any(seg_np == pancreas_label):
@@ -186,7 +173,7 @@ def preprocess(
 
             # ─── STACK CHANNELS & SAVE ───
             merged_binary = np.stack([ct_final, seg_resized], axis=0).astype(np.float32)
-            merged_voxel  = np.stack([ct_final, ct_final * seg_resized], axis=0).astype(np.float32)
+            # merged_voxel  = np.stack([ct_final, ct_final * seg_resized], axis=0).astype(np.float32)
 
             case_id  = seg_fname.replace("_scan_seg.nii.gz", "")
             out_name = f"Case__{case_id}.npy"
@@ -204,37 +191,16 @@ def preprocess(
 
     print(f"\nDone! Processed {count} cases.")
     print(f" → Binary stacks: {bin_dir}")
-    print(f" → Voxel  stacks: {vox_dir}")
+    # print(f" → Voxel  stacks: {vox_dir}")
     return pad_fracs
 
 
 if __name__ == "__main__":
-#     CT_ROOT   = "/home/jupyter/dataset/pdac_datasets/deid_datasets/ai_pipeline_results/dcm2nifti/pre_diagnosis_scans"
-#     SEG_ROOT  = "/home/benedikt/Bens_IRP/ct_segmentation/new_pre_dx_segmentations"
-#     OUTPUT    = "/home/jupyter/dataset/additional_datasets"
-#     OUTPUT_STATUS = "pre_dx_new"  # e.g. "dx_new" or "pre_dx_new"
-#     SPACING   = (0.8, 0.8, 2.5)
-#     SHAPE     = (192, 128, 64)
-
-#     preprocess(
-#         ct_root=CT_ROOT,
-#         seg_root=SEG_ROOT,
-#         output_folder=OUTPUT,
-#         output_status=OUTPUT_STATUS,
-#         target_spacing=SPACING,
-#         target_shape=SHAPE,
-#         pancreas_label=1,
-#         margin=1,
-#         limit=None,
-#         merge_tumor=True
-#     )
-
-
-    CT_ROOT   = "/home/benedikt/Bens_IRP/preprocess/binary_stacked/archive/old_dx"#/home/jupyter/dataset/pdac_datasets/deid_datasets/ai_pipeline_results/dcm2nifti/at_diagnosis_scans"
-    SEG_ROOT  = "/home/benedikt/Bens_IRP/preprocess/binary_stacked/archive/old_dx_segmentations" #"/home/benedikt/Bens_IRP/ct_segmentation/new_dx_segmentations"
-    OUTPUT    = "/home/benedikt/Bens_IRP/preprocess/binary_stacked/archive"
-    OUTPUT_STATUS = "dx_new"  # e.g. "dx_new" or "pre_dx_new"
-    SPACING   = (0.8, 0.8, 2)
+    CT_ROOT   = "/home/jupyter/dataset/pdac_datasets/deid_datasets/ai_pipeline_results/dcm2nifti/pre_diagnosis_scans"
+    SEG_ROOT  = "/home/benedikt/Bens_IRP/ct_segmentation/new_pre_dx_segmentations"
+    OUTPUT    = "/home/jupyter/dataset/additional_datasets"
+    OUTPUT_STATUS = "pre_dx_new"  # e.g. "dx_new" or "pre_dx_new"
+    SPACING   = (0.8, 0.8, 2.5)
     SHAPE     = (192, 128, 64)
 
     preprocess(
@@ -247,5 +213,25 @@ if __name__ == "__main__":
         pancreas_label=1,
         margin=1,
         limit=None,
-        merge_tumor=False
+    )
+
+
+if __name__ == "__main__":
+    CT_ROOT   = "/home/jupyter/dataset/pdac_datasets/deid_datasets/ai_pipeline_results/dcm2nifti/at_diagnosis_scans"
+    SEG_ROOT  = "/home/benedikt/Bens_IRP/ct_segmentation/new_dx_segmentations"
+    OUTPUT    = "/home/jupyter/dataset/additional_datasets"
+    OUTPUT_STATUS = "pre_dx_new"  # e.g. "dx_new" or "pre_dx_new"
+    SPACING   = (0.8, 0.8, 2.5)
+    SHAPE     = (192, 128, 64)
+
+    preprocess(
+        ct_root=CT_ROOT,
+        seg_root=SEG_ROOT,
+        output_folder=OUTPUT,
+        output_status=OUTPUT_STATUS,
+        target_spacing=SPACING,
+        target_shape=SHAPE,
+        pancreas_label=1,
+        margin=1,
+        limit=None,
     )

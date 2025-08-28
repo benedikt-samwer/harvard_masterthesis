@@ -71,16 +71,7 @@ def window_and_normalize(ct, center=75, width=250):
     clipped = np.clip(ct, min_hu, max_hu)
     return (clipped - min_hu) / (max_hu - min_hu)
 
-def resize_or_pad(volume, target_shape, is_label=False):
-    factors = [t/s for s,t in zip(volume.shape, target_shape)]
-    order   = 0 if is_label else 1
-    vol_z   = scipy.ndimage.zoom(volume, zoom=factors, order=order)
-    out = np.zeros(target_shape, dtype=vol_z.dtype)
-    mins = [min(vol_z.shape[i], target_shape[i]) for i in range(3)]
-    src_slices = tuple(slice(0, m) for m in mins)
-    dst_slices = tuple(slice(0, m) for m in mins)
-    out[dst_slices] = vol_z[src_slices]
-    return out
+
 
 # === Main preprocessing function ===
 import os
@@ -95,7 +86,7 @@ def preprocess_controls(
     target_spacing: tuple[float, float, float],
     target_shape: tuple[int, int, int],
     pancreas_label: int = 1,
-    margin: int = 2,
+    margin: int = 1,
     limit: int | None = None,
     merge_tumor: bool = False
 ) -> list[float]:
@@ -223,7 +214,7 @@ def preprocess_controls(
 
 # === Example usage ===
 if __name__ == "__main__":
-    TXT_PATH    = "/home/benedikt/Bens_IRP/ct_segmentation/file_paths_bc_2012_segmented_vol.txt"
+    TXT_PATH    = "/home/benedikt/Bens_IRP/new_controls/selected_bc2012_filepaths.txt"
     OUTPUT      = "/home/jupyter/dataset/additional_datasets"
     SPACING     = (0.8, 0.8, 2.5)
     SHAPE       = (192, 128, 64)

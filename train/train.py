@@ -1155,7 +1155,7 @@ def run_training(
 # )
 
 
-#Call for all new Controls
+# Call for all new Controls
 history, model_path = run_training(
     all_case_dirs=[
         "/home/jupyter/dataset/additional_datasets/binary_stacked_025_new_seg/dx_new",
@@ -1166,37 +1166,35 @@ history, model_path = run_training(
         # "/home/benedikt/Bens_IRP/txt_files/dx_with_predx.txt",
         "/home/benedikt/Bens_IRP/txt_files/dx_new_without_predx.txt",
     ],
-    control_txt="/home/benedikt/Bens_IRP/txt_files/all_new_controls_025_new_seg.txt",
-    model_name="3d_resnet_all_new_controls",
+    control_txt="/home/benedikt/Bens_IRP/txt_files/control_txt/controls_group_statified_1000.txt",
+    model_name="3d_resnet_all_new_controls_stratified",
     # optional overrides:
     batch_size=4,
-    num_workers=2,
-    test_size=0.2,
+    num_workers=8,
+    test_size=0.1,
     random_state=41,
-    n_epochs=100,
+    n_epochs=150,
     use_tqdm=True,
 )
 
-# #Call for no txt_texts (mixed)
+# # #Call for no txt_texts (mixed)
 # history, model_path = run_training(
 #     all_case_dirs=[
 #         "/home/jupyter/dataset/additional_datasets/binary_stacked_025_new_seg/dx_new",
 #         "/home/jupyter/dataset/additional_datasets/binary_stacked_025_new_seg/dx",
 #     ],
 #     allowed_case_txts=[
-#         "/home/benedikt/Bens_IRP/txt_files/dx_without_predx.txt",
-#         # "/home/benedikt/Bens_IRP/txt_files/dx_with_predx.txt",
-#         "/home/benedikt/Bens_IRP/txt_files/dx_new_without_predx.txt",
+#         "/home/benedikt/Bens_IRP/txt_files/txt_tests/train_ids.txt"
 #     ],
-#     control_txt="/home/benedikt/Bens_IRP/txt_files/all_controls_025_new_seg.txt",
-#     model_name="3d_resnet_no_new_controls",
+#     control_txt="/home/benedikt/Bens_IRP/txt_files/control_txt/controls_group_statified_1000.txt",
+#     model_name="3d_resnet_mixed",
 #     # optional overrides:
 #     batch_size=4,
-#     num_workers=2,
-#     test_size=0.2,
+#     num_workers=8,
+#     test_size=0.1,
 #     random_state=41,
 #     n_epochs=100,
-#     use_tqdm=False,
+#     use_tqdm=True,
 # )
 
 
