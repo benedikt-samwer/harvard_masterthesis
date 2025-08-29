@@ -834,9 +834,13 @@ def run_training(
 
         print(f" → Validation — loss: {test_loss:.4f}, acc: {test_acc:.4f}")
         print(f" → Training   — loss: {epoch_loss:.4f}, acc: {epoch_acc:.4f}")
-        if stopper.step(epoch, test_acc, model):
+        min_epochs_before_stop = max(1, n_epochs - 50)  # =150 when n_epochs=200
+
+        should_stop = stopper.step(epoch, test_acc, model)
+
+        if should_stop and epoch >= min_epochs_before_stop:
             print(f"Early stopping at epoch {epoch} "
-                f"(best smoothed val_acc={stopper.best_ema:.4f} @ {stopper.best_epoch}).")
+                f"(min {min_epochs_before_stop} epochs met; best_ema={stopper.best_ema:.4f} @ {stopper.best_epoch}).")
             break
 
         scheduler.step(test_loss)
@@ -903,8 +907,8 @@ history, model_path = run_training(
         # "/home/benedikt/Bens_IRP/txt_files/dx_with_predx.txt",
         "/home/benedikt/Bens_IRP/txt_files/dx_new_without_predx.txt",
     ],
-    control_txt="/home/benedikt/Bens_IRP/txt_files/all_new_controls_025_new_seg_train.txt",
-    model_name="3d_resnet_all_new_controls_2_II",
+    control_txt="/home/benedikt/Bens_IRP/txt_files/control_txt/controls_group_stratified_700_train.txt",
+    model_name="3d_resnet_all_new_controls_2_matched_II",
     # optional overrides:
     batch_size=4,
     num_workers=8,
