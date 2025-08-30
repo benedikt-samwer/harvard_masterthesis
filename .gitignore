@@ -21,4 +21,4 @@ train/saved_models
 *.jpeg
 *.nii.gz
 *.nii
-*.png
+*.log
