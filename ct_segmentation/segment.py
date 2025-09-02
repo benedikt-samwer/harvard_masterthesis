@@ -18,7 +18,7 @@ boston_tz = ZoneInfo("America/New_York")
 base        = "/home/benedikt/Bens_IRP/ct_segmentation"
 plans_path  = os.path.join(base, "nnUNetPlans.json")
 weights_path= os.path.join(base, "checkpoint_final.pth")
-txt_file    = "/home/benedikt/Bens_IRP/external_test/TCIA.txt"
+txt_file    = "/home/benedikt/Bens_IRP/new_controls/selected_bc2012_not_segmented.txt"
 
 # logging.basicConfig(
 #     filename=os.path.join(base, 'output_unprocessed_U01.log'),
@@ -28,8 +28,8 @@ txt_file    = "/home/benedikt/Bens_IRP/external_test/TCIA.txt"
 # logger = logging.getLogger()
 
 # root where all scans live, to compute relative paths
-scan_root   = "/home/benedikt/Bens_IRP/external_test/TCIA"
-out_dir     = "/home/benedikt/Bens_IRP/external_test/Task07_Pancreas/TCIA_seg" #os.path.join(base, "new_bc_2012_segmentations")
+scan_root   = "/home/jupyter/dataset/bc2012/image_dataset/cohorts/bc2012/deid_dcm2nifti"
+out_dir     = "/home/jupyter/dataset/additional_datasets/binary_stacked_025_new_seg/controls_new" #os.path.join(base, "new_bc_2012_segmentations")
 
 device      = torch.device("cuda" if torch.cuda.is_available() else "cpu")
 overlap     = 0.5
@@ -178,6 +178,10 @@ for img_p in scans:
         ext = ".nii.gz"
     out_p = os.path.join(out_dir, rel_base + "_seg" + ext)
     os.makedirs(os.path.dirname(out_p), exist_ok=True)
+    # skip if segmentation already exists
+    if os.path.exists(out_p):
+        print(f"⏭️  Skipping {os.path.basename(img_p)} → existing {out_p}")
+        continue
 
     # read & preprocess
     itk = sitk.ReadImage(img_p)
