@@ -21,4 +21,15 @@ train/saved_models
 *.jpeg
 *.nii.gz
 *.nii
+*.loglogs/
 *.log
+external_test/
+*.tar
+outputs/
+models/
+*.npy
+*.npz
+*.pt
+*.pth
+*.ckpt
+*.h5
