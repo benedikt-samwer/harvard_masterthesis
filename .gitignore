@@ -14,6 +14,7 @@ df_pop_orig.csv
 train/pre_diagnostic_cohort/training_images
 train/training_images
 train/saved_models
+train/final_models
 *.pth
 *.png
 *.npy
@@ -33,3 +34,4 @@ models/
 *.pth
 *.ckpt
 *.h5
+*.DS_Storeexternal_test/
