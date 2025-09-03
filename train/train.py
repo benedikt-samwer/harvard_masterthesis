@@ -421,26 +421,6 @@ def dedup_first(paths):
             out.append(p)
     return out
 
-# def sens_at_spec_interpolated(y_true, y_score, target_spec: float) -> float:
-#     """Interpolated TPR at a requested specificity."""
-#     fpr, tpr, _ = roc_curve(y_true, y_score)
-
-#     # sort by FPR and dedupe (ties happen with quantized scores)
-#     order = np.argsort(fpr)
-#     fpr = fpr[order]; tpr = tpr[order]
-#     uniq_idx = np.concatenate(([True], np.diff(fpr) > 0))
-#     fpr_u = fpr[uniq_idx]
-#     tpr_u = tpr[uniq_idx]
-
-#     # enforce monotonic TPR just in case of tiny numerical wobbles
-#     tpr_u = np.maximum.accumulate(tpr_u)
-
-#     target_fpr = 1.0 - float(target_spec)
-#     # clamp to interpolation domain
-#     target_fpr = np.clip(target_fpr, fpr_u[0], fpr_u[-1])
-
-#     return float(np.interp(target_fpr, fpr_u, tpr_u))
-
 
 def test_model_on_subset(
     model_class,

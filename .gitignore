@@ -2,6 +2,16 @@ ct_segmentation/new_dx_segmentations
 ct_segmentation/new_pre_dx_segmentations
 ct_segmentation/pre_diagnosis_scans
 ct_segmentation/segmented_test_files
+ct_segmentation/new_bc_2012_segmentations
+ct_segmentation/new_bc_2012_segmentations_no_label
+ct_segmentation/new_U01_segmentations
+ct_segmentation/new_U01_segmentations_no_label
+ct_segmentation/file_paths_bc_2012_segmented_vol.txt
+ct_segmentation/file_paths_bc_2012_vol_to_seg.txt
+archive/
+txt_files/
+retrain/
+select_portal_venous/pre_dx
 preprocess/binary_stacked
 preprocess/jupyter/dataset/bc2012/image_dataset/cohorts/pre_diagnostic_cohort/preprocessed
 preprocess/tests
@@ -53,3 +63,4 @@ logs/
 *.ckpt
 *.h5
 *.csv
+*.npz
