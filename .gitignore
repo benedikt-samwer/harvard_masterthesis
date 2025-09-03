@@ -6,7 +6,7 @@ images/
 CSVs/
 CV_results/
 *.csv
-
+CV_results/*
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[cod]
