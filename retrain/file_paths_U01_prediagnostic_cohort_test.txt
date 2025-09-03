@@ -1,5 +1,0 @@
-/home/jupyter/dataset/bc2012/image_dataset/cohorts/pre_diagnostic_cohort/nifti_files/xbVJl3-4C2kVPFeQ_06325/xbVJl3-4C2kVPFeQ_06325_scan.nii.gz
-/home/jupyter/dataset/bc2012/image_dataset/cohorts/pre_diagnostic_cohort/nifti_files/WDDvghhiOZMP_w17_56908/WDDvghhiOZMP_w17_56908_scan.nii.gz
-/home/jupyter/dataset/bc2012/image_dataset/cohorts/pre_diagnostic_cohort/nifti_files/BNuRwEocjPepbx1Y_07488/BNuRwEocjPepbx1Y_07488_scan.nii.gz
-/home/jupyter/dataset/bc2012/image_dataset/cohorts/pre_diagnostic_cohort/nifti_files/B-ZMaIrxJ7g0VdG3_92932/B-ZMaIrxJ7g0VdG3_92932_scan.nii.gz
-/home/jupyter/dataset/bc2012/image_dataset/cohorts/pre_diagnostic_cohort/nifti_files/-yVorZ2sWxfkhqS2_34395/-yVorZ2sWxfkhqS2_34395_scan.nii.gz
