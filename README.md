@@ -70,7 +70,7 @@ The work evaluates how radiomics and deep learning models for early pancreatic c
 - Reproducible codebase for radiomics & DL pipelines.
 - Large-scale evaluation of biomarker indication shifts.
 - Figures, tables, and metrics for thesis/report.
-- Final MSc Thesis (submitted June 2025).
+- Final MSc Thesis (submitted August 2025).
 
 ---
 
